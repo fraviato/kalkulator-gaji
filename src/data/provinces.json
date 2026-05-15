@@ -1,0 +1,1728 @@
+{
+  "metadata": {
+    "generated_at": "2026-05-12",
+    "version": "3.0",
+    "data_quality_notes": {
+      "bps_sakernas": "Confirmed from BPS Sakernas Agustus 2025 press release or provincial BPS offices",
+      "bps_sakernas_feb2025": "Best available proxy from BPS Sakernas Februari 2025 (LinovHR/AyoBandung). Agustus 2025 data not yet accessible. Clearly labeled in UI as estimated.",
+      "disclaimer": "Sebagian data rata-rata upah dan TPT bersumber dari Sakernas Februari 2025 karena data Agustus 2025 belum dapat diakses secara publik. Data ini digunakan sebagai estimasi dan akan diperbarui ketika data resmi tersedia."
+    },
+    "sources": [
+      {
+        "key": "kemenaker_ump",
+        "label": "Kemenaker",
+        "year": 2026
+      },
+      {
+        "key": "kemenaker_khl",
+        "label": "Kemenaker",
+        "year": 2025,
+        "period": "Desember"
+      },
+      {
+        "key": "bps_sakernas",
+        "label": "BPS Sakernas",
+        "year": 2025,
+        "period": "Agustus"
+      },
+      {
+        "key": "bps_sakernas_feb2025",
+        "label": "BPS Sakernas (estimasi)",
+        "year": 2025,
+        "period": "Februari",
+        "estimated": true
+      },
+      {
+        "key": "bps_ipm",
+        "label": "BPS",
+        "year": 2025
+      },
+      {
+        "key": "bps_tpt",
+        "label": "BPS",
+        "year": 2025,
+        "period": "Agustus"
+      },
+      {
+        "key": "bps_kemiskinan",
+        "label": "BPS",
+        "year": 2025,
+        "period": "Maret"
+      }
+    ]
+  },
+  "provinces": [
+    {
+      "id": "aceh",
+      "name": "Aceh",
+      "name_short": "Aceh",
+      "region": "sumatera",
+      "geo_id": "ACEH",
+      "metrics": {
+        "ump": {
+          "value": 3685616,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 3654466,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 2600000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas"
+        },
+        "ipm": {
+          "value": 76.23,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 5.64,
+          "unit": "persen",
+          "source_key": "bps_sakernas"
+        },
+        "tingkat_kemiskinan": {
+          "value": 12.33,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "sumut",
+      "name": "Sumatera Utara",
+      "name_short": "Sumut",
+      "region": "sumatera",
+      "geo_id": "SUMUT",
+      "metrics": {
+        "ump": {
+          "value": 3228971,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 3599803,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 2900000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "ipm": {
+          "value": 76.47,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 5.32,
+          "unit": "persen",
+          "source_key": "bps_sakernas"
+        },
+        "tingkat_kemiskinan": {
+          "value": 7.36,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "sumbar",
+      "name": "Sumatera Barat",
+      "name_short": "Sumbar",
+      "region": "sumatera",
+      "geo_id": "SUMBAR",
+      "metrics": {
+        "ump": {
+          "value": 3182955,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 4076173,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 2800000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "ipm": {
+          "value": 77.27,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 5.62,
+          "unit": "persen",
+          "source_key": "bps_sakernas"
+        },
+        "tingkat_kemiskinan": {
+          "value": 5.35,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "riau",
+      "name": "Riau",
+      "name_short": "Riau",
+      "region": "sumatera",
+      "geo_id": "RIAU",
+      "metrics": {
+        "ump": {
+          "value": 3780495,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 4158948,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 3100000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "ipm": {
+          "value": 76.31,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 4.12,
+          "unit": "persen",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "tingkat_kemiskinan": {
+          "value": 6.16,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "jambi",
+      "name": "Jambi",
+      "name_short": "Jambi",
+      "region": "sumatera",
+      "geo_id": "JAMBI",
+      "metrics": {
+        "ump": {
+          "value": 3471497,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 3931596,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 2950000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "ipm": {
+          "value": 75.13,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 4.48,
+          "unit": "persen",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "tingkat_kemiskinan": {
+          "value": 7.19,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "sumsel",
+      "name": "Sumatera Selatan",
+      "name_short": "Sumsel",
+      "region": "sumatera",
+      "geo_id": "SUMSEL",
+      "metrics": {
+        "ump": {
+          "value": 3942963,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 3299907,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 2850000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "ipm": {
+          "value": 74.76,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 3.89,
+          "unit": "persen",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "tingkat_kemiskinan": {
+          "value": 10.15,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "bengkulu",
+      "name": "Bengkulu",
+      "name_short": "Bengkulu",
+      "region": "sumatera",
+      "geo_id": "BENGKULU",
+      "metrics": {
+        "ump": {
+          "value": 2827250,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 3714932,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 2750000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "ipm": {
+          "value": 75.68,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 3.41,
+          "unit": "persen",
+          "source_key": "bps_sakernas"
+        },
+        "tingkat_kemiskinan": {
+          "value": 12.08,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "lampung",
+      "name": "Lampung",
+      "name_short": "Lampung",
+      "region": "sumatera",
+      "geo_id": "LAMPUNG",
+      "metrics": {
+        "ump": {
+          "value": 3047734,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 3343494,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 2520000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas"
+        },
+        "ipm": {
+          "value": 73.98,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 4.07,
+          "unit": "persen",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "tingkat_kemiskinan": {
+          "value": 10.0,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "babel",
+      "name": "Kep. Bangka Belitung",
+      "name_short": "Babel",
+      "region": "sumatera",
+      "geo_id": "BABEL",
+      "metrics": {
+        "ump": {
+          "value": 4035000,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 4714805,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 3200000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "ipm": {
+          "value": 75.26,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 4.17,
+          "unit": "persen",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "tingkat_kemiskinan": {
+          "value": 5.0,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "kepri",
+      "name": "Kepulauan Riau",
+      "name_short": "Kepri",
+      "region": "sumatera",
+      "geo_id": "KEPRI",
+      "metrics": {
+        "ump": {
+          "value": 3879520,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 5717082,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 4770000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas"
+        },
+        "ipm": {
+          "value": 80.53,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 6.45,
+          "unit": "persen",
+          "source_key": "bps_sakernas"
+        },
+        "tingkat_kemiskinan": {
+          "value": 4.44,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "dki",
+      "name": "DKI Jakarta",
+      "name_short": "DKI",
+      "region": "jawa",
+      "geo_id": "DKI",
+      "metrics": {
+        "ump": {
+          "value": 5729876,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 5898511,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 5900000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas"
+        },
+        "ipm": {
+          "value": 85.05,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 6.05,
+          "unit": "persen",
+          "source_key": "bps_sakernas"
+        },
+        "tingkat_kemiskinan": {
+          "value": 4.28,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "jabar",
+      "name": "Jawa Barat",
+      "name_short": "Jabar",
+      "region": "jawa",
+      "geo_id": "JABAR",
+      "metrics": {
+        "ump": {
+          "value": 2317601,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 4122871,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 3770000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas"
+        },
+        "ipm": {
+          "value": 75.9,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 6.77,
+          "unit": "persen",
+          "source_key": "bps_sakernas"
+        },
+        "tingkat_kemiskinan": {
+          "value": 7.02,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "jateng",
+      "name": "Jawa Tengah",
+      "name_short": "Jateng",
+      "region": "jawa",
+      "geo_id": "JATENG",
+      "metrics": {
+        "ump": {
+          "value": 2327386,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 3512997,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 2440000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "ipm": {
+          "value": 74.77,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 4.66,
+          "unit": "persen",
+          "source_key": "bps_sakernas"
+        },
+        "tingkat_kemiskinan": {
+          "value": 9.48,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "diy",
+      "name": "DI Yogyakarta",
+      "name_short": "DIY",
+      "region": "jawa",
+      "geo_id": "DIY",
+      "metrics": {
+        "ump": {
+          "value": 2417495,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 4604982,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 2650000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "ipm": {
+          "value": 82.48,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 3.46,
+          "unit": "persen",
+          "source_key": "bps_sakernas"
+        },
+        "tingkat_kemiskinan": {
+          "value": 10.23,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "jatim",
+      "name": "Jawa Timur",
+      "name_short": "Jatim",
+      "region": "jawa",
+      "geo_id": "JATIM",
+      "metrics": {
+        "ump": {
+          "value": 2446880,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 3575938,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 2620000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "ipm": {
+          "value": 76.13,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 3.61,
+          "unit": "persen",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "tingkat_kemiskinan": {
+          "value": 9.5,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "banten",
+      "name": "Banten",
+      "name_short": "Banten",
+      "region": "jawa",
+      "geo_id": "BANTEN",
+      "metrics": {
+        "ump": {
+          "value": 3100881,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 4295985,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 4060000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas"
+        },
+        "ipm": {
+          "value": 77.25,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 6.69,
+          "unit": "persen",
+          "source_key": "bps_sakernas"
+        },
+        "tingkat_kemiskinan": {
+          "value": 5.63,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "bali",
+      "name": "Bali",
+      "name_short": "Bali",
+      "region": "bali-nusatenggara",
+      "geo_id": "BALI",
+      "metrics": {
+        "ump": {
+          "value": 3207459,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 5253107,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 3100000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "ipm": {
+          "value": 79.37,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 1.49,
+          "unit": "persen",
+          "source_key": "bps_sakernas"
+        },
+        "tingkat_kemiskinan": {
+          "value": 3.72,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "ntb",
+      "name": "Nusa Tenggara Barat",
+      "name_short": "NTB",
+      "region": "bali-nusatenggara",
+      "geo_id": "NTB",
+      "metrics": {
+        "ump": {
+          "value": 2673861,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 3410833,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 2370000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "ipm": {
+          "value": 73.97,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 3.06,
+          "unit": "persen",
+          "source_key": "bps_sakernas"
+        },
+        "tingkat_kemiskinan": {
+          "value": 11.78,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "ntt",
+      "name": "Nusa Tenggara Timur",
+      "name_short": "NTT",
+      "region": "bali-nusatenggara",
+      "geo_id": "NTT",
+      "metrics": {
+        "ump": {
+          "value": 2455898,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 3054508,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 2340000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "ipm": {
+          "value": 69.89,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 3.31,
+          "unit": "persen",
+          "source_key": "bps_sakernas"
+        },
+        "tingkat_kemiskinan": {
+          "value": 18.6,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "kalbar",
+      "name": "Kalimantan Barat",
+      "name_short": "Kalbar",
+      "region": "kalimantan",
+      "geo_id": "KALBAR",
+      "metrics": {
+        "ump": {
+          "value": 3054552,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 4083420,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 2900000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "ipm": {
+          "value": 72.09,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 4.23,
+          "unit": "persen",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "tingkat_kemiskinan": {
+          "value": 6.16,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "kalteng",
+      "name": "Kalimantan Tengah",
+      "name_short": "Kalteng",
+      "region": "kalimantan",
+      "geo_id": "KALTENG",
+      "metrics": {
+        "ump": {
+          "value": 3686138,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 4279888,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 3200000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "ipm": {
+          "value": 74.86,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 3.47,
+          "unit": "persen",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "tingkat_kemiskinan": {
+          "value": 5.19,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "kalsel",
+      "name": "Kalimantan Selatan",
+      "name_short": "Kalsel",
+      "region": "kalimantan",
+      "geo_id": "KALSEL",
+      "metrics": {
+        "ump": {
+          "value": 3725000,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 4112552,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 3000000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "ipm": {
+          "value": 76.1,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 3.94,
+          "unit": "persen",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "tingkat_kemiskinan": {
+          "value": 3.84,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "kaltim",
+      "name": "Kalimantan Timur",
+      "name_short": "Kaltim",
+      "region": "kalimantan",
+      "geo_id": "KALTIM",
+      "metrics": {
+        "ump": {
+          "value": 3762431,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 5735353,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 4480000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas"
+        },
+        "ipm": {
+          "value": 79.39,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 5.18,
+          "unit": "persen",
+          "source_key": "bps_sakernas"
+        },
+        "tingkat_kemiskinan": {
+          "value": 5.17,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "kaltara",
+      "name": "Kalimantan Utara",
+      "name_short": "Kaltara",
+      "region": "kalimantan",
+      "geo_id": "KALTARA",
+      "metrics": {
+        "ump": {
+          "value": 3775243,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 4968935,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 3400000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "ipm": {
+          "value": 74.04,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 3.9,
+          "unit": "persen",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "tingkat_kemiskinan": {
+          "value": 5.54,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "sulut",
+      "name": "Sulawesi Utara",
+      "name_short": "Sulut",
+      "region": "sulawesi",
+      "geo_id": "SULUT",
+      "metrics": {
+        "ump": {
+          "value": 4002630,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 3864224,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 3100000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "ipm": {
+          "value": 76.32,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 5.99,
+          "unit": "persen",
+          "source_key": "bps_sakernas"
+        },
+        "tingkat_kemiskinan": {
+          "value": 6.71,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "sulteng",
+      "name": "Sulawesi Tengah",
+      "name_short": "Sulteng",
+      "region": "sulawesi",
+      "geo_id": "SULTENG",
+      "metrics": {
+        "ump": {
+          "value": 3179565,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 3546013,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 3000000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "ipm": {
+          "value": 72.82,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 2.92,
+          "unit": "persen",
+          "source_key": "bps_sakernas"
+        },
+        "tingkat_kemiskinan": {
+          "value": 10.92,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "sulsel",
+      "name": "Sulawesi Selatan",
+      "name_short": "Sulsel",
+      "region": "sulawesi",
+      "geo_id": "SULSEL",
+      "metrics": {
+        "ump": {
+          "value": 3921088,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 3670085,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 2950000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "ipm": {
+          "value": 75.92,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 4.96,
+          "unit": "persen",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "tingkat_kemiskinan": {
+          "value": 7.6,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "sultra",
+      "name": "Sulawesi Tenggara",
+      "name_short": "Sultra",
+      "region": "sulawesi",
+      "geo_id": "SULTRA",
+      "metrics": {
+        "ump": {
+          "value": 3306496,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 3645086,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 2800000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "ipm": {
+          "value": 74.25,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 3.27,
+          "unit": "persen",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "tingkat_kemiskinan": {
+          "value": 10.54,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "gorontalo",
+      "name": "Gorontalo",
+      "name_short": "Gorontalo",
+      "region": "sulawesi",
+      "geo_id": "GORONTALO",
+      "metrics": {
+        "ump": {
+          "value": 3405144,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 3398395,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 2700000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "ipm": {
+          "value": 72.62,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 3.42,
+          "unit": "persen",
+          "source_key": "bps_sakernas"
+        },
+        "tingkat_kemiskinan": {
+          "value": 13.24,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "sulbar",
+      "name": "Sulawesi Barat",
+      "name_short": "Sulbar",
+      "region": "sulawesi",
+      "geo_id": "SULBAR",
+      "metrics": {
+        "ump": {
+          "value": 3315934,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 3091442,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 2600000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "ipm": {
+          "value": 71.16,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 2.86,
+          "unit": "persen",
+          "source_key": "bps_sakernas"
+        },
+        "tingkat_kemiskinan": {
+          "value": 10.41,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "maluku",
+      "name": "Maluku",
+      "name_short": "Maluku",
+      "region": "maluku-papua",
+      "geo_id": "MALUKU",
+      "metrics": {
+        "ump": {
+          "value": 3334490,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 4168498,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 2850000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "ipm": {
+          "value": 74.09,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 6.27,
+          "unit": "persen",
+          "source_key": "bps_sakernas"
+        },
+        "tingkat_kemiskinan": {
+          "value": 15.38,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "malut",
+      "name": "Maluku Utara",
+      "name_short": "Malut",
+      "region": "maluku-papua",
+      "geo_id": "MALUT",
+      "metrics": {
+        "ump": {
+          "value": 3510240,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 4431339,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 2900000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "ipm": {
+          "value": 72.52,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 4.26,
+          "unit": "persen",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "tingkat_kemiskinan": {
+          "value": 5.81,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "papua",
+      "name": "Papua",
+      "name_short": "Papua",
+      "region": "maluku-papua",
+      "geo_id": "PAPUA",
+      "metrics": {
+        "ump": {
+          "value": 4436283,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 5314281,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 4430000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas"
+        },
+        "ipm": {
+          "value": 74.69,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 6.85,
+          "unit": "persen",
+          "source_key": "bps_sakernas"
+        },
+        "tingkat_kemiskinan": {
+          "value": 19.16,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "papuabar",
+      "name": "Papua Barat",
+      "name_short": "Papua Bar",
+      "region": "maluku-papua",
+      "geo_id": "PAPUABAR",
+      "metrics": {
+        "ump": {
+          "value": 3841000,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 5246172,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 3840000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas"
+        },
+        "ipm": {
+          "value": 68.48,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 4.21,
+          "unit": "persen",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "tingkat_kemiskinan": {
+          "value": 20.66,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "papusel",
+      "name": "Papua Selatan",
+      "name_short": "Papua Sel",
+      "region": "maluku-papua",
+      "geo_id": "PAPUSEL",
+      "metrics": {
+        "ump": {
+          "value": 4508100,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 5314281,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 4260000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas"
+        },
+        "ipm": {
+          "value": 69.54,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 4.9,
+          "unit": "persen",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "tingkat_kemiskinan": {
+          "value": 19.71,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "paputeng",
+      "name": "Papua Tengah",
+      "name_short": "Papua Tng",
+      "region": "maluku-papua",
+      "geo_id": "PAPUTENG",
+      "metrics": {
+        "ump": {
+          "value": 4285848,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 5314281,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 4810000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas"
+        },
+        "ipm": {
+          "value": 60.64,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 3.55,
+          "unit": "persen",
+          "source_key": "bps_sakernas_feb2025"
+        },
+        "tingkat_kemiskinan": {
+          "value": 28.9,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "papupeg",
+      "name": "Papua Pegunungan",
+      "name_short": "Papua Peg",
+      "region": "maluku-papua",
+      "geo_id": "PAPUPEG",
+      "metrics": {
+        "ump": {
+          "value": 4508714,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 5314281,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 3940000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas"
+        },
+        "ipm": {
+          "value": 54.91,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 1.68,
+          "unit": "persen",
+          "source_key": "bps_sakernas"
+        },
+        "tingkat_kemiskinan": {
+          "value": 30.03,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    },
+    {
+      "id": "papubarda",
+      "name": "Papua Barat Daya",
+      "name_short": "Papua Barda",
+      "region": "maluku-papua",
+      "geo_id": "PAPUBARDA",
+      "metrics": {
+        "ump": {
+          "value": 3766000,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_ump"
+        },
+        "khl": {
+          "value": 5246172,
+          "unit": "IDR/bulan",
+          "source_key": "kemenaker_khl"
+        },
+        "rata_rata_upah": {
+          "value": 3840000,
+          "unit": "IDR/bulan",
+          "source_key": "bps_sakernas"
+        },
+        "ipm": {
+          "value": 70.55,
+          "unit": "indeks",
+          "source_key": "bps_ipm"
+        },
+        "tpt": {
+          "value": 6.96,
+          "unit": "persen",
+          "source_key": "bps_sakernas"
+        },
+        "tingkat_kemiskinan": {
+          "value": 17.95,
+          "unit": "persen",
+          "source_key": "bps_kemiskinan"
+        }
+      },
+      "derived": {
+        "khl_coverage_ratio": null,
+        "upah_gap": null,
+        "upah_gap_pct": null
+      }
+    }
+  ]
+}
