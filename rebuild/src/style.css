@@ -1,0 +1,333 @@
+* {box-sizing:border-box}
+[hidden],.symbols {display:none!important}
+:root {
+  --navy:#102940; --muted:#465e73; --line:#d4dfe7; --teal:#006e63; --focus:#b35500;
+  --both:#00826f; --cost:#569fe4; --none:#ccd8e4; --active:#ffb535;
+  font-family:"Segoe UI",Arial,sans-serif; color:var(--navy); background:#f1f5f7;
+  font-variant-numeric:tabular-nums; line-height:1.45;
+}
+body,h1,h2,h3,p,fieldset {margin:0}
+body {font-size:.9375rem}
+button,input,select {font:inherit; color:inherit; border:none; background:transparent; min-width:0; padding:0}
+button,a,select,input[type=radio] {cursor:pointer}
+button {display:inline-flex; align-items:center; justify-content:center; gap:7px; font-weight:600; min-height:36px}
+button:hover {color:var(--teal)}
+button:disabled {opacity:.38; cursor:default}
+:focus-visible {outline:3px solid var(--focus); outline-offset:3px}
+button svg,.field svg,.select svg,h2 svg,p svg {width:1.22em; height:1.22em; flex:none; fill:none; stroke:currentColor; stroke-width:1.85; stroke-linejoin:round; stroke-linecap:round}
+a {color:var(--teal); text-underline-offset:3px}
+p {color:var(--muted)}
+.wrap {width:min(94%,1480px); margin:auto}
+header {background:#102a43; color:white}
+.mast,.section-head,.map-title,.controls,.pages,nav,h1,h2,.line,.net {display:flex; align-items:center; gap:12px; flex-wrap:wrap}
+.mast,.section-head,.map-title,.line,.net {justify-content:space-between}
+.mast {min-height:68px; padding:10px 0}
+h1 {font-size:1.42rem; letter-spacing:-.04em; line-height:1.25}
+h1 img {width:1.36em; height:1.36em}
+nav {font-size:.9rem; gap:30px; margin-block:-4px}
+nav button {color:#f2f8fc}
+nav button:hover {color:#71e4c7}
+nav button:focus-visible {outline-color:white}
+main.wrap {display:grid; grid-template-columns:minmax(0,1fr) clamp(370px,31vw,460px); gap:22px; padding:26px 0; align-items:start}
+.card {min-width:0; background:white; border:1px solid var(--line); border-radius:8px}
+h2 {font-size:1.28rem; line-height:1.28; letter-spacing:-.035em; gap:9px}
+h2 svg {color:var(--teal)}
+.map-title {padding:19px 23px}
+#coverage {font-size:.9rem; margin-top:4px}
+#collapse {display:none}
+#back,#reset,#collapse,#errors button,#mapError button {font-size:.875rem; color:var(--teal)}
+#reset:hover,#back:hover,#errors button,#mapError button {text-decoration:underline}
+.left {transform:rotate(180deg)}
+.controls {max-width:100%}
+.select {position:relative; min-width:0; max-width:100%; font-weight:600; font-size:.875rem; display:flex; align-items:center}
+.select svg {position:absolute; pointer-events:none}
+.select svg:first-child {left:.78em}
+.select svg:last-child {right:.68em}
+select {appearance:none; padding:0 2.3em 0 2.6em; height:2.85em; width:13em; max-width:100%; text-overflow:ellipsis; border:1px solid #bccbd6; border-radius:7px}
+select:hover,.pages button:hover:not(:disabled) {background:#f3f7fb}
+/* Keep attribution and zoom in a separate row, even if the links wrap. */
+.sea {display:grid; grid-template-columns:auto minmax(0,1fr); align-items:center; position:relative; overflow:hidden; background-color:#eff7f9; background-image:linear-gradient(#91bad229 1px,transparent 1px),linear-gradient(90deg,#91bad229 1px,transparent 1px); background-size:10% 20%; background-position:center center; border-block:1px solid #d4e4ed}
+#canvas {grid-area:1 / 1 / 2 / -1; width:100%; min-width:0; display:block; aspect-ratio:2.06; min-height:300px; max-height:510px; touch-action:pan-y}
+#canvas:focus-visible {outline-offset:-4px}
+#canvas.magnified {cursor:grab; touch-action:none}
+#canvas path {stroke:#fff; stroke-width:1px; vector-effect:non-scaling-stroke; fill-rule:evenodd; stroke-linejoin:round; cursor:pointer}
+/* Do not let an adjacent district’s outline intercept a near-border selection. */
+#canvas:has(.district) path {pointer-events:fill}
+#canvas text {font:bold 142px "Segoe UI",sans-serif; letter-spacing:19px; fill:#445e74; stroke:#edf6fc; stroke-width:36; paint-order:stroke; text-anchor:middle; pointer-events:none}
+#canvas text.district {font-size:210px; letter-spacing:0; fill:white; stroke:#006358; stroke-width:48px}
+#canvas.magnified text {visibility:hidden}
+.both {fill:var(--both); background:var(--both)}
+.cost {fill:var(--cost); background:var(--cost)}
+.none {fill:var(--none); background:var(--none)}
+#canvas path[aria-pressed=true],#canvas path.pointed,#canvas path:hover {stroke:#153950; stroke-width:1.6px; fill:var(--active)}
+#canvas path:hover {fill:#ffcf6b}
+.zoom {grid-area:2 / 1; margin:4px 10px 10px 14px; display:flex; background:white; border:1px solid #bfd1db; border-radius:7px; overflow:hidden; box-shadow:0 2px 5px #183b5314}
+.zoom button {width:36px}
+.zoom button+button {border-left:1px solid var(--line)}
+.zoom button:hover {background:#ecf7f7}
+.credit {grid-area:2 / 2; justify-self:end; min-width:0; overflow-wrap:anywhere; font-size:.6875rem; text-align:right; margin:4px 10px 10px 0; padding:3px 7px; background:#ffffffd9; color:#41586d}
+.credit a {text-decoration:none; color:inherit}
+.credit a:last-child {white-space:nowrap}
+.credit a:hover {text-decoration:underline}
+#tooltip {position:absolute; z-index:1; width:max-content; max-width:92%; font-size:.8125rem; color:white; background:var(--navy); border-radius:5px; padding:7px 11px; pointer-events:none}
+#mapError {grid-area:1 / 1 / 2 / -1; position:absolute; inset:30% 10%; display:grid; align-content:center; justify-items:center; text-align:center}
+.legend {display:flex; flex-wrap:wrap; align-items:center; padding:6px 20px; min-height:56px; gap:4px 20px; font-size:.85rem}
+.legend span {display:flex; align-items:center; gap:8px}
+.legend b {color:var(--muted); font-weight:600}
+.legend em {font-style:normal}
+#collapse[aria-expanded=false] {display:flex}
+i {width:13px; height:13px; flex:none; border:1px solid #10304b20; border-radius:3px; display:inline-block}
+#selected {background:#fffaef; padding:11px 23px; font-size:.87rem; font-weight:600; border-radius:0 0 12px 12px}
+#selected:before {content:""; display:inline-block; width:10px; height:10px; background:var(--active); margin-right:8px; border-radius:50%}
+.calculator {grid-column:2; grid-row:1 / span 2; padding:0 23px}
+.calculator .section-head {border-bottom:1px solid var(--line); padding:14px 0}
+#form {display:grid; gap:16px; padding:19px 0; grid-template-columns:100%}
+label,legend {font-size:.9rem; font-weight:600}
+.field {display:flex; align-items:center; gap:10px; min-height:46px; margin-top:7px; padding:0 13px; border:1px solid #afbfcc; border-radius:7px; color:var(--muted)}
+.field:focus-within {border-color:var(--teal); box-shadow:0 0 0 2px #00837433}
+.field:has([aria-invalid=true]) {border-color:#ad3421}
+.field:has(#query) {padding-right:0; gap:8px}
+.field input {outline:none; width:100%; font-size:1rem; height:2.68em; color:var(--navy)}
+.field span {font-weight:600}
+.field input[inputmode] {text-align:right; font-size:1.1rem; font-weight:600}
+::placeholder {color:#667a8b; font-weight:400; font-size:.94rem}
+#picker {position:relative}
+#showOptions {flex:none; width:36px; min-height:42px}
+#choices {position:absolute; top:100%; left:0; right:0; background:white; z-index:3; border:1px solid #adbdc8; border-radius:7px; margin-top:4px; box-shadow:0 5px 20px #10294024}
+#options {max-height:min(300px,38dvh); overflow:auto; overscroll-behavior:contain}
+[role=option] {padding:9px 13px; cursor:pointer; font-weight:600}
+[role=option] small,td small {display:block; color:var(--muted); font-weight:400}
+[role=option]:hover,[role=option][aria-selected=true] {background:#e4f5f0; color:#00574f}
+#matches {padding:7px 12px; color:var(--muted); font-size:.8rem; border-top:1px solid var(--line)}
+.error:not(:empty) {display:block; color:#ad3421; margin-top:5px}
+fieldset {padding:4px 0 0; border:none; min-width:0}
+legend {padding:0; color:#814815}
+fieldset label:has(input) {display:flex; align-items:flex-start; gap:9px; padding:9px 0; font-weight:400}
+input[type=radio] {width:18px; height:18px; flex:none; margin:2px 0; accent-color:var(--teal)}
+#ownBox {margin-top:6px}
+#submit {color:white; background:var(--teal); min-height:46px; border-radius:7px; gap:12px; margin-top:3px; font-size:.975rem}
+#submit {padding:8px 4px; flex-wrap:wrap}
+#submit:hover {background:#00574e}
+#result {padding:16px; margin:2px 0; background:#eaf7f3; color:#005a50; border-radius:8px}
+#result.negative {background:#fff1eb; color:#a0331c}
+.net {gap:4px; line-height:1.3}
+.net strong {font-size:1.6rem; letter-spacing:-.025em; margin-left:auto; overflow-wrap:anywhere}
+h3 {font-size:1rem}
+#summary,.detail p,.privacy,.note,footer {font-size:.8125rem}
+#summary {margin-top:5px; color:inherit}
+.detail {padding:15px 0}
+.detail+.detail,.privacy {border-top:1px solid var(--line)}
+.line {gap:5px; font-size:.92rem; font-weight:600}
+.line strong {margin-left:auto; overflow-wrap:anywhere}
+.detail p {margin-top:3px}
+.privacy {padding:14px 0; display:flex; align-items:flex-start; gap:7px}
+.privacy svg {margin-top:2px}
+.directory {grid-column:1; overflow:hidden}
+.directory .section-head {padding:14px 22px}
+.directory h2 {font-size:1.13rem}
+.pages {gap:6px; font-size:.83rem; color:var(--muted)}
+.pages span {margin-right:7px}
+.pages button {border:1px solid #cbd6df; min-height:32px; width:32px; border-radius:5px}
+.prev {transform:rotate(90deg)}
+.next {transform:rotate(-90deg)}
+table {width:100%; border-collapse:collapse; font-size:.88rem}
+th,td {padding:9px 12px; text-align:left; border-block:1px solid var(--line); overflow-wrap:anywhere}
+th:first-child,td:first-child {padding-left:22px}
+th:last-child,td:last-child {padding-right:22px}
+th:nth-last-child(-n+2),td:nth-last-child(-n+2) {text-align:right}
+th {color:#455b70; background:#f5f8fa; font-size:.81rem; font-weight:600}
+th small {font:inherit}
+td {padding-block:6px}
+td small {display:none}
+td button {font-size:inherit; text-align:left; justify-content:start; width:100%; gap:10px}
+td i {height:8px; width:8px; border-radius:50%}
+tbody tr {cursor:pointer}
+tbody tr:hover,tbody tr:has([aria-pressed=true]) {background:#eaf7f3}
+.note {padding:13px 22px}
+.locationNote,#errors {grid-column:1/-1}
+footer {color:var(--muted)}
+#errors {padding:12px 18px; background:#fff0e3; color:#8a3018; grid-row:1}
+main:has(#errors:not([hidden])) .calculator {grid-row:2 / span 2}
+dialog {max-width:min(92vw,570px); border:none; padding:26px; border-radius:12px; color:inherit}
+dialog::backdrop {background:#031d3499}
+dialog p {margin-top:14px}
+dialog h3 {margin-top:20px}
+dialog h3+p {margin-top:4px}
+.equation {background:#eaf7f3; padding:13px; color:#005a50; font-weight:600}
+.close {float:right; min-width:36px}
+@media (max-width:1100px) {
+  main.wrap {grid-template-columns:minmax(0,1fr) 355px; gap:16px}
+  .calculator {padding:0 18px}
+  .legend {gap:8px 14px; padding:6px 16px}
+  .legend span {gap:6px}
+  th:nth-child(2),td:nth-child(2) {display:none}
+  td small {display:block; margin-left:18px}
+}
+@media (max-width:940px) {
+  .wrap {max-width:800px}
+  main.wrap {display:flex; flex-direction:column; align-items:stretch; padding-top:16px}
+  #collapse {display:flex}
+  .map-title {gap:8px; padding:11px 16px}
+  .controls {flex:1; justify-content:flex-end}
+  #collapse {order:1}
+  #canvas {aspect-ratio:2.25; min-height:0}
+  .calculator {padding:0 20px}
+  .calculator .section-head {padding:10px 0}
+  #form {padding:14px 0; gap:12px}
+}
+@media (max-width:620px) {
+  .mast {gap:3px; padding:7px 0; min-height:52px}
+  h1 {font-size:1.08rem; gap:7px}
+  nav {gap:2px}
+  nav button {font-size:0; width:38px; gap:0}
+  nav button svg {width:20px; height:20px}
+  h2 {font-size:1.08rem}
+  .map-title {padding:12px 14px; gap:4px}
+  #coverage {font-size:.78rem; margin-top:1px}
+  #collapse {order:0; font-size:.79rem}
+  .controls {flex-basis:100%; justify-content:space-between}
+  .select {flex:1; font-size:.82rem}
+  select {width:100%; height:2.65em}
+
+  #canvas {aspect-ratio:2.42}
+  #canvas:has(.district) {aspect-ratio:2}
+  #canvas text {font-size:207px; letter-spacing:3px}
+  #canvas text.district {display:none}
+  #canvas path {stroke-width:.55px}
+  .zoom {margin:2px 5px 4px}
+  .zoom button {width:33px; min-height:32px; font-size:15px}
+  .credit {margin:2px 4px 4px 0; padding:2px 5px; font-size:.625rem}
+  #mapError {inset:0; background:white; line-height:1.15; font-size:.86rem}
+  .legend {display:grid; grid-template-columns:auto 1fr auto; padding:4px 9px; gap:6px; line-height:1.25; text-align:center; font-size:.73rem}
+  .legend span {align-self:start; gap:3px 5px; display:grid; grid-template-columns:1fr 1fr; align-items:center}
+  .legend span i {grid-row:1; grid-column:1; justify-self:end; width:10px; height:10px}
+  .legend span b {grid-row:1; grid-column:2; justify-self:start; color:var(--navy)}
+  .legend span em {grid-row:2; grid-column:1/-1}
+  .calculator {padding:0 15px}
+  .directory .section-head {padding:10px 12px}
+  .directory h2 {font-size:1rem}
+  th,td,th:first-child,td:first-child,th:last-child,td:last-child {padding:8px 5px}
+  th:first-child,td:first-child {padding-left:10px}
+  th:last-child,td:last-child {padding-right:10px}
+  table {font-size:.81rem; table-layout:fixed}
+  th {font-size:.75rem}
+  th:first-child {width:37%}
+  th small {display:block; font-size:.72rem}
+  td i {display:none}
+  td small {margin:0}
+  td button {display:block; overflow-wrap:anywhere}
+  .note {padding:10px 12px}
+  .pages {font-size:.77rem}
+  #selected {padding:8px 14px}
+  .net strong {font-size:1.27rem}
+}
+@media (max-width:365px) {
+  .map-title {padding:8px 10px}
+  #coverage {font-size:.7rem}
+  #collapse {gap:4px}
+  .calculator {padding:0 12px}
+  table {font-size:.75rem}
+  th {font-size:.69rem}
+
+  .legend {font-size:.72rem; padding:3px 5px; gap:3px}
+  .legend span {overflow-wrap:anywhere}
+}
+@media (max-height:620px) and (max-width:620px) {
+  .mast {min-height:45px; padding-block:4px}
+  main.wrap {padding-top:8px; gap:8px}
+  .map-title {padding:4px 10px 7px}
+  .map-title:has(#back[hidden]) #mapTitle {display:none}
+  .calculator .section-head {padding:4px 0}
+  #form .field {margin-top:3px; min-height:42px}
+  #form .field input {height:2.32em}
+  #form .field button {min-height:40px}
+  #form {gap:5px; padding:7px 0}
+}
+
+/* Reflow columns independently when users enlarge only the text. */
+.directory,.atlas,.calculator {container-type:inline-size}
+@container (max-width:41rem) {
+  th:nth-child(2),td:nth-child(2) {display:none}
+  td small {display:block}
+}
+@container (max-width:18rem) {
+  table,tbody,tr,td {display:block}
+  thead {position:absolute; clip-path:inset(100%); width:1px; height:1px; overflow:hidden}
+  tr {border-top:1px solid var(--line); padding:10px 14px}
+  td,td:first-child,td:last-child {border:none; padding:3px 0}
+  td:nth-child(n+3) {display:flex; justify-content:space-between; gap:3px; flex-wrap:wrap; text-align:right}
+  td:nth-child(n+3)::before {color:var(--muted); content:attr(data-label); text-align:left}
+  .controls,.controls .select {width:100%; flex-basis:100%}
+  .section-head {gap:2px}
+  #submit svg {display:none}
+  .field {padding:0 8px}
+  .field:has(#query)>svg {display:none}
+  #summary,.detail,.privacy,fieldset,.legend {overflow-wrap:anywhere}
+  .net strong {font-size:1.1rem}
+  select {width:100%}
+}
+@container (max-width:16rem) {
+  .legend {display:flex; text-align:left; padding:10px}
+  .legend span {display:flex; justify-content:flex-start; flex-wrap:wrap; gap:6px}
+  .legend span em {overflow-wrap:anywhere}
+  .legend span i {width:14px; height:14px}
+  .controls .select {width:100%}
+  .select svg:first-child {display:none}
+  select {padding-left:.45em}
+}
+
+.placeFields {display:grid; grid-template-columns:100%; gap:10px}
+.placeFields>* {min-width:0}
+#homeProvince {display:block; appearance:auto; width:100%; height:46px; font-size:1rem; padding:0 6px; margin-top:7px; font-weight:400}
+#choices {min-width:min(310px,90cqw); right:0; left:auto; width:100%}
+#useWage {width:100%; margin:0; color:var(--teal); font-weight:600}
+#alternatives legend {color:var(--navy)}
+#alternatives label:has(input[type=radio]) {padding:5px 0}
+@media (max-height:620px) and (max-width:620px) {
+  .placeFields {grid-template-columns:minmax(0, .85fr) minmax(0, 1.15fr);gap:6px}
+  #homeProvince {margin-top:3px; height:42px}
+  #picker .field>svg {display:none}
+  #picker .field {padding-left:6px; gap:0}
+  #picker .field input {text-overflow:ellipsis}
+  #showOptions {width:30px}
+  @container (max-width:15rem) {
+    .placeFields {grid-template-columns:100%}
+  }
+}
+
+/* Wage status is independent of the UMK/UMP map colours. */
+.reviewMark,#reviewList {color:#874609; font-size:.81rem; font-weight:650; line-height:1.35}
+.reviewMark::before,#reviewList::before {content:""; display:inline-block; width:.48rem; height:.48rem; border:2px solid currentColor; transform:rotate(45deg); margin:0 .45rem 1px 2px; box-sizing:border-box}
+#reviewList {margin-left:auto; min-height:44px; gap:2px; text-decoration:underline; text-underline-offset:4px}
+#reviewList:hover {color:#562a00}
+.reviewNotice,#workspace .reviewNotice {background:#fff4dc; color:#753909; padding:10px 12px; font-size:.875rem; line-height:1.48; border-radius:5px; overflow-wrap:anywhere}
+#workspace .reviewNotice {margin-block:10px}
+#reviewDialog {width:min(94vw,510px); padding:0; max-height:82dvh; overscroll-behavior:contain}
+.reviewTop {position:sticky; top:0; background:white; border-bottom:1px solid var(--line); padding:18px 20px}
+.reviewTop h2 {min-height:44px}
+.reviewTop p,#reviewGroups p {font-size:.9rem; margin:4px 0}
+#reviewGroups {padding:0 20px 18px}
+#reviewGroups h3 {color:var(--teal)}
+#reviewGroups p {margin-bottom:12px}
+#reviewGroups button {width:100%; min-height:46px; padding:8px 4px; justify-content:space-between; font-weight:500; text-align:left; border-top:1px solid var(--line); scroll-margin-top:12rem}
+#reviewGroups button:hover {background:#edf8f6}
+#reviewGroups strong {font-size:.8rem; color:var(--muted)}
+#reviewDialog .close,nav button {min-width:44px; min-height:44px}
+#useWage {min-height:44px; background:#f1faf8; border-color:#a1cfc4}
+#useWage:hover {background:#dff4ef}
+#rows td:last-child {font-weight:600}
+#rows td .reviewMark {font-size:.77rem}
+@media (max-width:620px) {
+  #reviewList {font-size:.76rem; max-width:8.3rem; text-align:left}
+  .legend {min-height:48px}
+  .legend:not(:has(#reviewList:not([hidden]))) {grid-template-columns:1fr 1fr}
+  .legend span em {font-size:.76rem}
+  .legend span b {font-size:.86rem}
+  nav {gap:0}
+  #reviewGroups,.reviewTop {padding-inline:14px}
+}
+@media (max-width:365px) {
+  #reviewList {max-width:6rem; font-size:.72rem}
+  .legend span em {font-size:.71rem}
+  nav button {min-width:36px}
+}

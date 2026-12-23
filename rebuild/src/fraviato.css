@@ -1,0 +1,115 @@
+@font-face{font-family:Gabarito;src:url("gabarito.woff2") format("woff2");font-weight:400 900;font-display:swap}
+:root{
+ --navy:#17162c;--muted:#525161;--line:#dedfd9;--teal:#006737;--focus:#006737;
+ --both:#087947;--media:#1ad673;--ink:#0b3020;--wash:#e9f8ef;
+ font-family:Gabarito,"Segoe UI",sans-serif;background:#faf9f6
+}
+body{font-family:inherit}
+button,input,select,textarea{font-family:inherit}
+.wrap{width:min(92%,1120px)}
+header{background:white;color:var(--navy);border-bottom:1px solid var(--line)}
+.mast h1{gap:16px;letter-spacing:-.03em;font-size:1.28rem}
+.mast nav{gap:18px}
+.mast nav button{color:var(--muted);font-weight:500}
+.mast nav button:hover{color:var(--teal)}
+.mast nav button:focus-visible{outline-color:var(--focus)}
+main.wrap{display:grid;grid-template-columns:minmax(0,1fr);padding-top:32px;gap:24px}
+main.wrap>*{grid-column:1;grid-row:auto;order:0}
+main.wrap .calculator,main.wrap:has(#errors:not([hidden])) .calculator{padding:0;background:none;border:none;grid-row:auto}
+.card,dialog{border-radius:16px}
+.calculator .section-head{padding:0;border:0}
+#calcTitle,#workspace .toolTitle h2{font-size:clamp(30px,3.5vw,48px);line-height:1.09;font-weight:700;letter-spacing:-.035em;max-width:26em}
+.intro,#workspace .toolTitle p{font-size:17px;color:var(--muted);margin:10px 0 24px}
+.simulation{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);align-items:start;gap:28px}
+#form,.receipt{border-radius:16px;border:1px solid var(--line);background:white;padding:26px;min-width:0}
+#form{gap:18px}
+#form .placeFields{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:16px}
+#form .field,#workspace select,#workspace input[type=text],#homeProvince,.controls select{border-color:#828787;border-radius:12px}
+#form .field:focus-within,#workspace select:focus,#workspace input[type=text]:focus{border-color:var(--teal)}
+#form .field:has([aria-invalid=true]),#workspace [aria-invalid=true]{border-color:#aa3421}
+#form .field{min-height:48px;margin-top:7px}
+#choices{min-width:100%;overflow:hidden;border-radius:12px}
+#options{scrollbar-width:thin}
+#options [role=option]{display:grid;gap:3px;align-content:center;min-height:44px;padding:10px 14px;line-height:1.35;overflow-wrap:anywhere}
+#options .reviewMark{display:block}
+#options [role=option][aria-selected=true]{background:var(--wash);color:var(--teal)}
+#alternatives{padding:14px 16px;background:#f3f8f3;border:0;border-radius:12px}
+#form #alternatives label{min-height:40px}
+#submit,.primary{border-radius:12px;min-height:48px;font-size:16px;font-weight:600}
+#submit:hover,.primary:hover{background:var(--ink)}
+#useWage,.outline{background:var(--wash);color:var(--teal);border-color:var(--teal)}
+.receipt{position:sticky;top:16px;padding-top:0}
+#result,.answer{background:var(--ink);color:white;padding:24px 26px;border-radius:16px}
+#result{margin:0 -26px 8px;border-radius:16px 16px 0 0}
+#result.negative{background:#632b21;color:white}
+.net{display:block}
+.net strong,.answer strong{display:block;font-size:clamp(2rem,3.4vw,3rem);color:var(--media);letter-spacing:-.03em;line-height:1.2;margin:6px 0;overflow-wrap:anywhere}
+.negative strong{color:white}
+#summary,.answer p{font-size:15px;color:#f4fbf7}
+#share{padding:14px 0;color:var(--muted);font-size:14px}
+.ratio{height:10px;overflow:hidden;border-radius:5px;margin-bottom:8px;background:var(--media)}
+.ratio progress{display:block;width:100%;height:100%;border:0;appearance:none;background:transparent;color:var(--ink)}
+progress::-webkit-progress-bar{background:transparent}
+progress::-webkit-progress-value{background:var(--ink)}
+progress::-moz-progress-bar{background:var(--ink)}
+.why{padding:12px 0;font-size:15px;color:var(--muted)}
+.why summary{cursor:pointer;color:var(--teal);font-weight:600}
+.why p{margin-top:8px}
+#workspace .toolTitle{margin:26px 0 20px}
+.balance{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:16px;background:var(--wash);border-radius:12px;color:var(--ink);margin-bottom:18px}
+#workspace .panel h3{font-weight:600;font-size:20px}
+@media(max-width:940px){
+ .simulation{grid-template-columns:100%;gap:16px}
+ .receipt{position:static}
+ .calculator{max-width:640px;width:100%;margin:auto}
+ main.wrap{padding-top:22px}
+}
+@media(max-width:620px){
+ .mast nav{gap:2px}
+ .mast h1{font-size:1.06rem;gap:12px;flex-wrap:nowrap}
+ .mast h1 img{width:24px;height:24px}
+ .mast nav button{min-width:40px;width:40px}
+ #form .placeFields{grid-template-columns:100%;gap:14px}
+ #form,.receipt{padding:18px}
+ .receipt{padding-top:0}
+ #result{margin:0 -18px 6px;padding:20px}
+ #form{gap:16px}
+ .intro,#workspace .toolTitle p{font-size:16px;margin:8px 0 18px}
+ #calcTitle{font-size:clamp(24px,7.2vw,30px)}
+ #reset{font-size:14px}
+ .calculator .section-head{gap:5px}
+ main.wrap{gap:18px}
+}
+@media(max-width:370px){.mast h1{font-size:.92rem}.mast nav button{min-width:36px;width:36px}.mast{gap:4px}}
+
+
+.why summary,.editPlan{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}
+
+#useWage,.outline{border-radius:12px}
+#outcome,#plan,#result{scroll-margin-top:16px}
+#outcome{margin-bottom:24px}
+#workspace .editPlan{justify-self:start;background:white;color:var(--ink);padding:8px 16px;border-radius:12px;margin-top:10px}
+#workspace .answer p{color:white}
+#workspace .answer strong{color:var(--media)}
+#workspace .answer details summary{color:white}
+#workspace .explain{background:var(--wash);color:var(--ink);border-radius:12px}
+#workspace .answer .editPlan:focus-visible{outline-color:white}
+#canvas text{font-family:Gabarito,"Segoe UI",sans-serif}
+@media(max-width:940px){
+ #workspace .atlasGrid{grid-template-columns:100%}
+ .atlasGrid section:has(#rankList){grid-row:1}
+ #rankList{max-height:360px}
+}
+@media(max-width:620px){
+ #form #alternatives label{min-height:36px}
+ #form{gap:13px}
+ #alternatives{padding:6px 12px}
+ .intro{font-size:15px;margin:4px 0 14px}
+}
+
+
+@media(min-width:941px){
+ #workspace .answer:has(>strong){grid-template-columns:minmax(0,1fr) auto;align-items:center}
+ #workspace .answer:has(>strong)>:not(button){grid-column:1}
+ #workspace .answer:has(>strong)>.editPlan{grid-column:2;grid-row:1/4;align-self:center;margin:0}
+}

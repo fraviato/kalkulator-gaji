@@ -1,0 +1,289 @@
+/* Shared calculator layout. Keep results alongside the inputs until tablet width. */
+#workspace .planner,.dataGrid,.simulation{
+ display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);align-items:start;gap:28px
+}
+#workspace .toolTitle{margin:24px 0 0}
+#workspace .toolTitle p,.intro{margin:8px 0 24px}
+#workspace .planner #plan{display:grid;padding:24px;gap:16px;grid-template-columns:minmax(0,1fr)}
+.scenario,.run,.budgetItems{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+#workspace .scenario+.scenario,.offer+.offer{border-top:1px solid var(--line);padding-top:15px}
+#workspace .planner .inputs,#workspace .dataGrid .filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+#workspace .dataGrid .filters>label:last-child{grid-column:1/-1}
+#workspace .planner .inputs>label:only-child{grid-column:1/-1}
+#workspace #plan summary,#adjustHome summary,#exploreMap>summary,.manual summary,.dataGrid summary,.morePeriods summary{color:var(--teal);font-size:15px;font-weight:600}
+#workspace #plan details[open]>summary,.dataGrid details[open]>summary,#adjustHome[open]>summary{margin-bottom:10px}
+#workspace .scenario>details{margin-block:-5px}
+#workspace .scenario .workSettings{margin-bottom:-8px}
+#workspace .scenario>details+details{border-top:1px solid var(--line)}
+#workspace #plan .offer>summary{display:none}
+#workspace .planner .run{position:static;gap:12px}
+#workspace #plan .primary{width:100%}
+#workspace .results,.dataResult{position:sticky;top:16px}
+#workspace #outcome{margin:0;scroll-margin:16px}
+#workspace .planner .answer,.dataResult .answer{display:block;margin:0 0 14px}
+#workspace .answer .editPlan{display:none}
+#workspace .planner .answer>strong,.dataResult .answer strong,#workspace .targets>div:first-child strong{font-size:clamp(30px,3.3vw,42px);font-weight:700}
+#workspace .planner .answer p,.dataResult .answer p{font-size:15px}
+#workspace .targets,.results .split,#profiles.split,.results .periods{grid-template-columns:minmax(0,1fr);gap:12px}
+#workspace .targets>div+div{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between;border-top:1px solid #ffffff44;padding-top:10px}
+#workspace .targets>div+div strong{color:white;font-size:18px}
+.results>.manual,.dataResult>.manual,.results .morePeriods{margin:10px 0;padding:0 12px}
+.results .morePeriods .periods{margin-top:8px}
+#workspace .results .panel,#workspace .dataResult .panel{gap:10px;padding:20px}
+#workspace .results .metric{padding:6px 0}
+#workspace .results .panel h3{font-size:18px}
+#workspace #guide{background:var(--ink);color:white;padding:26px}
+#workspace #guide h3{border:0;padding:0}
+#workspace #guide p{color:white}
+#plan .budgetItems label{display:flex;flex-direction:row;align-items:center;gap:12px}
+#plan .budgetItems .ctrl{width:50%;flex:none}
+#plan .budgetTotal,.estimate{display:grid;gap:3px;background:var(--wash);padding:12px 16px;border-radius:12px;color:var(--ink);font-size:14px}
+#plan .budgetTotal strong,.estimate strong{font-size:19px}
+#plan [id$=list] .budgetTotal{margin:8px 0}
+#plan [id$=extra]{margin-top:8px}
+#exploreMap{padding:8px 20px}
+#exploreMap[open]>.card{margin-block:15px}
+#form #useWage{background:none;justify-self:start;border:0;padding:0;text-align:left;margin:-10px 0;font-size:14px}
+#form{gap:16px}
+#adjustHome{margin:-6px 0}
+#rankList{max-height:374px;overflow:auto}
+#regionCompare{margin-bottom:12px}
+#workspace #regionCompare:not([open]){padding-block:4px}
+#workspace .dataControls #scopeNotice:empty{display:none}
+#workspace .dataGrid .dataControls{gap:12px}
+#workspace #optionalMap .geoHead{gap:12px;margin:10px 0}
+#workspace .dataGrid .dataResult .answer h3{border:none}
+#workspace #plan .payBlock{border:0;padding:0}
+#workspace .scenario [id$=gross]:not([hidden]){gap:8px}
+#workspace .scenario [id$=gross]:has([id$=base][hidden]) .hint{display:none}
+#workspace #plan .scenario [id$=gross] summary{margin-block:-6px}
+#workspace .budget [id$=costs]{gap:14px}
+#workspace #plan .hint{overflow-wrap:anywhere}
+@media(max-width:940px){
+ #workspace .planner,.dataGrid,.simulation{grid-template-columns:minmax(0,1fr);gap:16px}
+ #workspace #screen{max-width:640px;margin:auto}
+ #workspace .results,.dataResult{position:static}
+ #workspace .answer .editPlan{display:flex;margin-top:12px}
+ #workspace #plan .offer>summary{display:flex;color:var(--navy)}
+ .offer>summary strong{display:block;font-size:20px;color:var(--teal);margin-top:4px}
+ #workspace .offer h3{display:none}
+ #workspace .toolTitle{margin-top:16px}
+ #workspace .compare .offer+.offer{padding-top:12px}
+}
+@media(max-width:600px){
+ #workspace .planner #plan,#workspace .dataControls{padding:18px;gap:14px}
+ #workspace .planner .inputs,#workspace .dataGrid .filters{grid-template-columns:minmax(0,1fr);gap:12px}
+ #workspace #plan .inputs:has([id$=type]){grid-template-columns:minmax(0,.85fr) minmax(0,1.25fr);gap:10px}
+ #workspace #plan .inputs:has([id$=type]) select{padding-left:10px;padding-right:34px}
+ #workspace #plan .inputs:has([id$=type]) input,#workspace #plan .budgetItems input{padding:0 8px 0 34px}
+ #workspace #plan .currency:before{left:9px}
+ #workspace #plan .percent:before{left:auto}
+ #workspace #plan .scenario{gap:12px}
+ #workspace .toolTitle p,.intro{margin-bottom:18px;font-size:16px}
+ #workspace .toolTitle h2{font-size:29px}
+ #workspace #plan .budgetItems label{font-size:14px}
+ #workspace .planner .answer,.dataResult .answer{padding:18px}
+ #workspace .results .panel,#workspace .dataResult .panel{padding:16px}
+ #workspace .planner .answer>strong,.dataResult .answer strong,#workspace .targets>div:first-child strong{font-size:30px}
+ #exploreMap{padding:4px 12px}
+ #form{gap:14px}
+}
+@media(max-width:365px){
+ #workspace .planner #plan,#workspace .dataControls{padding:13px}
+ #workspace #plan .inputs:has([id$=type]){grid-template-columns:100%}
+ #workspace #plan .budgetItems .ctrl{width:55%}
+ #workspace #plan .budgetItems input{font-size:14px}
+}
+
+#workspace .results>.fold,#workspace #outcome>details{padding-inline:12px;margin-top:8px}
+#workspace .results>.fold summary,#outcome>details>summary{color:var(--teal);font-weight:600;font-size:15px}
+#workspace #outcome>details[open]>summary{margin-bottom:12px}
+#workspace .budgetModes{display:flex;gap:10px}
+#workspace .budgetModes button{flex:1;border:1px solid #828787;border-radius:10px;font-size:15px;padding:6px;min-height:46px}
+#workspace .budgetModes [aria-pressed=true]{background:var(--wash);color:var(--teal);border-color:var(--teal)}
+#workspace .budget #acosts{gap:8px}
+#workspace .budget #alist .budgetTotal{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap}
+#workspace .budget .budgetItems{gap:10px}
+#workspace #plan .offer:not([open])>summary{margin:0}
+#workspace .dataControls .answer{padding:16px 18px;margin:0}
+#workspace .dataControls .answer h3{padding:0;border:0}
+#workspace .dataControls .answer strong{font-size:30px}
+#workspace .dataControls .answer p{font-size:14px}
+#workspace .answer strong{overflow-wrap:anywhere}
+#workspace .dataGrid .filters>label{grid-column:auto}
+@media(max-width:940px){
+ #workspace .dataGrid .filters>label{grid-column:1/-1}
+ #workspace .dataControls #rankList{max-height:300px}
+}
+
+.mast h1 button{font:inherit;letter-spacing:inherit;color:inherit;gap:inherit;white-space:nowrap}
+#workspace{padding-top:10px}
+#workspace .toolTitle{margin-top:24px}
+#workspace .planner .results>.fold{margin-block:4px}
+#workspace .planner .results .morePeriods .hint{margin-bottom:12px}
+#workspace .budget .budgetTotal{padding-block:8px}
+@media(max-width:940px){
+ #workspace .toolTitle{margin-top:14px}
+ #workspace .toolTitle p{margin:8px 0 16px}
+}
+@media(max-width:540px){
+ #workspace .budget .budgetItems{gap:8px}
+ #workspace .budget #alist>.hint{font-size:13px;margin-top:4px}
+ #workspace .budget #acosts{gap:4px}
+ #workspace #plan .budgetModes button{font-size:14px}
+}
+
+/* Flexible text layer, native picker and a fixed 20 px chevron. */
+#workspace .wrapChoice,.wrapChoice.ctrl,.controls .wrapChoice{
+ position:relative;display:block;min-width:0;max-width:100%;align-self:stretch
+}
+.wrapChoice .choiceText{
+ display:flex;align-items:center;min-height:48px;width:100%;padding:10px 46px 10px 14px;
+ background:white;border:1px solid #828787;border-radius:12px;color:var(--navy);
+ font:400 1rem/1.35 Gabarito,"Segoe UI",sans-serif;overflow-wrap:anywhere;
+ white-space:normal;text-align:left;pointer-events:none
+}
+.controls .wrapChoice .choiceText{padding-left:46px}
+#workspace .wrapChoice select,.wrapChoice #homeProvince,.controls .wrapChoice select{
+ position:absolute;inset:0;width:100%;height:100%;min-height:0;margin:0;
+ background:transparent;border:0;opacity:0;cursor:pointer
+}
+.wrapChoice:has(select:focus-visible) .choiceText{
+ outline:3px solid var(--teal);outline-offset:2px
+}
+.wrapChoice:has(select:disabled) .choiceText{background:#f5f5f3;color:var(--muted)}
+.wrapChoice:has(select[aria-invalid=true]) .choiceText{border-color:#aa3421}
+.wrapChoice:has(select:not(:disabled):hover) .choiceText{border-color:var(--teal)}
+#workspace .inputs:has(.wrapChoice),#workspace .filters:has(.wrapChoice){align-items:start}
+#workspace label:has(.wrapChoice){justify-content:flex-start;align-self:start}
+#workspace .choiceNotice{display:block;text-align:left;line-height:1.4}
+#picker .queryValue{display:grid;align-items:center;position:relative;flex:1;min-width:0;color:var(--navy);font:400 1rem/1.35 Gabarito,"Segoe UI",sans-serif}
+#picker #chosenName{display:block;white-space:normal;overflow-wrap:anywhere;min-width:0;padding:10px 0;color:inherit;font:inherit}
+#picker #chosenName:empty{display:none}
+#form #picker #chosenName:not(:empty)+input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:text}
+#picker .queryValue:has(input:focus) #chosenName:not(:empty){background:var(--wash)}
+#form #picker .field{height:auto;min-height:48px;gap:12px;padding-left:14px}
+#form #showOptions{height:auto;align-self:stretch;min-height:46px}
+#workspace #provincialWage{border-top:1px solid #ffffff55;padding-top:10px;margin-top:10px;font-size:1rem;line-height:1.45}
+#workspace .planner #plan,.dataControls{container-type:inline-size}
+@container (max-width: 460px){
+ #workspace .planner #plan .scenario .inputs:has(select[id$=prov],select[id$=workProv]),
+ #workspace .dataGrid .dataControls .filters{grid-template-columns:minmax(0,1fr)}
+}
+@media(min-width:941px) and (max-width:1180px),(min-width:621px) and (max-width:720px){
+ #form .placeFields{grid-template-columns:minmax(0,1fr)}
+}
+@media(forced-colors:active){
+ .wrapChoice .pickArrow{display:block}
+ .wrapChoice:has(select:focus-visible) .choiceText{outline-color:Highlight}
+}
+
+/* A wrapping options list where the browser supports customizable selects.
+   Other browsers use their own native picker. */
+@supports (appearance:base-select) and selector(::picker(select)){
+ #workspace .wrapChoice select,.wrapChoice #homeProvince,.controls .wrapChoice select,
+ .wrapChoice select::picker(select){appearance:base-select}
+ .wrapChoice select::picker(select){
+   background:white;color:var(--navy);border:1px solid #adbab2;border-radius:12px;
+   box-shadow:0 6px 20px #0b302019;padding:4px;max-height:min(44dvh,360px);
+   width:anchor-size(width);max-width:calc(100vw - 20px);overflow:auto;
+   overscroll-behavior:contain;scrollbar-width:thin;opacity:1
+ }
+ .wrapChoice option{display:flex;white-space:normal;overflow-wrap:anywhere;
+   font:400 1rem/1.35 Gabarito,"Segoe UI",sans-serif;padding:10px;min-height:44px;
+   border-radius:8px;align-items:center;cursor:pointer}
+ .wrapChoice option::checkmark{display:none}
+ .wrapChoice option:checked{color:var(--teal);background:var(--wash);font-weight:600}
+ .wrapChoice option:hover{background:#f2f6f2}
+ .wrapChoice option:focus-visible{outline:2px solid var(--teal);outline-offset:-2px}
+ .wrapChoice option:disabled{color:var(--muted);opacity:.7;cursor:default}
+}
+
+
+/* Shortcuts after the main calculation. */
+.moreTools{margin-top:12px}
+#moreTitle{font-size:clamp(1.5rem,2.3vw,2rem);letter-spacing:-.025em;line-height:1.2;margin:0 0 18px}
+.toolGrid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.toolCard{
+  display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;
+  min-width:0;gap:0;text-align:left;overflow-wrap:anywhere;
+  background:white;color:var(--navy);border:1px solid var(--line);border-radius:16px;
+  transition:border-color .16s,box-shadow .16s
+}
+.toolArt{
+  display:grid;place-items:center;min-height:126px;aspect-ratio:1.32;
+  border-radius:15px 15px 0 0;overflow:hidden;background:var(--paperTint)
+}
+.toolArt img{width:74%;height:90%;object-fit:contain;min-height:0;transition:transform .18s ease-out}
+.toolCard{--paperTint:#e3f6e9}
+#form .basisNote,#plan .basisNote{font-size:14px;line-height:1.5;padding:10px 12px;margin:8px 0;border-left:3px solid var(--teal);background:#f2f8e9;color:var(--navy)}
+.toolName{display:flex;align-items:center;justify-content:space-between;gap:6px;margin:15px 14px 6px;font-size:1.08rem;letter-spacing:-.025em;line-height:1.25;font-weight:650}
+.toolName .uiIcon{color:var(--teal)}
+.toolDescription{margin:0 14px 18px;font-size:.91rem;line-height:1.4;font-weight:400;color:var(--muted)}
+.toolCard:is(:hover,:focus-visible){border-color:var(--teal);box-shadow:0 4px 14px #0b30200c}
+.toolCard:active{background:var(--wash)}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ .toolCard:hover img{transform:translateY(-3px) rotate(-4deg)}
+}
+@media(max-width:1150px){
+ .toolGrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .toolArt{aspect-ratio:auto;height:152px}
+ .toolArt img{height:136px}
+}
+@media(max-width:940px){.moreTools{width:100%;max-width:640px;margin:10px auto 0}.toolArt{height:134px}.toolArt img{height:118px}}
+@media(max-width:620px){
+ .toolGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .toolArt{min-height:0;height:clamp(104px,32vw,145px)}
+ .toolArt img{height:clamp(92px,29vw,130px)}
+ .toolName{margin:12px 12px 5px;font-size:1rem}
+ .toolDescription{margin:0 12px 14px;font-size:.875rem}
+ #moreTitle{margin-bottom:14px}
+}
+@media(max-width:355px){.toolName{margin-inline:9px}.toolDescription{margin-inline:9px}.toolGrid{gap:10px}}
+@media(max-width:19rem){.toolGrid{grid-template-columns:1fr}}
+
+#workspace .moreTools{margin-top:32px}
+#workspace .toolTitle{align-items:baseline;flex-wrap:nowrap;gap:16px}
+#workspace .toolTitle>div{flex:1}
+#workspace #clearAll{flex:none;border-radius:8px;align-self:flex-start}
+#workspace #clearAll:hover{background:#fff1e9}
+@media(max-width:720px){
+ #workspace .toolTitle{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 10px}
+ #workspace .toolTitle>div{display:contents}
+ #workspace .toolTitle h2{grid-column:1/-1}
+ #workspace .toolTitle p{grid-column:1;grid-row:2}
+ #workspace #clearAll{grid-column:2;grid-row:2;align-self:start}
+}
+@media(max-width:365px){#workspace #clearAll{font-size:.8rem;gap:4px}}
+
+/* Global navigation and creator credit */
+.mast nav button:focus-visible{outline-color:var(--teal)}
+.siteFooter{border-top:1px solid var(--line);background:white;margin-top:16px}
+.siteFooter .wrap{display:flex;align-items:center;justify-content:space-between;gap:32px;padding:26px 0}
+.siteFooter p{margin:0;font-size:15px;line-height:1.5;max-width:68ch}
+#footerSources{background:none;border:0;padding:0;min-height:44px;font:inherit;font-weight:600;color:var(--teal);text-decoration:underline;text-underline-offset:3px;text-align:left}
+#sources .bpsCredits{padding-left:1.5em;overflow-wrap:anywhere}
+.bpsCredits li{margin-bottom:1em}
+.bpsCredits small{display:block;color:var(--muted);font-size:.9em}
+.siteFooter .creator{display:flex;align-items:center;gap:5px;flex-shrink:0}
+.creator a{display:inline-flex;align-items:center;gap:4px;color:var(--teal);font-weight:600;text-decoration:none;min-height:44px}
+.creator a:is(:hover,:focus-visible){text-decoration:underline;text-underline-offset:3px}
+.creator .uiIcon{width:16px;height:16px;transform:rotate(-45deg)}
+@media(max-width:940px){
+ .siteFooter .wrap{max-width:640px;flex-direction:column;align-items:start;gap:8px;padding:22px 0 14px}
+}
+@media(max-width:620px){
+ .mast nav button{width:44px;min-width:44px}
+ .siteFooter p{font-size:14px}
+}
+
+#plan .riskHelp{grid-column:1/-1;margin:0}
+#workspace .targets>div p{flex-basis:100%;font-size:15px;line-height:1.45;margin:5px 0 0}
+#workspace .toolTitle>div,.toolName{min-width:0;overflow-wrap:anywhere}
+@media(max-width:620px){
+ #workspace .toolTitle p{grid-column:1/-1;margin-bottom:4px}
+ #workspace #clearAll{grid-column:1/-1;grid-row:3;justify-self:end}
+ .section-head #reset{margin-left:auto}
+}
+#mapFiles{list-style:none;margin:8px 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:0 12px}
+#mapFiles a{display:flex;align-items:center;min-height:44px;overflow-wrap:anywhere}

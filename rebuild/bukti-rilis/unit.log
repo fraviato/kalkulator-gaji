@@ -1,0 +1,77 @@
+
+> test
+> python -B build.py && python -B -m unittest discover -s tests && node --test tests/money.test.js tests/finance.test.js
+
+Peta 514 wilayah | UMP 2021�2026 | UMK Jabar 2024�2026 | 38 + 27 indikator
+38 provinsi | 416 kabupaten + 98 kota | 514 kode & osmId unik | 10 alias
+514 Susenas lokal | 253 UMK | 261 acuan UMP
+5 pembulatan Jabar | 14 cek silang BSU | matriks 514 cocok | hash & relasi 38 + 27 geometri cocok
+stats          22838 B | gzip    9884 B
+peta11        126760 B | gzip   50926 B
+peta12        213187 B | gzip   86233 B
+peta13        133809 B | gzip   53792 B
+peta14         76108 B | gzip   32037 B
+peta15         39003 B | gzip   15309 B
+peta16        142100 B | gzip   56394 B
+peta17         55403 B | gzip   22980 B
+peta18        182587 B | gzip   72698 B
+peta19         60516 B | gzip   24699 B
+peta21        141614 B | gzip   53963 B
+peta31         55182 B | gzip   21620 B
+peta33        207723 B | gzip   82659 B
+peta34         45462 B | gzip   18740 B
+peta35        176765 B | gzip   67885 B
+peta36         76025 B | gzip   30182 B
+peta51         77852 B | gzip   32732 B
+peta52        102183 B | gzip   41071 B
+peta53        133966 B | gzip   52954 B
+peta61        146262 B | gzip   58921 B
+peta62         71635 B | gzip   29373 B
+peta63         71768 B | gzip   30173 B
+peta64        108153 B | gzip   44877 B
+peta65         67944 B | gzip   28752 B
+peta71         92308 B | gzip   34930 B
+peta72        175267 B | gzip   70063 B
+peta73        126196 B | gzip   50082 B
+peta74        183991 B | gzip   71756 B
+peta75         63197 B | gzip   25748 B
+peta76         62011 B | gzip   24987 B
+peta81        108030 B | gzip   43376 B
+peta82        128947 B | gzip   50610 B
+peta91        105274 B | gzip   40544 B
+peta92        148567 B | gzip   58704 B
+peta93         46354 B | gzip   20006 B
+peta94         97841 B | gzip   41225 B
+peta95         62384 B | gzip   25194 B
+peta96        220976 B | gzip   84013 B
+wilayah        51160 B | gzip    5300 B
+lokal          43160 B | gzip    6579 B
+provinsi         913 B | gzip     522 B
+umk           144912 B | gzip    9606 B
+indonesia     153041 B | gzip   60768 B
+jabar         222470 B | gzip   90695 B
+........
+Peta 514 wilayah | UMP 2021�2026 | UMK Jabar 2024�2026 | 38 + 27 indikator
+38 provinsi | 416 kabupaten + 98 kota | 514 kode & osmId unik | 10 alias
+514 Susenas lokal | 253 UMK | 261 acuan UMP
+5 pembulatan Jabar | 14 cek silang BSU | matriks 514 cocok | hash & relasi 38 + 27 geometri cocok
+----------------------------------------------------------------------
+Ran 8 tests in 2.235s
+
+OK
+✔ TER dan PKP pada batas lapisan (1.4864ms)
+✔ PPh 21, iuran, batas JKN dan JP 2026 (0.4365ms)
+✔ rekonsiliasi 8 status × 12 bulan bonus × 3 gaji (4.0126ms)
+✔ masukan, target dan gaji setara (1.5268ms)
+✔ statistik kode nasional, pemekaran, lokal dan tanpa data (4.6853ms)
+✔ upah 2026 dipisahkan dari pembanding pemagangan (2.5084ms)
+✔ validasi seluruh teks dan batas rupiah (0.694ms)
+✔ 27 wilayah Jawa Barat × 3 batas (2.0782ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 145.1744

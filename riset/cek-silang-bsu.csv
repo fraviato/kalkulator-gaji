@@ -1,0 +1,260 @@
+﻿code,name,province,page,basis,idr
+11.09,Kabupaten Simeulue,Aceh,6,UMP,3932552.00
+11.10,Kabupaten Aceh Singkil,Aceh,6,UMP,3932552.00
+11.01,Kabupaten Aceh Selatan,Aceh,6,UMP,3932552.00
+11.02,Kabupaten Aceh Tenggara,Aceh,6,UMP,3932552.00
+11.03,Kabupaten Aceh Timur,Aceh,6,UMP,3932552.00
+11.04,Kabupaten Aceh Tengah,Aceh,6,UMP,3932552.00
+11.05,Kabupaten Aceh Barat,Aceh,6,UMP,3932552.00
+11.06,Kabupaten Aceh Besar,Aceh,6,UMP,3932552.00
+11.07,Kabupaten Pidie,Aceh,6,UMP,3932552.00
+11.11,Kabupaten Bireuen,Aceh,7,UMP,3932552.00
+11.08,Kabupaten Aceh Utara,Aceh,7,UMP,3932552.00
+11.12,Kabupaten Aceh Barat Daya,Aceh,7,UMP,3932552.00
+11.13,Kabupaten Gayo Lues,Aceh,7,UMP,3932552.00
+11.15,Kabupaten Nagan Raya,Aceh,7,UMP,3932552.00
+11.14,Kabupaten Aceh Jaya,Aceh,7,UMP,3932552.00
+11.17,Kabupaten Bener Meriah,Aceh,7,UMP,3932552.00
+11.18,Kabupaten Pidie Jaya,Aceh,7,UMP,3932552.00
+11.72,Kota Sabang,Aceh,7,UMP,3932552.00
+11.74,Kota Langsa,Aceh,7,UMP,3932552.00
+11.73,Kota Lhokseumawe,Aceh,7,UMP,3932552.00
+11.75,Kota Subulussalam,Aceh,7,UMP,3932552.00
+11.16,Kabupaten Aceh Tamiang,Aceh,7,UMK,3978204.00
+11.71,Kota Banda Aceh,Aceh,7,UMK,4162965.00
+12.03,Kabupaten Tapanuli Selatan,Sumatera Utara,7,UMK,3567941.00
+12.01,Kabupaten Tapanuli Tengah,Sumatera Utara,7,UMK,3509004.00
+12.10,Kabupaten Labuhan Batu,Sumatera Utara,7,UMK,3748181.00
+12.09,Kabupaten Asahan,Sumatera Utara,7,UMK,3531361.00
+12.06,Kabupaten Karo,Sumatera Utara,7,UMK,3843153.00
+12.07,Kabupaten Deli Serdang,Sumatera Utara,7,UMK,4041543.00
+12.18,Kabupaten Serdang Bedagai,Sumatera Utara,7,UMK,3605983.00
+12.19,Kabupaten Batu Bara,Sumatera Utara,7,UMK,3970000.00
+12.22,Kabupaten Labuhan Batu Selatan,Sumatera Utara,7,UMK,3690000.00
+12.23,Kabupaten Labuhan Batu Utara,Sumatera Utara,7,UMK,3603415.00
+12.73,Kota Sibolga,Sumatera Utara,8,UMK,3668667.50
+12.71,Kota Medan,Sumatera Utara,8,UMK,4335198.00
+14.04,Kabupaten Indragiri Hilir,Riau,8,UMP,3780495.85
+14.10,Kabupaten Kepulauan Meranti,Riau,8,UMP,3780495.85
+14.09,Kabupaten Kuantan Singingi,Riau,8,UMK,3949466.98
+14.02,Kabupaten Indragiri Hulu,Riau,8,UMK,3988406.32
+14.07,Kabupaten Rokan Hilir,Riau,8,UMK,3783052.90
+14.05,Kabupaten Pelalawan,Riau,8,UMK,3894260.59
+14.08,Kabupaten Siak,Riau,8,UMK,4001327.33
+14.01,Kabupaten Kampar,Riau,8,UMK,3898210.70
+14.06,Kabupaten Rokan Hulu,Riau,8,UMK,3819353.01
+14.03,Kabupaten Bengkalis,Riau,8,UMK,4155317.75
+14.71,Kota Pekanbaru,Riau,8,UMK,3998179.46
+14.72,Kota Dumai,Riau,8,UMK,4431174.69
+15.03,Kabupaten Sarolangun,Jambi,8,UMK,3533562.00
+15.05,Kabupaten Muaro Jambi,Jambi,8,UMK,3651917.00
+15.06,Kabupaten Tanjung Jabung Barat,Jambi,8,UMK,3551430.00
+15.71,Kota Jambi,Jambi,8,UMK,3868963.00
+16.01,Kabupaten Ogan Komering Ulu,Sumatera Selatan,8,UMP,3942963.00
+16.02,Kabupaten Ogan Komering Ilir,Sumatera Selatan,8,UMP,3942963.00
+16.09,Kabupaten Ogan Komering Ulu Selatan,Sumatera Selatan,8,UMP,3942963.00
+16.10,Kabupaten Ogan Ilir,Sumatera Selatan,9,UMP,3942963.00
+16.11,Kabupaten Empat Lawang,Sumatera Selatan,9,UMP,3942963.00
+16.12,Kabupaten Penukal Abab Lematang Ilir,Sumatera Selatan,9,UMP,3942963.00
+16.74,Kota Prabumulih,Sumatera Selatan,9,UMP,3942963.00
+16.72,Kota Pagar Alam,Sumatera Selatan,9,UMP,3942963.00
+16.73,Kota Lubuklinggau,Sumatera Selatan,9,UMP,3942963.00
+16.03,Kabupaten Muara Enim,Sumatera Selatan,9,UMK,4178363.00
+16.04,Kabupaten Lahat,Sumatera Selatan,9,UMK,4041420.00
+16.05,Kabupaten Musi Rawas,Sumatera Selatan,9,UMK,4058812.00
+16.06,Kabupaten Musi Banyuasin,Sumatera Selatan,9,UMK,4039054.00
+16.07,Kabupaten Banyuasin,Sumatera Selatan,9,UMK,3976492.00
+16.08,Kabupaten Ogan Komering Ulu Timur,Sumatera Selatan,9,UMK,3993876.00
+16.13,Kabupaten Musi Rawas Utara,Sumatera Selatan,9,UMK,4047385.00
+16.71,Kota Palembang,Sumatera Selatan,9,UMK,4192837.00
+19.01,Kabupaten Bangka,Kepulauan Bangka Belitung,9,UMP,4035000.00
+19.02,Kabupaten Belitung,Kepulauan Bangka Belitung,9,UMP,4035000.00
+19.05,Kabupaten Bangka Barat,Kepulauan Bangka Belitung,9,UMP,4035000.00
+19.04,Kabupaten Bangka Tengah,Kepulauan Bangka Belitung,9,UMP,4035000.00
+19.03,Kabupaten Bangka Selatan,Kepulauan Bangka Belitung,9,UMP,4035000.00
+19.06,Kabupaten Belitung Timur,Kepulauan Bangka Belitung,9,UMP,4035000.00
+19.71,Kota Pangkalpinang,Kepulauan Bangka Belitung,9,UMP,4035000.00
+21.04,Kabupaten Lingga,Kepulauan Riau,9,UMP,3879520.00
+21.72,Kota Tanjungpinang,Kepulauan Riau,10,UMP,3879520.00
+21.03,Kabupaten Natuna,Kepulauan Riau,10,UMP,3879520.00
+21.02,Kabupaten Karimun,Kepulauan Riau,10,UMK,4241935.00
+21.01,Kabupaten Bintan,Kepulauan Riau,10,UMK,4583221.00
+21.05,Kabupaten Kepulauan Anambas,Kepulauan Riau,10,UMK,4279851.00
+21.71,Kota Batam,Kepulauan Riau,10,UMK,5357982.00
+31.01,Kabupaten Administrasi Kepulauan Seribu,DKI Jakarta,10,UMP,5729876.00
+31.74,Kota Administrasi Jakarta Selatan,DKI Jakarta,10,UMP,5729876.00
+31.75,Kota Administrasi Jakarta Timur,DKI Jakarta,10,UMP,5729876.00
+31.71,Kota Administrasi Jakarta Pusat,DKI Jakarta,10,UMP,5729876.00
+31.73,Kota Administrasi Jakarta Barat,DKI Jakarta,10,UMP,5729876.00
+31.72,Kota Administrasi Jakarta Utara,DKI Jakarta,10,UMP,5729876.00
+32.01,Kabupaten Bogor,Jawa Barat,10,UMK,5161769.00
+32.02,Kabupaten Sukabumi,Jawa Barat,10,UMK,3831926.00
+32.04,Kabupaten Bandung,Jawa Barat,10,UMK,3972202.00
+32.11,Kabupaten Sumedang,Jawa Barat,10,UMK,3949856.00
+32.13,Kabupaten Subang,Jawa Barat,10,UMK,3737482.00
+32.14,Kabupaten Purwakarta,Jawa Barat,10,UMK,5052856.00
+32.15,Kabupaten Karawang,Jawa Barat,10,UMK,5886853.00
+32.16,Kabupaten Bekasi,Jawa Barat,10,UMK,5938885.00
+32.17,Kabupaten Bandung Barat,Jawa Barat,10,UMK,3984711.00
+32.71,Kota Bogor,Jawa Barat,11,UMK,5437203.00
+32.73,Kota Bandung,Jawa Barat,11,UMK,4737678.00
+32.75,Kota Bekasi,Jawa Barat,11,UMK,5999443.00
+32.76,Kota Depok,Jawa Barat,11,UMK,5522662.00
+32.77,Kota Cimahi,Jawa Barat,11,UMK,4090568.00
+33.74,Kota Semarang,Jawa Tengah,11,UMK,3701709.00
+35.07,Kabupaten Malang,Jawa Timur,11,UMK,3802862.00
+35.14,Kabupaten Pasuruan,Jawa Timur,11,UMK,5187681.00
+35.15,Kabupaten Sidoarjo,Jawa Timur,11,UMK,5191541.00
+35.16,Kabupaten Mojokerto,Jawa Timur,11,UMK,5176101.00
+35.25,Kabupaten Gresik,Jawa Timur,11,UMK,5195401.00
+35.73,Kota Malang,Jawa Timur,11,UMK,3736101.00
+35.75,Kota Pasuruan,Jawa Timur,11,UMK,3555301.00
+35.78,Kota Surabaya,Jawa Timur,11,UMK,5288796.00
+35.79,Kota Batu,Jawa Timur,11,UMK,3562484.00
+36.03,Kabupaten Tangerang,Banten,11,UMK,5210377.00
+36.04,Kabupaten Serang,Banten,11,UMK,5178521.19
+36.71,Kota Tangerang,Banten,11,UMK,5399405.69
+36.72,Kota Cilegon,Banten,11,UMK,5469922.59
+36.73,Kota Serang,Banten,11,UMK,4665927.94
+36.74,Kota Tangerang Selatan,Banten,11,UMK,5247870.00
+51.03,Kabupaten Badung,Bali,11,UMK,3791002.57
+61.04,Kabupaten Ketapang,Kalimantan Barat,11,UMK,3561801.00
+62.01,Kabupaten Kotawaringin Barat,Kalimantan Tengah,11,UMK,3909005.90
+62.02,Kabupaten Kotawaringin Timur,Kalimantan Tengah,12,UMK,3756643.61
+62.03,Kabupaten Kapuas,Kalimantan Tengah,12,UMK,3710096.50
+62.04,Kabupaten Barito Selatan,Kalimantan Tengah,12,UMK,4045059.00
+62.05,Kabupaten Barito Utara,Kalimantan Tengah,12,UMK,4093071.54
+62.08,Kabupaten Sukamara,Kalimantan Tengah,12,UMK,3912098.21
+62.09,Kabupaten Lamandau,Kalimantan Tengah,12,UMK,3938998.00
+62.07,Kabupaten Seruyan,Kalimantan Tengah,12,UMK,4051079.97
+62.06,Kabupaten Katingan,Kalimantan Tengah,12,UMK,3729766.91
+62.11,Kabupaten Pulang Pisau,Kalimantan Tengah,12,UMK,3701205.00
+62.10,Kabupaten Gunung Mas,Kalimantan Tengah,12,UMK,3770716.78
+62.13,Kabupaten Barito Timur,Kalimantan Tengah,12,UMK,3716006.00
+62.12,Kabupaten Murung Raya,Kalimantan Tengah,12,UMK,3998046.00
+62.71,Kota Palangka Raya,Kalimantan Tengah,12,UMK,3724677.99
+63.11,Kabupaten Balangan,Kalimantan Selatan,12,UMP,3725000.00
+63.03,Kabupaten Banjar,Kalimantan Selatan,12,UMP,3725000.00
+63.04,Kabupaten Barito Kuala,Kalimantan Selatan,12,UMP,3725000.00
+63.06,Kabupaten Hulu Sungai Selatan,Kalimantan Selatan,12,UMP,3725000.00
+63.07,Kabupaten Hulu Sungai Tengah,Kalimantan Selatan,12,UMP,3725000.00
+63.01,Kabupaten Tanah Laut,Kalimantan Selatan,12,UMP,3725000.00
+63.05,Kabupaten Tapin,Kalimantan Selatan,12,UMP,3725000.00
+63.02,Kabupaten Kotabaru,Kalimantan Selatan,12,UMK,3904645.00
+63.09,Kabupaten Tabalong,Kalimantan Selatan,12,UMK,3827935.00
+63.10,Kabupaten Tanah Bumbu,Kalimantan Selatan,12,UMK,3736000.00
+63.71,Kota Banjarmasin,Kalimantan Selatan,13,UMK,3855894.00
+63.72,Kota Banjarbaru,Kalimantan Selatan,13,UMK,3843037.66
+64.11,Kabupaten Mahakam Ulu,Kalimantan Timur,13,UMP,3762431.00
+64.01,Kabupaten Paser,Kalimantan Timur,13,UMK,3776998.06
+64.07,Kabupaten Kutai Barat,Kalimantan Timur,13,UMK,4231617.40
+64.02,Kabupaten Kutai Kartanegara,Kalimantan Timur,13,UMK,3991797.00
+64.08,Kabupaten Kutai Timur,Kalimantan Timur,13,UMK,4067436.00
+64.03,Kabupaten Berau,Kalimantan Timur,13,UMK,4391337.55
+64.09,Kabupaten Penajam Paser Utara,Kalimantan Timur,13,UMK,4181134.00
+64.71,Kota Balikpapan,Kalimantan Timur,13,UMK,3856694.43
+64.72,Kota Samarinda,Kalimantan Timur,13,UMK,3983882.00
+64.74,Kota Bontang,Kalimantan Timur,13,UMK,3799480.00
+65.02,Kabupaten Malinau,Kalimantan Utara,13,UMK,4040073.00
+65.01,Kabupaten Bulungan,Kalimantan Utara,13,UMK,3900396.00
+65.04,Kabupaten Tana Tidung,Kalimantan Utara,13,UMK,3870800.00
+65.03,Kabupaten Nunukan,Kalimantan Utara,13,UMK,3845251.23
+65.71,Kota Tarakan,Kalimantan Utara,13,UMK,4742169.00
+71.01,Kabupaten Bolaang Mongondow,Sulawesi Utara,13,UMP,4002630.00
+71.02,Kabupaten Minahasa,Sulawesi Utara,13,UMP,4002630.00
+71.03,Kabupaten Kepulauan Sangihe,Sulawesi Utara,14,UMP,4002630.00
+71.04,Kabupaten Kepulauan Talaud,Sulawesi Utara,14,UMP,4002630.00
+71.05,Kabupaten Minahasa Selatan,Sulawesi Utara,14,UMP,4002630.00
+71.06,Kabupaten Minahasa Utara,Sulawesi Utara,14,UMP,4002630.00
+71.08,Kabupaten Bolaang Mongondow Utara,Sulawesi Utara,14,UMP,4002630.00
+71.09,Kabupaten Kepulauan Siau Tagulandang Biaro,Sulawesi Utara,14,UMP,4002630.00
+71.07,Kabupaten Minahasa Tenggara,Sulawesi Utara,14,UMP,4002630.00
+71.11,Kabupaten Bolaang Mongondow Selatan,Sulawesi Utara,14,UMP,4002630.00
+71.10,Kabupaten Bolaang Mongondow Timur,Sulawesi Utara,14,UMP,4002630.00
+71.72,Kota Bitung,Sulawesi Utara,14,UMP,4002630.00
+71.73,Kota Tomohon,Sulawesi Utara,14,UMP,4002630.00
+71.74,Kota Kotamobagu,Sulawesi Utara,14,UMP,4002630.00
+71.71,Kota Manado,Sulawesi Utara,14,UMK,4022017.00
+72.06,Kabupaten Morowali,Sulawesi Tengah,14,UMK,4223000.00
+72.12,Kabupaten Morowali Utara,Sulawesi Tengah,14,UMK,4408209.00
+72.71,Kota Palu,Sulawesi Tengah,14,UMK,3619466.72
+73.01,Kabupaten Kepulauan Selayar,Sulawesi Selatan,14,UMP,3921088.79
+73.02,Kabupaten Bulukumba,Sulawesi Selatan,14,UMP,3921088.79
+73.03,Kabupaten Bantaeng,Sulawesi Selatan,14,UMP,3921088.79
+73.04,Kabupaten Jeneponto,Sulawesi Selatan,14,UMP,3921088.79
+73.05,Kabupaten Takalar,Sulawesi Selatan,15,UMP,3921088.79
+73.06,Kabupaten Gowa,Sulawesi Selatan,15,UMP,3921088.79
+73.07,Kabupaten Sinjai,Sulawesi Selatan,15,UMP,3921088.79
+73.09,Kabupaten Maros,Sulawesi Selatan,15,UMP,3921088.79
+73.11,Kabupaten Barru,Sulawesi Selatan,15,UMP,3921088.79
+73.08,Kabupaten Bone,Sulawesi Selatan,15,UMP,3921088.79
+73.12,Kabupaten Soppeng,Sulawesi Selatan,15,UMP,3921088.79
+73.13,Kabupaten Wajo,Sulawesi Selatan,15,UMP,3921088.79
+73.14,Kabupaten Sidenreng Rappang,Sulawesi Selatan,15,UMP,3921088.79
+73.15,Kabupaten Pinrang,Sulawesi Selatan,15,UMP,3921088.79
+73.16,Kabupaten Enrekang,Sulawesi Selatan,15,UMP,3921088.79
+73.17,Kabupaten Luwu,Sulawesi Selatan,15,UMP,3921088.79
+73.18,Kabupaten Tana Toraja,Sulawesi Selatan,15,UMP,3921088.79
+73.22,Kabupaten Luwu Utara,Sulawesi Selatan,15,UMP,3921088.79
+73.26,Kabupaten Toraja Utara,Sulawesi Selatan,15,UMP,3921088.79
+73.72,Kota Parepare,Sulawesi Selatan,15,UMP,3921088.79
+73.73,Kota Palopo,Sulawesi Selatan,15,UMP,3921088.79
+73.10,Kabupaten Pangkajene dan Kepulauan,Sulawesi Selatan,15,UMK,4032248.00
+73.24,Kabupaten Luwu Timur,Sulawesi Selatan,15,UMK,3961166.00
+73.71,Kota Makassar,Sulawesi Selatan,15,UMK,4148179.00
+74.01,Kabupaten Kolaka,Sulawesi Tenggara,15,UMK,3688130.26
+74.09,Kabupaten Konawe Utara,Sulawesi Tenggara,15,UMK,3510505.70
+74.71,Kota Kendari,Sulawesi Tenggara,15,UMK,3516070.42
+76.01,Kabupaten Pasangkayu,Sulawesi Barat,16,UMK,3564798.00
+82.01,Kabupaten Halmahera Barat,Maluku Utara,16,UMP,3510240.00
+82.04,Kabupaten Halmahera Selatan,Maluku Utara,16,UMP,3510240.00
+82.02,Kabupaten Halmahera Tengah,Maluku Utara,16,UMP,3510240.00
+82.06,Kabupaten Halmahera Timur,Maluku Utara,16,UMP,3510240.00
+82.03,Kabupaten Halmahera Utara,Maluku Utara,16,UMP,3510240.00
+82.05,Kabupaten Kepulauan Sula,Maluku Utara,16,UMP,3510240.00
+82.07,Kabupaten Pulau Morotai,Maluku Utara,16,UMP,3510240.00
+82.08,Kabupaten Pulau Taliabu,Maluku Utara,16,UMP,3510240.00
+82.72,Kota Tidore Kepulauan,Maluku Utara,16,UMP,3510240.00
+82.71,Kota Ternate,Maluku Utara,16,UMK,3599562.00
+92.03,Kabupaten Fakfak,Papua Barat,16,UMP,3841000.00
+92.08,Kabupaten Kaimana,Papua Barat,16,UMP,3841000.00
+92.07,Kabupaten Teluk Wondama,Papua Barat,16,UMP,3841000.00
+92.06,Kabupaten Teluk Bintuni,Papua Barat,16,UMP,3841000.00
+92.02,Kabupaten Manokwari,Papua Barat,16,UMP,3841000.00
+92.11,Kabupaten Manokwari Selatan,Papua Barat,16,UMP,3841000.00
+92.12,Kabupaten Pegunungan Arfak,Papua Barat,16,UMP,3841000.00
+91.03,Kabupaten Jayapura,Papua,16,UMP,4436283.00
+91.05,Kabupaten Kepulauan Yapen,Papua,16,UMP,4436283.00
+91.06,Kabupaten Biak Numfor,Papua,16,UMP,4436283.00
+91.10,Kabupaten Sarmi,Papua,16,UMP,4436283.00
+91.11,Kabupaten Keerom,Papua,16,UMP,4436283.00
+91.15,Kabupaten Waropen,Papua,16,UMP,4436283.00
+91.19,Kabupaten Supiori,Papua,17,UMP,4436283.00
+91.20,Kabupaten Mamberamo Raya,Papua,17,UMP,4436283.00
+91.71,Kota Jayapura,Papua,17,UMP,4436283.00
+94.01,Kabupaten Nabire,Papua Tengah,17,UMP,4285848.00
+94.03,Kabupaten Paniai,Papua Tengah,17,UMP,4285848.00
+94.02,Kabupaten Puncak Jaya,Papua Tengah,17,UMP,4285848.00
+94.05,Kabupaten Puncak,Papua Tengah,17,UMP,4285848.00
+94.06,Kabupaten Dogiyai,Papua Tengah,17,UMP,4285848.00
+94.07,Kabupaten Intan Jaya,Papua Tengah,17,UMP,4285848.00
+94.08,Kabupaten Deiyai,Papua Tengah,17,UMP,4285848.00
+94.04,Kabupaten Mimika,Papua Tengah,17,UMK,5005678.00
+95.01,Kabupaten Jayawijaya,Papua Pegunungan,17,UMP,4508714.00
+95.03,Kabupaten Yahukimo,Papua Pegunungan,17,UMP,4508714.00
+95.02,Kabupaten Pegunungan Bintang,Papua Pegunungan,17,UMP,4508714.00
+95.04,Kabupaten Tolikara,Papua Pegunungan,17,UMP,4508714.00
+95.08,Kabupaten Nduga,Papua Pegunungan,17,UMP,4508714.00
+95.07,Kabupaten Lanny Jaya,Papua Pegunungan,17,UMP,4508714.00
+95.05,Kabupaten Mamberamo Tengah,Papua Pegunungan,17,UMP,4508714.00
+95.06,Kabupaten Yalimo,Papua Pegunungan,17,UMP,4508714.00
+93.01,Kabupaten Merauke,Papua Selatan,17,UMP,4508100.00
+93.04,Kabupaten Asmat,Papua Selatan,17,UMP,4508100.00
+93.02,Kabupaten Boven Digoel,Papua Selatan,17,UMP,4508100.00
+93.03,Kabupaten Mappi,Papua Selatan,17,UMP,4508100.00
+96.02,Kabupaten Sorong Selatan,Papua Barat Daya,18,UMP,3766000.00
+96.01,Kabupaten Sorong,Papua Barat Daya,18,UMP,3766000.00
+96.03,Kabupaten Raja Ampat,Papua Barat Daya,18,UMP,3766000.00
+96.04,Kabupaten Tambrauw,Papua Barat Daya,18,UMP,3766000.00
+96.05,Kabupaten Maybrat,Papua Barat Daya,18,UMP,3766000.00
+96.71,Kota Sorong,Papua Barat Daya,18,UMP,3766000.00

@@ -1,0 +1,308 @@
+{
+  "sources": {
+    "umk2026": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2025kg00320862.pdf#page=3",
+    "ipm": "https://jabar.bps.go.id/id/statistics-table/3/V25GaFNHaExaMnhITm1sWmRrUlJZelJzYUc1SGR6MDkjMw%3D%3D/human-development-index-by-regency-municipality-in-jawa-barat-province--2017.html",
+    "tpt": "https://bogorkota.bps.go.id/id/statistics-table/2/MTA1MSMy/tingkat-pengangguran-terbuka-menurut-kabupaten-kota-di-provinsi-jawa-barat.html",
+    "poverty": "https://jabar.bps.go.id/id/statistics-table/2/OTE5IzI%3D/persentase-",
+    "kons": "https://jabar.bps.go.id/id/statistics-table/3/V1ZKMWVrSTNOek5ZZUZOcVZEZGFValJvV0hWalFUMDkjMw%3D%3D/monthly-average-of-food-and-non-food-expenditure-per-capita-in-urban-and-rural-area-by-regency-municipality-in-jawa-barat-province--rupiahs---2021.html"
+  },
+  "rows": {
+    "Kota Bekasi": {
+      "umk2026": 5999443,
+      "food": 1127870,
+      "nonFood": 1699347,
+      "total": 2827217,
+      "ipm": 84.43,
+      "tpt": 7.33,
+      "poverty": 3.96,
+      "code": "32.75",
+      "bsuCheck": true
+    },
+    "Kabupaten Karawang": {
+      "umk2026": 5886853,
+      "food": 766237,
+      "nonFood": 716166,
+      "total": 1482403,
+      "ipm": 74.59,
+      "tpt": 7.99,
+      "poverty": 7.08,
+      "code": "32.15",
+      "bsuCheck": true
+    },
+    "Kabupaten Bekasi": {
+      "umk2026": 5938885,
+      "food": 1017826,
+      "nonFood": 1140841,
+      "total": 2158668,
+      "ipm": 77.8,
+      "tpt": 8.78,
+      "poverty": 4.36,
+      "code": "32.16",
+      "bsuCheck": true
+    },
+    "Kabupaten Purwakarta": {
+      "umk2026": 5052856,
+      "food": 789250,
+      "nonFood": 739316,
+      "total": 1528566,
+      "ipm": 74.97,
+      "tpt": 7.54,
+      "poverty": 7.87,
+      "code": "32.14",
+      "bsuCheck": true
+    },
+    "Kabupaten Subang": {
+      "umk2026": 3737482,
+      "food": 687375,
+      "nonFood": 552484,
+      "total": 1239859,
+      "ipm": 73,
+      "tpt": 6.8,
+      "poverty": 9.23,
+      "code": "32.13",
+      "bsuCheck": true
+    },
+    "Kota Depok": {
+      "umk2026": 5522662,
+      "food": 1193232,
+      "nonFood": 2181025,
+      "total": 3374256,
+      "ipm": 84.04,
+      "tpt": 6.52,
+      "poverty": 2.31,
+      "code": "32.76",
+      "bsuCheck": true
+    },
+    "Kota Bogor": {
+      "umk2026": 5437203,
+      "food": 1062428,
+      "nonFood": 1343170,
+      "total": 2405598,
+      "ipm": 79.75,
+      "tpt": 7.95,
+      "poverty": 5.89,
+      "code": "32.71",
+      "bsuCheck": true
+    },
+    "Kabupaten Bogor": {
+      "umk2026": 5161769,
+      "food": 778069,
+      "nonFood": 752827,
+      "total": 1530897,
+      "ipm": 74.53,
+      "tpt": 7.69,
+      "poverty": 6.26,
+      "code": "32.01",
+      "bsuCheck": true
+    },
+    "Kabupaten Sukabumi": {
+      "umk2026": 3831926,
+      "food": 781314,
+      "nonFood": 621992,
+      "total": 1403306,
+      "ipm": 71.13,
+      "tpt": 7.23,
+      "poverty": 6.41,
+      "code": "32.02",
+      "bsuCheck": true
+    },
+    "Kabupaten Cianjur": {
+      "umk2026": 3316191,
+      "food": 671713,
+      "nonFood": 477949,
+      "total": 1149662,
+      "ipm": 69.84,
+      "tpt": 6.17,
+      "poverty": 9.82,
+      "code": "32.03",
+      "bsuCheck": false
+    },
+    "Kota Sukabumi": {
+      "umk2026": 3192807,
+      "food": 809384,
+      "nonFood": 776965,
+      "total": 1586349,
+      "ipm": 78.23,
+      "tpt": 8.19,
+      "poverty": 6.9,
+      "code": "32.72",
+      "bsuCheck": false
+    },
+    "Kota Bandung": {
+      "umk2026": 4737678,
+      "food": 938625,
+      "nonFood": 1428600,
+      "total": 2367225,
+      "ipm": 84.66,
+      "tpt": 7.22,
+      "poverty": 3.78,
+      "code": "32.73",
+      "bsuCheck": true
+    },
+    "Kota Cimahi": {
+      "umk2026": 4090568,
+      "food": 913312,
+      "nonFood": 1140711,
+      "total": 2054023,
+      "ipm": 80.85,
+      "tpt": 8.75,
+      "poverty": 4.2,
+      "code": "32.77",
+      "bsuCheck": true
+    },
+    "Kabupaten Bandung Barat": {
+      "umk2026": 3984711,
+      "food": 635675,
+      "nonFood": 569533,
+      "total": 1205208,
+      "ipm": 71.65,
+      "tpt": 6.6,
+      "poverty": 9.87,
+      "code": "32.17",
+      "bsuCheck": true
+    },
+    "Kabupaten Sumedang": {
+      "umk2026": 3949856,
+      "food": 807257,
+      "nonFood": 709510,
+      "total": 1516767,
+      "ipm": 75.5,
+      "tpt": 6.08,
+      "poverty": 8.81,
+      "code": "32.11",
+      "bsuCheck": true
+    },
+    "Kabupaten Bandung": {
+      "umk2026": 3972202,
+      "food": 798090,
+      "nonFood": 766727,
+      "total": 1564818,
+      "ipm": 75.58,
+      "tpt": 6.68,
+      "poverty": 6.04,
+      "code": "32.04",
+      "bsuCheck": true
+    },
+    "Kabupaten Indramayu": {
+      "umk2026": 2910254,
+      "food": 925434,
+      "nonFood": 633882,
+      "total": 1559316,
+      "ipm": 71.58,
+      "tpt": 6.47,
+      "poverty": 11.02,
+      "code": "32.12",
+      "bsuCheck": false
+    },
+    "Kota Cirebon": {
+      "umk2026": 2878646,
+      "food": 795918,
+      "nonFood": 846102,
+      "total": 1642020,
+      "ipm": 78.99,
+      "tpt": 6.41,
+      "poverty": 8.66,
+      "code": "32.74",
+      "bsuCheck": false
+    },
+    "Kabupaten Cirebon": {
+      "umk2026": 2880798,
+      "food": 749687,
+      "nonFood": 611913,
+      "total": 1361600,
+      "ipm": 73.27,
+      "tpt": 6.42,
+      "poverty": 10.23,
+      "code": "32.09",
+      "bsuCheck": false
+    },
+    "Kabupaten Majalengka": {
+      "umk2026": 2595368,
+      "food": 646216,
+      "nonFood": 639996,
+      "total": 1286211,
+      "ipm": 72.37,
+      "tpt": 3.62,
+      "poverty": 10.31,
+      "code": "32.10",
+      "bsuCheck": false
+    },
+    "Kabupaten Kuningan": {
+      "umk2026": 2369380,
+      "food": 638646,
+      "nonFood": 500195,
+      "total": 1138841,
+      "ipm": 72.31,
+      "tpt": 7.59,
+      "poverty": 10.74,
+      "code": "32.08",
+      "bsuCheck": false
+    },
+    "Kota Tasikmalaya": {
+      "umk2026": 2980336,
+      "food": 781297,
+      "nonFood": 705805,
+      "total": 1487102,
+      "ipm": 76.59,
+      "tpt": 6.43,
+      "poverty": 10.84,
+      "code": "32.78",
+      "bsuCheck": false
+    },
+    "Kabupaten Tasikmalaya": {
+      "umk2026": 2871874,
+      "food": 598624,
+      "nonFood": 495418,
+      "total": 1094042,
+      "ipm": 70.76,
+      "tpt": 3.69,
+      "poverty": 10.15,
+      "code": "32.06",
+      "bsuCheck": false
+    },
+    "Kabupaten Garut": {
+      "umk2026": 2472227,
+      "food": 666519,
+      "nonFood": 476505,
+      "total": 1143024,
+      "ipm": 70.67,
+      "tpt": 6.54,
+      "poverty": 9.39,
+      "code": "32.05",
+      "bsuCheck": false
+    },
+    "Kabupaten Ciamis": {
+      "umk2026": 2373644,
+      "food": 738112,
+      "nonFood": 608515,
+      "total": 1346627,
+      "ipm": 74.33,
+      "tpt": 4.08,
+      "poverty": 7.19,
+      "code": "32.07",
+      "bsuCheck": false
+    },
+    "Kabupaten Pangandaran": {
+      "umk2026": 2351250,
+      "food": 764611,
+      "nonFood": 615978,
+      "total": 1380589,
+      "ipm": 71.66,
+      "tpt": 1.91,
+      "poverty": 8.03,
+      "code": "32.18",
+      "bsuCheck": false
+    },
+    "Kota Banjar": {
+      "umk2026": 2361241,
+      "food": 765327,
+      "nonFood": 574791,
+      "total": 1340118,
+      "ipm": 75.54,
+      "tpt": 5.26,
+      "poverty": 5.73,
+      "code": "32.79",
+      "bsuCheck": false
+    }
+  }
+}

@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Kalkulator Gaji UMR Indonesia</title>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="workspace.css">
+<link rel="stylesheet" href="controls.css">
+<link rel="stylesheet" href="fraviato.css">
+<link rel="stylesheet" href="layout.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="book" viewBox="0 0 24 24"><path d="M12 6c-3-2-7-2-10-1v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1v14"/></symbol>
+  <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 16v-5m0-3v.1"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+  <symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+  <symbol id="restart" viewBox="0 0 24 24"><path d="M3 5v6h6M3 11a9 9 0 1 1 2 7"/></symbol>
+  <symbol id="calc" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8m-8 5h.1m3.9 0h.1m3.9 0h.1M8 14.5h.1m3.9 0h.1m3.9 0V18m-8 0h.1m3.9 0h.1"/></symbol>
+  <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/></symbol>
+  <symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+  <symbol id="fit" viewBox="0 0 24 24"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5m-8 0H3v-5"/></symbol>
+  <symbol id="cross" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  <symbol id="earth" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></symbol>
+</svg>
+<header><div class="wrap mast">
+  <h1><button type="button" data-mode="home"><img src="mark.svg" width="32" height="32" alt="">Kalkulator Gaji UMR</button></h1>
+  <nav aria-label="Menu utama">
+    <button title="Cara Hitung" data-dialog="method"><svg><use href="#info"/></svg>Cara Hitung</button>
+    <button title="Sumber Data" data-dialog="sources"><svg><use href="#book"/></svg>Sumber Data</button></nav>
+</div></header>
+<main class="wrap">
+  <noscript>Aktifkan JavaScript untuk memuat peta dan menghitung sisa gaji di perangkat ini.</noscript>
+  <div id="errors" role="alert" hidden></div>
+  <section class="card calculator" aria-labelledby="calcTitle">
+    <div class="section-head"><h2 id="calcTitle">Berapa sisa gajimu?</h2>
+      <button id="reset" title="Bersihkan formulir ini"><svg><use href="#restart"/></svg>Bersihkan formulir ini</button>
+    </div>
+    <p class="intro">Pilih tempat tinggalmu, lalu isi gaji yang kamu terima tiap bulan setelah potongan.</p>
+    <div class="simulation"><form id="form" autocomplete="off" novalidate>
+      <div class="placeFields">
+      <label>Provinsi<span class="ctrl"><select id="homeProvince" disabled aria-label="Provinsi tempat tinggal"><option value="">Semua</option></select><svg class="pickArrow"><use href="#chevron"/></svg></span></label>
+      <div id="picker">
+        <label for="query">Kabupaten/kota</label>
+        <div class="field">
+          <svg><use href="#search"/></svg>
+          <span class="queryValue"><span id="chosenName" aria-hidden="true"></span><input id="query" type="text" placeholder="Cari daerah" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="options" aria-describedby="placeError" spellcheck="false" autocomplete="off"></span>
+          <button type="button" id="showOptions" aria-controls="options" aria-expanded="false" aria-label="Tampilkan daftar wilayah"><svg class="pickArrow"><use href="#chevron"/></svg></button>
+        </div>
+        <div id="choices" hidden><div id="options" role="listbox" aria-label="Pilihan wilayah"></div><div id="matches" role="status"></div></div>
+        <small class="error" id="placeError"></small>
+      </div></div>
+      <p class="reviewNotice" id="reviewNotice" role="status" hidden></p>
+      <button type="button" id="useWage" class="outline" hidden>Coba hitung dari UMK</button>
+      <div>
+        <label for="salary">Gaji bersih per bulan</label>
+        <div class="field"><span>Rp</span><input id="salary" inputmode="numeric" type="text" placeholder="0" aria-describedby="salaryError" autocomplete="off"></div>
+        <small id="salaryError" class="error"></small>
+      </div>
+      <div class="estimate" id="estimate" hidden><span></span><strong></strong></div>
+      <details id="adjustHome" hidden><summary>Sesuaikan biaya hidup<svg class="uiIcon disclosure" aria-hidden="true" viewBox="0 0 24 24"><use href="#chevron"/></svg></summary>
+      <fieldset id="alternatives" hidden>
+        <legend id="basisTitle">Acuan pengeluaran</legend>
+        <label><input id="useKhl" type="radio" name="basis" value="khl"><span id="khlName"></span></label>
+        <p class="basisNote" id="surveyNote"></p>
+        <label id="localOption"><input id="useLocal" type="radio" name="basis" value="local"><span id="localName"></span></label>
+        <label><input id="useProvince" type="radio" name="basis" value="province"><span id="provName"></span></label>
+        <label id="archiveOption" hidden><input id="useHistory" type="radio" name="basis" value="history"><span id="archiveNote"></span></label>
+        <label><input id="useOwn" type="radio" name="basis" value="own">Pengeluaran pribadi</label>
+        <div id="ownBox" hidden>
+          <label for="own">Pengeluaran per bulan</label>
+          <div class="field"><span>Rp</span><input id="own" inputmode="numeric" type="text" placeholder="0" aria-describedby="ownError" autocomplete="off"></div>
+        </div>
+        <small id="ownError" class="error"></small>
+      </fieldset></details>
+      <button id="submit" type="submit">Hitung sisa gaji <svg><use href="#arrow"/></svg></button>
+    </form>
+    <div class="receipt"><div id="result" role="status" aria-atomic="true">
+      <div class="net"><h3 id="netLabel">Sisa per bulan</h3><strong id="netAmount">—</strong></div>
+      <p id="summary">Gaji bersih dikurangi biaya hidup bulanan.</p>
+    </div>
+    <div id="share" hidden><div class="ratio"><progress aria-label="Persentase pengeluaran" id="spent" max="100"></progress></div><div class="line"><span id="spentLabel"></span><span id="leftLabel"></span></div></div>
+    <div class="detail">
+      <div class="line"><span>Pengeluaran per bulan</span><strong id="costValue">—</strong></div>
+      <p id="costSource">KHL provinsi · Desember 2025</p>
+    </div>
+    <div class="detail">
+      <div class="line"><span id="wageLabel">Upah minimum 2026</span><strong id="wageValue">—</strong></div>
+      <p id="wageSource">Upah minimum hanya untuk pembanding. Sisa gajimu dihitung dari gaji yang kamu isi.</p>
+    </div>
+    <details class="why"><summary>Apa bedanya KHL dan rata-rata BPS?<svg class="uiIcon disclosure" aria-hidden="true" viewBox="0 0 24 24"><use href="#chevron"/></svg></summary><p>Kebutuhan Hidup Layak (KHL) memperhitungkan kebutuhan rumah tangga dan jumlah anggota yang bekerja. Nilainya sama untuk semua kabupaten dan kota dalam satu provinsi. BPS menghitung rata-rata pengeluaran per orang, termasuk anak-anak. Kalau kamu menanggung keluarga atau punya cicilan, pilih pengeluaran pribadi dan isi total bulananmu.</p></details>
+    <p class="privacy"><svg><use href="#lock"/></svg>Isianmu hanya tersimpan di tab ini. Pilih “Bersihkan formulir ini” untuk mengosongkan halaman ini atau muat ulang untuk menghapus semua isian.</p>
+    </div></div>
+  </section>
+  <section class="moreTools" aria-labelledby="moreTitle">
+    <h2 id="moreTitle">Mau hitung apa lagi?</h2>
+    <div class="toolGrid">
+      <button type="button" data-mode="home" class="toolCard" hidden>
+        <span class="toolArt"><img src="tool-home.svg" alt="" width="120" height="120"></span>
+        <span class="toolName">Sisa gaji<svg viewBox="0 0 24 24"><use href="#arrow"/></svg></span>
+        <span class="toolDescription">Cek sisa uang setelah biaya hidup.</span>
+      </button>
+      <button type="button" data-mode="advanced" class="toolCard">
+        <span class="toolArt"><img src="tool-advanced.svg" alt="" width="120" height="120"></span>
+        <span class="toolName">Gaji bersih<svg viewBox="0 0 24 24"><use href="#arrow"/></svg></span>
+        <span class="toolDescription">Cek gaji setelah pajak dan BPJS.</span>
+      </button>
+      <button type="button" data-mode="budget" class="toolCard">
+        <span class="toolArt"><img src="tool-budget.svg" alt="" width="120" height="120"></span>
+        <span class="toolName">Biaya hidup<svg viewBox="0 0 24 24"><use href="#arrow"/></svg></span>
+        <span class="toolDescription">Cek perkiraan biaya hidup atau hitung sendiri.</span>
+      </button>
+      <button type="button" data-mode="compare" class="toolCard">
+        <span class="toolArt"><img src="tool-compare.svg" alt="" width="120" height="120"></span>
+        <span class="toolName">Bandingkan tawaran<svg viewBox="0 0 24 24"><use href="#arrow"/></svg></span>
+        <span class="toolDescription">Cek sisa gaji dari dua tawaran kerja.</span>
+      </button>
+      <button type="button" data-mode="equal" class="toolCard">
+        <span class="toolArt"><img src="tool-equal.svg" alt="" width="120" height="120"></span>
+        <span class="toolName">Gaji setara<svg viewBox="0 0 24 24"><use href="#arrow"/></svg></span>
+        <span class="toolDescription">Cari gaji yang setara di daerah lain.</span>
+      </button>
+      <button type="button" data-mode="ideal" class="toolCard">
+        <span class="toolArt"><img src="tool-ideal.svg" alt="" width="120" height="120"></span>
+        <span class="toolName">Target gaji<svg viewBox="0 0 24 24"><use href="#arrow"/></svg></span>
+        <span class="toolDescription">Hitung gaji untuk mencapai target tabungan.</span>
+      </button>
+      <button type="button" data-mode="stats" class="toolCard">
+        <span class="toolArt"><img src="tool-stats.svg" alt="" width="120" height="120"></span>
+        <span class="toolName">Data daerah<svg viewBox="0 0 24 24"><use href="#arrow"/></svg></span>
+        <span class="toolDescription">Lihat upah dan biaya hidup di daerahmu.</span>
+      </button>
+    </div>
+  </section>
+  <details id="exploreMap" class="card"><summary>Peta dan daftar wilayah<svg class="uiIcon disclosure" aria-hidden="true" viewBox="0 0 24 24"><use href="#chevron"/></svg></summary>
+  <section class="card atlas" aria-label="Peta wilayah">
+    <div class="map-title">
+      <div><h2 id="mapTitle">Peta Indonesia</h2><p id="coverage">38 provinsi · 514 kabupaten/kota</p></div>
+      <button id="collapse" aria-expanded="true" aria-controls="mapBody">Ciutkan peta <svg><use href="#minus"/></svg></button>
+      <div class="controls">
+        <button id="back" hidden><svg class="left"><use href="#arrow"/></svg>Indonesia</button>
+        <label class="select"><svg><use href="#earth"/></svg>
+          <select id="province" aria-label="Filter provinsi"><option value="">Semua provinsi</option></select>
+          <svg class="pickArrow"><use href="#chevron"/></svg>
+        </label>
+      </div>
+    </div>
+    <div id="mapBody">
+      <div class="sea">
+        <svg id="canvas" role="group" aria-label="Pilih provinsi di peta" tabindex="0"></svg>
+        <div class="zoom">
+          <button id="zoomIn" aria-label="Perbesar peta" title="Perbesar"><svg><use href="#plus"/></svg></button>
+          <button id="zoomOut" aria-label="Perkecil peta" title="Perkecil"><svg><use href="#minus"/></svg></button>
+          <button id="fitMap" aria-label="Atur ulang skala peta" title="Atur ulang skala"><svg><use href="#fit"/></svg></button>
+        </div>
+        <div id="tooltip" hidden></div>
+        <div class="credit"><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a></div>
+        <div id="mapError" role="status">Memuat peta…</div>
+      </div>
+      <div class="legend" role="group" aria-label="Acuan upah 2026 pada peta">
+        <span><i class="both"></i><em id="bothLabel">UMK</em> <b id="bothCount">—</b></span>
+        <span><i class="cost"></i><em id="costLabel">UMP</em> <b id="costCount">—</b></span>
+        <button type="button" id="reviewList" hidden aria-haspopup="dialog"></button>
+      </div>
+    </div>
+    <div id="selected" role="status" hidden></div>
+  </section>
+  <section class="card directory" aria-labelledby="listTitle">
+    <div class="section-head"><h2 id="listTitle">Daftar wilayah</h2>
+      <div class="pages"><span id="range"></span>
+        <button id="prev" aria-label="Halaman sebelumnya"><svg class="prev"><use href="#chevron"/></svg></button>
+        <button id="next" aria-label="Halaman berikutnya"><svg class="next"><use href="#chevron"/></svg></button>
+      </div>
+    </div>
+    <table>
+      <thead><tr><th>Kabupaten/kota</th><th>Provinsi</th><th>Rata-rata BPS <small>per orang/bulan</small></th><th>Upah <small>2026</small></th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <p class="note">Tabel memakai rata-rata pengeluaran per orang dari survei BPS Maret 2025. Kalkulator memakai KHL provinsi sampai kamu memilih biaya lain. Pilih wilayah untuk melihat sumber upah. Penanda “Perlu verifikasi” hanya berlaku untuk acuan upah.</p>
+  </section>
+  </details>
+  <p class="note locationNote">Di halaman ini, kami menganggap kamu tinggal dan bekerja di daerah yang sama. Kalau tempat kerjamu berbeda, pilih Gaji bersih untuk mengaturnya.</p>
+</main>
+<div class="wrap" id="workspace" role="main" hidden>
+  <section id="screen"></section>
+  <button id="clearAll" type="button"><svg viewBox="0 0 24 24"><use href="#restart"/></svg>Hapus semua isian</button>
+</div>
+<footer class="siteFooter">
+  <div class="wrap">
+    <p>Proyek pribadi ini gratis dan tidak berafiliasi dengan BPS, Kemnaker, atau instansi pemerintah lainnya. Hasil simulasi hanya perkiraan. Cek slip gaji dan sumber resmi sebelum mengambil keputusan.<br><button type="button" id="footerSources">Lihat sumber data dan lisensi</button></p>
+    <p class="creator">Dibuat oleh <a href="https://fraviato.pages.dev/" aria-label="@fraviato (buka situs di tab baru)">@fraviato<svg class="uiIcon" aria-hidden="true" viewBox="0 0 24 24"><use href="#arrow"/></svg></a></p>
+  </div>
+</footer>
+<dialog id="reviewDialog" aria-labelledby="reviewHeading">
+  <div class="reviewTop">
+    <button class="close" aria-label="Tutup"><svg><use href="#cross"/></svg></button>
+    <h2 id="reviewHeading">Upah yang perlu verifikasi</h2>
+    <p id="reviewIntro"></p>
+  </div>
+  <div id="reviewGroups"></div>
+</dialog>
+<dialog id="resetDialog" aria-labelledby="resetTitle">
+  <h2 id="resetTitle">Hapus isian semua fitur?</h2>
+  <p>Lokasi, gaji, dan anggaran di tab ini akan hilang. Tindakan ini tidak bisa dibatalkan.</p>
+  <form method="dialog" class="resetActions">
+    <button value="cancel" class="outline" autofocus>Batal</button>
+    <button value="reset" id="confirmReset">Hapus semua isian</button>
+  </form>
+</dialog>
+<dialog id="method" aria-labelledby="howTitle">
+  <button class="close" aria-label="Tutup"><svg><use href="#cross"/></svg></button>
+  <h2 id="howTitle">Cara Hitung</h2>
+  <h3>Gimana cara menghitung gaji bersih?</h3>
+  <p>Buka Gaji bersih dan pilih Kotor untuk memperkirakan pajak dan iuran BPJS. Kamu juga bisa mengisi bonus dan lokasi kerja. Kalau sudah tahu jumlah yang masuk ke rekening, pilih Bersih.</p>
+  <h3>Berapa sisa gajimu?</h3>
+  <p class="equation">Sisa = gaji bersih bulanan − pengeluaran bulanan</p>
+  <p>Pilih provinsi di peta untuk menyaring daftar atau cari langsung nama kabupaten/kota di kolom simulasi. Isi gajimu setelah potongan.</p>
+  <p>Simulasi memakai KHL provinsi secara otomatis. Kamu bisa menggantinya dengan pengeluaran pribadi atau data BPS. Susenas BPS mengukur rata-rata pengeluaran penduduk per orang per bulan di perkotaan dan perdesaan, termasuk makanan dan bukan makanan. Angka ini berasal dari survei Maret 2025.</p>
+  <h3>Apa arti warna di peta?</h3>
+  <p>Di peta Indonesia, hijau berarti semua daerah di provinsi itu memakai upah minimum kabupaten/kota (UMK). Biru berarti setidaknya satu daerah memakai upah minimum provinsi (UMP). Kuning menandai pilihanmu.</p><p>Pilih provinsi untuk melihat daerah mana yang memakai UMK atau UMP. Untuk mencari di seluruh Indonesia, pilih Semua di kolom provinsi. Buka daftar verifikasi upah untuk melihat angka yang masih kami cek.</p>
+  <h3>Gimana cara membaca hasilnya?</h3>
+  <p>Kamu bisa memakai pengeluaranmu sendiri atau rata-rata BPS. Kalau hasilnya impas, gajimu pas untuk menutup biaya hidup. Kalau masih kurang, hasilnya menunjukkan berapa yang perlu kamu tambahkan.</p>
+  <p>Biaya hidup mengikuti tempat tinggalmu. Upah minimum mengikuti lokasi kerja yang kamu pilih. Hasil simulasi belum bisa memastikan apakah gajimu memenuhi aturan upah atau cukup untuk semua kebutuhanmu.</p>
+  <h3>Gimana cara menjelajahi peta?</h3>
+  <p>Gunakan tombol panah di peta untuk berpindah wilayah dan Enter untuk memilih. Saat diperbesar, geser peta dengan menyeretnya.</p>
+</dialog>
+<dialog id="sources" aria-labelledby="sourceTitle">
+  <button class="close" aria-label="Tutup"><svg><use href="#cross"/></svg></button>
+  <h2 id="sourceTitle">Sumber Data</h2>
+  <h3>Biaya hidup · KHL dan survei BPS</h3>
+  <p><a id="khlSource">KHL 38 provinsi</a> bersumber dari Kemnaker melalui detikFinance (detikcom), Desember 2025. <a href="https://www.detik.com/copyright">Ketentuan detikcom</a>. Hitungan di sini diolah oleh @fraviato. Aplikasi ini tidak mewakili BPS atau Kemnaker. Angka Susenas BPS tersedia untuk 514 kabupaten/kota di 38 provinsi. Angka lokal menunjukkan rata-rata pengeluaran per orang per bulan. Kamu juga bisa memilih <a id="nationalSource">rata-rata provinsi</a> atau pengeluaran pribadi. Di 74 daerah, kamu juga bisa membandingkan dengan arsip BPS tahun 2023 atau 2024.</p>
+  <h3>Upah minimum · Januari 2026</h3>
+  <p>Simulasi memakai upah minimum kabupaten/kota (UMK) untuk 253 daerah dan upah minimum provinsi (UMP) untuk 261 daerah. Pilih daerah untuk melihat sumbernya.</p><p>Kami masih memeriksa data upah di 46 daerah. Di 45 daerah, kami masih mengecek apakah UMP berlaku. Di Kabupaten Tanjung Jabung Timur, kami masih mencari salinan keputusan UMK.</p><p> <a href="https://jdih.kemnaker.go.id/asset/data_puu/2026kmnaker252.pdf#page=7">Uang saku pemagangan</a> hanya dipakai untuk memeriksa nominal. Data mencakup keputusan daerah, BPS, <a href="https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf#page=6">lampiran Kemnaker kolom 4</a> dan sumber sekunder. Kami menyaring UMK umum 2026 dari <a href="https://calcuid.vercel.app/data/upah-minimum/">calcuid.com</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), mencocokkan nama dengan kode daerah, lalu membandingkan angkanya dengan <a href="https://refnusa.dev/data/upah-minimum-kabupaten-kota/">Refnusa</a>. Periksa keputusan terbaru untuk keperluan pengupahan.</p>
+  <p><a href="https://jdih.jabarprov.go.id/page/eksekusi_download/32/2025kg00320862.pdf#page=3">JDIH Jawa Barat, Kepgub 561.7/Kep.862-Kesra/2025</a>, halaman 3–4. Berlaku mulai Januari 2026 untuk 27 kabupaten/kota, dalam rupiah per bulan.</p>
+  <p>Untuk daerah yang memakai UMP di Sumatera Utara, Jambi, dan Maluku, kami memakai <a href="https://jateng.bps.go.id/id/statistics-table/2/MjgyNCMy/upah-minimum-provinsi--ump--per-bulan-menurut-provinsi-di-indonesia.html">angka provinsi dari BPS tahun 2026</a>. Lihat sumber cakupan di tiap daerah untuk mengetahui alasan pemakaian UMP.</p>
+  <h3>Data BPS apa saja yang dipakai?</h3>
+  <p>Angka di sini diolah oleh @fraviato. Pilih judul untuk membuka tabel atau publikasi asli. Tanggal akses menunjukkan kapan sumber dibuka, bukan periode survei.</p>
+  <!-- BPS_CREDITS -->
+  <h3>Nama dan kode wilayah</h3>
+  <p>Nama dan kode 38 provinsi, 416 kabupaten, dan 98 kota berasal dari <a href="https://peraturan.bpk.go.id/Details/322942/keputusan-mendagri-no-nomor-30022-2138-tahun">Kepmendagri 300.2.2-2138 Tahun 2025</a>, lampiran A dan B. Kami menyingkat nama DKI Jakarta dan menulis “Kabupaten” secara lengkap. <a href="https://peraturan.bpk.go.id/Download/384720/Kepmendagri%20Nomor%20300.2.2-2430%20Tahun%202025.pdf#page=4">Perubahan 2430/2025</a> menyangkut rekap dan pulau.</p>
+  <h3>Peta · 10 Oktober 2026</h3>
+  <p><a href="https://github.com/ahsa29/kpu-osm-boundaries-2026">KPU OSM Boundaries 2026</a>, versi 2026-10-10b, dari Geofabrik Indonesia 9 Oktober. Batas disederhanakan dan diproyeksikan untuk layar. Detail batas kabupaten/kota tersedia di 38 provinsi. Tidak semua daerah punya data yang sama lengkapnya.</p>
+  <h3>Unduh batas peta (JSON)</h3><p>Data geometri turunan © OpenStreetMap contributors, <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>. Tiap berkas memuat ukuran dan jalur SVG berdasarkan kode wilayah. Pilih Indonesia untuk batas provinsi atau nama provinsi untuk batas kabupaten/kota.</p><ul id="mapFiles"><li><a href="./indonesia.json" download>Indonesia</a></li></ul>
+  <p>Buka Data daerah dan pilih wilayah untuk melihat sumber angkanya. Untuk sumber pajak dan iuran BPJS, buka Gaji bersih lalu pilih “Gimana pajak dan BPJS dihitung dari gaji kotor?”</p>
+  <p><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a></p>
+</dialog>
+</body>
+</html>

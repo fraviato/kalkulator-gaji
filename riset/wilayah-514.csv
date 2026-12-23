@@ -1,0 +1,515 @@
+﻿code,name,province,provinceCode,mapcode,osmId,unit,match
+11.01,Kabupaten Aceh Selatan,Aceh,11,ID_AC,a17844613,KIP KABUPATEN ACEH SELATAN,normalized
+11.02,Kabupaten Aceh Tenggara,Aceh,11,ID_AC,a17844617,KIP KABUPATEN ACEH TENGGARA,normalized
+11.03,Kabupaten Aceh Timur,Aceh,11,ID_AC,a17863977,KIP KABUPATEN ACEH TIMUR,normalized
+11.04,Kabupaten Aceh Tengah,Aceh,11,ID_AC,a17862309,KIP KABUPATEN ACEH TENGAH,normalized
+11.05,Kabupaten Aceh Barat,Aceh,11,ID_AC,a17824701,KIP KABUPATEN ACEH BARAT,normalized
+11.06,Kabupaten Aceh Besar,Aceh,11,ID_AC,a17860789,KIP KABUPATEN ACEH BESAR,normalized
+11.07,Kabupaten Pidie,Aceh,11,ID_AC,a17862375,KIP KABUPATEN PIDIE,normalized
+11.08,Kabupaten Aceh Utara,Aceh,11,ID_AC,a9119805,KIP KABUPATEN ACEH UTARA,normalized
+11.09,Kabupaten Simeulue,Aceh,11,ID_AC,a17864615,KIP KABUPATEN SIMEULUE,normalized
+11.10,Kabupaten Aceh Singkil,Aceh,11,ID_AC,a17844611,KIP KABUPATEN ACEH SINGKIL,normalized
+11.11,Kabupaten Bireuen,Aceh,11,ID_AC,a10948995,KIP KABUPATEN BIREUEN,normalized
+11.12,Kabupaten Aceh Barat Daya,Aceh,11,ID_AC,a17824705,KIP KABUPATEN ACEH BARAT DAYA,normalized
+11.13,Kabupaten Gayo Lues,Aceh,11,ID_AC,a17844619,KIP KABUPATEN GAYO LUES,normalized
+11.14,Kabupaten Aceh Jaya,Aceh,11,ID_AC,a17824703,KIP KABUPATEN ACEH JAYA,normalized
+11.15,Kabupaten Nagan Raya,Aceh,11,ID_AC,a17824707,KIP KABUPATEN NAGAN RAYA,normalized
+11.16,Kabupaten Aceh Tamiang,Aceh,11,ID_AC,a17844621,KIP KABUPATEN ACEH TAMIANG,normalized
+11.17,Kabupaten Bener Meriah,Aceh,11,ID_AC,a17862279,KIP KABUPATEN BENER MERIAH,normalized
+11.18,Kabupaten Pidie Jaya,Aceh,11,ID_AC,a17862373,KIP KABUPATEN PIDIE JAYA,normalized
+11.71,Kota Banda Aceh,Aceh,11,ID_AC,a11956663,KIP KOTA BANDA ACEH,normalized
+11.72,Kota Sabang,Aceh,11,ID_AC,a18041583,KIP KOTA SABANG,normalized
+11.73,Kota Lhokseumawe,Aceh,11,ID_AC,a8252441,KIP KOTA LHOKSEUMAWE,normalized
+11.74,Kota Langsa,Aceh,11,ID_AC,a17844623,KIP KOTA LANGSA,normalized
+11.75,Kota Subulussalam,Aceh,11,ID_AC,a17844615,KIP KOTA SUBULUSSALAM,normalized
+12.01,Kabupaten Tapanuli Tengah,Sumatera Utara,12,ID_SU,a16966691,KPU KABUPATEN TAPANULI TENGAH,normalized
+12.02,Kabupaten Tapanuli Utara,Sumatera Utara,12,ID_SU,a16966689,KPU KABUPATEN TAPANULI UTARA,normalized
+12.03,Kabupaten Tapanuli Selatan,Sumatera Utara,12,ID_SU,a16968861,KPU KABUPATEN TAPANULI SELATAN,normalized
+12.04,Kabupaten Nias,Sumatera Utara,12,ID_SU,a16969435,KPU KABUPATEN NIAS,normalized
+12.05,Kabupaten Langkat,Sumatera Utara,12,ID_SU,a16966705,KPU KABUPATEN LANGKAT,normalized
+12.06,Kabupaten Karo,Sumatera Utara,12,ID_SU,a16966701,KPU KABUPATEN KARO,normalized
+12.07,Kabupaten Deli Serdang,Sumatera Utara,12,ID_SU,a16966707,KPU KABUPATEN DELI SERDANG,normalized
+12.08,Kabupaten Simalungun,Sumatera Utara,12,ID_SU,a16966703,KPU KABUPATEN SIMALUNGUN,normalized
+12.09,Kabupaten Asahan,Sumatera Utara,12,ID_SU,a16966713,KPU KABUPATEN ASAHAN,normalized
+12.10,Kabupaten Labuhanbatu,Sumatera Utara,12,ID_SU,a16966717,KPU KABUPATEN LABUHANBATU,normalized
+12.11,Kabupaten Dairi,Sumatera Utara,12,ID_SU,a16966699,KPU KABUPATEN DAIRI,normalized
+12.12,Kabupaten Toba,Sumatera Utara,12,ID_SU,a16966687,KPU KABUPATEN TOBA SAMOSIR,alias
+12.13,Kabupaten Mandailing Natal,Sumatera Utara,12,ID_SU,a16968859,KPU KABUPATEN MANDAILING NATAL,normalized
+12.14,Kabupaten Nias Selatan,Sumatera Utara,12,ID_SU,a16969441,KPU KABUPATEN NIAS SELATAN,normalized
+12.15,Kabupaten Pakpak Bharat,Sumatera Utara,12,ID_SU,a16966697,KPU KABUPATEN PAKPAK BHARAT,normalized
+12.16,Kabupaten Humbang Hasundutan,Sumatera Utara,12,ID_SU,a16966693,KPU KABUPATEN HUMBANG HASUNDUTAN,normalized
+12.17,Kabupaten Samosir,Sumatera Utara,12,ID_SU,a16966695,KPU KABUPATEN SAMOSIR,normalized
+12.18,Kabupaten Serdang Bedagai,Sumatera Utara,12,ID_SU,a16966709,KPU KABUPATEN SERDANG BEDAGAI,normalized
+12.19,Kabupaten Batu Bara,Sumatera Utara,12,ID_SU,a16966711,KPU KABUPATEN BATUBARA,normalized
+12.20,Kabupaten Padang Lawas Utara,Sumatera Utara,12,ID_SU,a16968855,KPU KABUPATEN PADANG LAWAS UTARA,normalized
+12.21,Kabupaten Padang Lawas,Sumatera Utara,12,ID_SU,a16968857,KPU KABUPATEN PADANG LAWAS,normalized
+12.22,Kabupaten Labuhanbatu Selatan,Sumatera Utara,12,ID_SU,a16968853,KPU KABUPATEN LABUHANBATU SELATAN,normalized
+12.23,Kabupaten Labuhanbatu Utara,Sumatera Utara,12,ID_SU,a16966715,KPU KABUPATEN LABUHANBATU UTARA,normalized
+12.24,Kabupaten Nias Utara,Sumatera Utara,12,ID_SU,a16969437,KPU KABUPATEN NIAS UTARA,normalized
+12.25,Kabupaten Nias Barat,Sumatera Utara,12,ID_SU,a16969439,KPU KABUPATEN NIAS BARAT,normalized
+12.71,Kota Medan,Sumatera Utara,12,ID_SU,a16969233,KPU KOTA MEDAN,normalized
+12.72,Kota Pematangsiantar,Sumatera Utara,12,ID_SU,a16969237,KPU KOTA PEMATANG SIANTAR,normalized
+12.73,Kota Sibolga,Sumatera Utara,12,ID_SU,a16969243,KPU KOTA SIBOLGA,normalized
+12.74,Kota Tanjungbalai,Sumatera Utara,12,ID_SU,a16969241,KPU KOTA TANJUNG BALAI,normalized
+12.75,Kota Binjai,Sumatera Utara,12,ID_SU,a16969235,KPU KOTA BINJAI,normalized
+12.76,Kota Tebing Tinggi,Sumatera Utara,12,ID_SU,a16969239,KPU KOTA TEBING TINGGI,normalized
+12.77,Kota Padangsidimpuan,Sumatera Utara,12,ID_SU,a16969245,KPU KOTA PADANG SIDEMPUAN,alias
+12.78,Kota Gunungsitoli,Sumatera Utara,12,ID_SU,a16969433,KPU KOTA GUNUNG SITOLI,normalized
+13.01,Kabupaten Pesisir Selatan,Sumatera Barat,13,ID_SB,a29909369,KPU KABUPATEN PESISIR SELATAN,normalized
+13.02,Kabupaten Solok,Sumatera Barat,13,ID_SB,a29909365,KPU KABUPATEN SOLOK,normalized
+13.03,Kabupaten Sijunjung,Sumatera Barat,13,ID_SB,a29909347,KPU KABUPATEN SIJUNJUNG,normalized
+13.04,Kabupaten Tanah Datar,Sumatera Barat,13,ID_SB,a29909345,KPU KABUPATEN TANAH DATAR,normalized
+13.05,Kabupaten Padang Pariaman,Sumatera Barat,13,ID_SB,a29909343,KPU KABUPATEN PADANG PARIAMAN,normalized
+13.06,Kabupaten Agam,Sumatera Barat,13,ID_SB,a5296197,KPU KABUPATEN AGAM,normalized
+13.07,Kabupaten Lima Puluh Kota,Sumatera Barat,13,ID_SB,a5296095,KPU KABUPATEN LIMA PULUH KOTA,normalized
+13.08,Kabupaten Pasaman,Sumatera Barat,13,ID_SB,a5296199,KPU KABUPATEN PASAMAN,normalized
+13.09,Kabupaten Kepulauan Mentawai,Sumatera Barat,13,ID_SB,a29851071,KPU KABUPATEN KEP. MENTAWAI,alias
+13.10,Kabupaten Dharmasraya,Sumatera Barat,13,ID_SB,a29909349,KPU KABUPATEN DHARMASRAYA,normalized
+13.11,Kabupaten Solok Selatan,Sumatera Barat,13,ID_SB,a29909351,KPU KABUPATEN SOLOK SELATAN,normalized
+13.12,Kabupaten Pasaman Barat,Sumatera Barat,13,ID_SB,a5296201,KPU KABUPATEN PASAMAN BARAT,normalized
+13.71,Kota Padang,Sumatera Barat,13,ID_SB,a29909361,KPU KOTA PADANG,normalized
+13.72,Kota Solok,Sumatera Barat,13,ID_SB,a29909367,KPU KOTA SOLOK,normalized
+13.73,Kota Sawahlunto,Sumatera Barat,13,ID_SB,a29909363,KPU KOTA SAWALUNTO,alias
+13.74,Kota Padang Panjang,Sumatera Barat,13,ID_SB,a29909357,KPU KOTA PADANG PANJANG,normalized
+13.75,Kota Bukittinggi,Sumatera Barat,13,ID_SB,a29909355,KPU KOTA BUKITTINGGI,normalized
+13.76,Kota Payakumbuh,Sumatera Barat,13,ID_SB,a29909353,KPU KOTA PAYAKUMBUH,normalized
+13.77,Kota Pariaman,Sumatera Barat,13,ID_SB,a29909359,KPU KOTA PARIAMAN,normalized
+14.01,Kabupaten Kampar,Riau,14,ID_RI,a15661185,KPU KABUPATEN KAMPAR,normalized
+14.02,Kabupaten Indragiri Hulu,Riau,14,ID_RI,a15661179,KPU KABUPATEN INDRAGIRI HULU,normalized
+14.03,Kabupaten Bengkalis,Riau,14,ID_RI,a15668749,KPU KABUPATEN BENGKALIS,normalized
+14.04,Kabupaten Indragiri Hilir,Riau,14,ID_RI,a15661409,KPU KABUPATEN INDRAGIRI HILIR,normalized
+14.05,Kabupaten Pelalawan,Riau,14,ID_RI,a15666931,KPU KABUPATEN PELALAWAN,normalized
+14.06,Kabupaten Rokan Hulu,Riau,14,ID_RI,a15661189,KPU KABUPATEN ROKAN HULU,normalized
+14.07,Kabupaten Rokan Hilir,Riau,14,ID_RI,a15661183,KPU KABUPATEN ROKAN HILIR,normalized
+14.08,Kabupaten Siak,Riau,14,ID_RI,a15666719,KPU KABUPATEN SIAK,normalized
+14.09,Kabupaten Kuantan Singingi,Riau,14,ID_RI,a15661187,KPU KABUPATEN KUANTAN SINGINGI,normalized
+14.10,Kabupaten Kepulauan Meranti,Riau,14,ID_RI,a15666797,KPU KABUPATEN KEPULAUAN MERANTI,normalized
+14.71,Kota Pekanbaru,Riau,14,ID_RI,a33127593,KPU KOTA PEKANBARU,normalized
+14.72,Kota Dumai,Riau,14,ID_RI,a15661181,KPU KOTA DUMAI,normalized
+15.01,Kabupaten Kerinci,Jambi,15,ID_JA,a27515753,KPU KABUPATEN KERINCI,normalized
+15.02,Kabupaten Merangin,Jambi,15,ID_JA,a27516121,KPU KABUPATEN MERANGIN,normalized
+15.03,Kabupaten Sarolangun,Jambi,15,ID_JA,a27515941,KPU KABUPATEN SAROLANGUN,normalized
+15.04,Kabupaten Batanghari,Jambi,15,ID_JA,a29881907,KPU KABUPATEN BATANGHARI,normalized
+15.05,Kabupaten Muaro Jambi,Jambi,15,ID_JA,a29881913,KPU KABUPATEN MUARO JAMBI,normalized
+15.06,Kabupaten Tanjung Jabung Barat,Jambi,15,ID_JA,a29881905,KPU KABUPATEN TANJUNG JABUNG BARAT,normalized
+15.07,Kabupaten Tanjung Jabung Timur,Jambi,15,ID_JA,a29881909,KPU KABUPATEN TANJUNG JABUNG TIMUR,normalized
+15.08,Kabupaten Bungo,Jambi,15,ID_JA,a29881903,KPU KABUPATEN BUNGO,normalized
+15.09,Kabupaten Tebo,Jambi,15,ID_JA,a29881901,KPU KABUPATEN TEBO,normalized
+15.71,Kota Jambi,Jambi,15,ID_JA,a29881911,KPU KOTA JAMBI,normalized
+15.72,Kota Sungai Penuh,Jambi,15,ID_JA,a27509453,KPU KOTA SUNGAI PENUH,normalized
+16.01,Kabupaten Ogan Komering Ulu,Sumatera Selatan,16,ID_SS,a5315869,KPU KABUPATEN OGAN KOMERING ULU,normalized
+16.02,Kabupaten Ogan Komering Ilir,Sumatera Selatan,16,ID_SS,a19994577,KPU KABUPATEN OGAN KOMERING ILIR,normalized
+16.03,Kabupaten Muara Enim,Sumatera Selatan,16,ID_SS,a21426085,KPU KABUPATEN MUARA ENIM,normalized
+16.04,Kabupaten Lahat,Sumatera Selatan,16,ID_SS,a20010037,KPU KABUPATEN LAHAT,normalized
+16.05,Kabupaten Musi Rawas,Sumatera Selatan,16,ID_SS,a20009565,KPU KABUPATEN MUSI RAWAS,normalized
+16.06,Kabupaten Musi Banyuasin,Sumatera Selatan,16,ID_SS,a20006167,KPU KABUPATEN MUSI BANYUASIN,normalized
+16.07,Kabupaten Banyuasin,Sumatera Selatan,16,ID_SS,a20006169,KPU KABUPATEN BANYUASIN,normalized
+16.08,Kabupaten Ogan Komering Ulu Timur,Sumatera Selatan,16,ID_SS,a5315867,KPU KABUPATEN OGAN KOMERING ULU TIMUR,normalized
+16.09,Kabupaten Ogan Komering Ulu Selatan,Sumatera Selatan,16,ID_SS,a5315871,KPU KABUPATEN OGAN KOMERING ULU SELATAN,normalized
+16.10,Kabupaten Ogan Ilir,Sumatera Selatan,16,ID_SS,a21426083,KPU KABUPATEN OGAN ILIR,normalized
+16.11,Kabupaten Empat Lawang,Sumatera Selatan,16,ID_SS,a20010039,KPU KABUPATEN EMPAT LAWANG,normalized
+16.12,Kabupaten Penukal Abab Lematang Ilir,Sumatera Selatan,16,ID_SS,a20009561,KPU KABUPATEN PENUKAL ABAB LEMATANG ILIR,normalized
+16.13,Kabupaten Musi Rawas Utara,Sumatera Selatan,16,ID_SS,a20009567,KPU KABUPATEN MUSI RAWAS UTARA,normalized
+16.71,Kota Palembang,Sumatera Selatan,16,ID_SS,a21426291,KPU KOTA PALEMBANG,normalized
+16.72,Kota Pagar Alam,Sumatera Selatan,16,ID_SS,a20010041,KPU KOTA PAGAR ALAM,normalized
+16.73,Kota Lubuk Linggau,Sumatera Selatan,16,ID_SS,a20009563,KPU KOTA LUBUKLINGGAU,normalized
+16.74,Kota Prabumulih,Sumatera Selatan,16,ID_SS,a21426087,KPU KOTA PRABUMULIH,normalized
+17.01,Kabupaten Bengkulu Selatan,Bengkulu,17,ID_BE,a32392051,KPU KABUPATEN BENGKULU SELATAN,normalized
+17.02,Kabupaten Rejang Lebong,Bengkulu,17,ID_BE,a32392057,KPU KABUPATEN REJANG LEBONG,normalized
+17.03,Kabupaten Bengkulu Utara,Bengkulu,17,ID_BE,a32392061,KPU KABUPATEN BENGKULU UTARA,normalized
+17.04,Kabupaten Kaur,Bengkulu,17,ID_BE,a32392049,KPU KABUPATEN KAUR,normalized
+17.05,Kabupaten Seluma,Bengkulu,17,ID_BE,a32392053,KPU KABUPATEN SELUMA,normalized
+17.06,Kabupaten Mukomuko,Bengkulu,17,ID_BE,a32392063,KPU KABUPATEN MUKOMUKO,normalized
+17.07,Kabupaten Lebong,Bengkulu,17,ID_BE,a32392059,KPU KABUPATEN LEBONG,normalized
+17.08,Kabupaten Kepahiang,Bengkulu,17,ID_BE,a32392055,KPU KABUPATEN KEPAHIYANG,alias
+17.09,Kabupaten Bengkulu Tengah,Bengkulu,17,ID_BE,a32392041,KPU KABUPATEN BENGKULU TENGAH,normalized
+17.71,Kota Bengkulu,Bengkulu,17,ID_BE,a32392039,KPU KOTA BENGKULU,normalized
+18.01,Kabupaten Lampung Selatan,Lampung,18,ID_LA,a22014831,KPU KABUPATEN LAMPUNG SELATAN,normalized
+18.02,Kabupaten Lampung Tengah,Lampung,18,ID_LA,a22014849,KPU KABUPATEN LAMPUNG TENGAH,normalized
+18.03,Kabupaten Lampung Utara,Lampung,18,ID_LA,a22014843,KPU KABUPATEN LAMPUNG UTARA,normalized
+18.04,Kabupaten Lampung Barat,Lampung,18,ID_LA,a22014841,KPU KABUPATEN LAMPUNG BARAT,normalized
+18.05,Kabupaten Tulang Bawang,Lampung,18,ID_LA,a22014821,KPU KABUPATEN TULANG BAWANG,normalized
+18.06,Kabupaten Tanggamus,Lampung,18,ID_LA,a22014825,KPU KABUPATEN TANGGAMUS,normalized
+18.07,Kabupaten Lampung Timur,Lampung,18,ID_LA,a22014819,KPU KABUPATEN LAMPUNG TIMUR,normalized
+18.08,Kabupaten Way Kanan,Lampung,18,ID_LA,a22014835,KPU KABUPATEN WAY KANAN,normalized
+18.09,Kabupaten Pesawaran,Lampung,18,ID_LA,a22014827,KPU KABUPATEN PESAWARAN,normalized
+18.10,Kabupaten Pringsewu,Lampung,18,ID_LA,a22014845,KPU KABUPATEN PRINGSEWU,normalized
+18.11,Kabupaten Mesuji,Lampung,18,ID_LA,a22014823,KPU KABUPATEN MESUJI,normalized
+18.12,Kabupaten Tulang Bawang Barat,Lampung,18,ID_LA,a22014837,KPU KABUPATEN TULANG BAWANG BARAT,normalized
+18.13,Kabupaten Pesisir Barat,Lampung,18,ID_LA,a22014833,KPU KABUPATEN PESISIR BARAT,normalized
+18.71,Kota Bandar Lampung,Lampung,18,ID_LA,a22014829,KPU KOTA BANDAR LAMPUNG,normalized
+18.72,Kota Metro,Lampung,18,ID_LA,a22014847,KPU KOTA METRO,normalized
+19.01,Kabupaten Bangka,Kepulauan Bangka Belitung,19,ID_BB,a22037173,KPU KABUPATEN BANGKA,normalized
+19.02,Kabupaten Belitung,Kepulauan Bangka Belitung,19,ID_BB,a22037165,KPU KABUPATEN BELITUNG,normalized
+19.03,Kabupaten Bangka Selatan,Kepulauan Bangka Belitung,19,ID_BB,a22037167,KPU KABUPATEN BANGKA SELATAN,normalized
+19.04,Kabupaten Bangka Tengah,Kepulauan Bangka Belitung,19,ID_BB,a22037169,KPU KABUPATEN BANGKA TENGAH,normalized
+19.05,Kabupaten Bangka Barat,Kepulauan Bangka Belitung,19,ID_BB,a22037175,KPU KABUPATEN BANGKA BARAT,normalized
+19.06,Kabupaten Belitung Timur,Kepulauan Bangka Belitung,19,ID_BB,a22037163,KPU KABUPATEN BELITUNG TIMUR,normalized
+19.71,Kota Pangkal Pinang,Kepulauan Bangka Belitung,19,ID_BB,a22037171,KPU KOTA PANGKALPINANG,normalized
+21.01,Kabupaten Bintan,Kepulauan Riau,21,ID_KR,a21320713,KPU KABUPATEN BINTAN,normalized
+21.02,Kabupaten Karimun,Kepulauan Riau,21,ID_KR,a21320709,KPU KABUPATEN KARIMUN,normalized
+21.03,Kabupaten Natuna,Kepulauan Riau,21,ID_KR,a21320715,KPU KABUPATEN NATUNA,normalized
+21.04,Kabupaten Lingga,Kepulauan Riau,21,ID_KR,a21320711,KPU KABUPATEN LINGGA,normalized
+21.05,Kabupaten Kepulauan Anambas,Kepulauan Riau,21,ID_KR,a21320717,KPU KABUPATEN KEPULAUAN ANAMBAS,normalized
+21.71,Kota Batam,Kepulauan Riau,21,ID_KR,a21320707,KPU KOTA BATAM,normalized
+21.72,Kota Tanjung Pinang,Kepulauan Riau,21,ID_KR,a21320705,KPU KOTA TANJUNG PINANG,normalized
+31.01,Kabupaten Administrasi Kepulauan Seribu,DKI Jakarta,31,ID_JK,a11604885,KPU KABUPATEN KEPULAUAN SERIBU,normalized
+31.71,Kota Administrasi Jakarta Pusat,DKI Jakarta,31,ID_JK,a15251955,KPU KOTA JAKARTA PUSAT,normalized
+31.72,Kota Administrasi Jakarta Utara,DKI Jakarta,31,ID_JK,a15252005,KPU KOTA JAKARTA UTARA,normalized
+31.73,Kota Administrasi Jakarta Barat,DKI Jakarta,31,ID_JK,a15252003,KPU KOTA JAKARTA BARAT,normalized
+31.74,Kota Administrasi Jakarta Selatan,DKI Jakarta,31,ID_JK,a11604877,KPU KOTA JAKARTA SELATAN,normalized
+31.75,Kota Administrasi Jakarta Timur,DKI Jakarta,31,ID_JK,a11604883,KPU KOTA JAKARTA TIMUR,normalized
+32.01,Kabupaten Bogor,Jawa Barat,32,ID_JB,a29524225,KPU KABUPATEN BOGOR,normalized
+32.02,Kabupaten Sukabumi,Jawa Barat,32,ID_JB,a29836237,KPU KABUPATEN SUKABUMI,normalized
+32.03,Kabupaten Cianjur,Jawa Barat,32,ID_JB,a29836235,KPU KABUPATEN CIANJUR,normalized
+32.04,Kabupaten Bandung,Jawa Barat,32,ID_JB,a29871919,KPU KABUPATEN BANDUNG,normalized
+32.05,Kabupaten Garut,Jawa Barat,32,ID_JB,a29850859,KPU KABUPATEN GARUT,normalized
+32.06,Kabupaten Tasikmalaya,Jawa Barat,32,ID_JB,a29850857,KPU KABUPATEN TASIKMALAYA,normalized
+32.07,Kabupaten Ciamis,Jawa Barat,32,ID_JB,a29850853,KPU KABUPATEN CIAMIS,normalized
+32.08,Kabupaten Kuningan,Jawa Barat,32,ID_JB,a33999767,KPU KABUPATEN KUNINGAN,normalized
+32.09,Kabupaten Cirebon,Jawa Barat,32,ID_JB,a33999883,KPU KABUPATEN CIREBON,normalized
+32.10,Kabupaten Majalengka,Jawa Barat,32,ID_JB,a16936655,KPU KABUPATEN MAJALENGKA,normalized
+32.11,Kabupaten Sumedang,Jawa Barat,32,ID_JB,a29871917,KPU KABUPATEN SUMEDANG,normalized
+32.12,Kabupaten Indramayu,Jawa Barat,32,ID_JB,a21503117,KPU KABUPATEN INDRAMAYU,normalized
+32.13,Kabupaten Subang,Jawa Barat,32,ID_JB,a33999611,KPU KABUPATEN SUBANG,normalized
+32.14,Kabupaten Purwakarta,Jawa Barat,32,ID_JB,a33999593,KPU KABUPATEN PURWAKARTA,normalized
+32.15,Kabupaten Karawang,Jawa Barat,32,ID_JB,a32736769,KPU KABUPATEN KARAWANG,normalized
+32.16,Kabupaten Bekasi,Jawa Barat,32,ID_JB,a29531151,KPU KABUPATEN BEKASI,normalized
+32.17,Kabupaten Bandung Barat,Jawa Barat,32,ID_JB,a29871921,KPU KABUPATEN BANDUNG BARAT,normalized
+32.18,Kabupaten Pangandaran,Jawa Barat,32,ID_JB,a29850855,KPU KABUPATEN PANGANDARAN,normalized
+32.71,Kota Bogor,Jawa Barat,32,ID_JB,a29491855,KPU KOTA BOGOR,normalized
+32.72,Kota Sukabumi,Jawa Barat,32,ID_JB,a29836239,KPU KOTA SUKABUMI,normalized
+32.73,Kota Bandung,Jawa Barat,32,ID_JB,a26580125,KPU KOTA BANDUNG,normalized
+32.74,Kota Cirebon,Jawa Barat,32,ID_JB,a33982399,KPU KOTA CIREBON,normalized
+32.75,Kota Bekasi,Jawa Barat,32,ID_JB,a29019467,KPU KOTA BEKASI,normalized
+32.76,Kota Depok,Jawa Barat,32,ID_JB,a29050729,KPU KOTA DEPOK,normalized
+32.77,Kota Cimahi,Jawa Barat,32,ID_JB,a29871923,KPU KOTA CIMAHI,normalized
+32.78,Kota Tasikmalaya,Jawa Barat,32,ID_JB,a29850863,KPU KOTA TASIKMALAYA,normalized
+32.79,Kota Banjar,Jawa Barat,32,ID_JB,a29850861,KPU KOTA BANJAR,normalized
+33.01,Kabupaten Cilacap,Jawa Tengah,33,ID_JT,a19373645,KPU KABUPATEN CILACAP,normalized
+33.02,Kabupaten Banyumas,Jawa Tengah,33,ID_JT,a19373641,KPU KABUPATEN BANYUMAS,normalized
+33.03,Kabupaten Purbalingga,Jawa Tengah,33,ID_JT,a19373639,KPU KABUPATEN PURBALINGGA,normalized
+33.04,Kabupaten Banjarnegara,Jawa Tengah,33,ID_JT,a19373633,KPU KABUPATEN BANJARNEGARA,normalized
+33.05,Kabupaten Kebumen,Jawa Tengah,33,ID_JT,a19373631,KPU KABUPATEN KEBUMEN,normalized
+33.06,Kabupaten Purworejo,Jawa Tengah,33,ID_JT,a19373619,KPU KABUPATEN PURWOREJO,normalized
+33.07,Kabupaten Wonosobo,Jawa Tengah,33,ID_JT,a19373649,KPU KABUPATEN WONOSOBO,normalized
+33.08,Kabupaten Magelang,Jawa Tengah,33,ID_JT,a19373629,KPU KABUPATEN MAGELANG,normalized
+33.09,Kabupaten Boyolali,Jawa Tengah,33,ID_JT,a19374105,KPU KABUPATEN BOYOLALI,normalized
+33.10,Kabupaten Klaten,Jawa Tengah,33,ID_JT,a19374121,KPU KABUPATEN KLATEN,normalized
+33.11,Kabupaten Sukoharjo,Jawa Tengah,33,ID_JT,a19374123,KPU KABUPATEN SUKOHARJO,normalized
+33.12,Kabupaten Wonogiri,Jawa Tengah,33,ID_JT,a19374119,KPU KABUPATEN WONOGIRI,normalized
+33.13,Kabupaten Karanganyar,Jawa Tengah,33,ID_JT,a19374107,KPU KABUPATEN KARANGANYAR,normalized
+33.14,Kabupaten Sragen,Jawa Tengah,33,ID_JT,a12888429,KPU KABUPATEN SRAGEN,normalized
+33.15,Kabupaten Grobogan,Jawa Tengah,33,ID_JT,a19374103,KPU KABUPATEN GROBOGAN,normalized
+33.16,Kabupaten Blora,Jawa Tengah,33,ID_JT,a19374101,KPU KABUPATEN BLORA,normalized
+33.17,Kabupaten Rembang,Jawa Tengah,33,ID_JT,a19374111,KPU KABUPATEN REMBANG,normalized
+33.18,Kabupaten Pati,Jawa Tengah,33,ID_JT,a19374117,KPU KABUPATEN PATI,normalized
+33.19,Kabupaten Kudus,Jawa Tengah,33,ID_JT,a19374115,KPU KABUPATEN KUDUS,normalized
+33.20,Kabupaten Jepara,Jawa Tengah,33,ID_JT,a19374113,KPU KABUPATEN JEPARA,normalized
+33.21,Kabupaten Demak,Jawa Tengah,33,ID_JT,a34482347,KPU KABUPATEN DEMAK,normalized
+33.22,Kabupaten Semarang,Jawa Tengah,33,ID_JT,a19373627,KPU KABUPATEN SEMARANG,normalized
+33.23,Kabupaten Temanggung,Jawa Tengah,33,ID_JT,a19373647,KPU KABUPATEN TEMANGGUNG,normalized
+33.24,Kabupaten Kendal,Jawa Tengah,33,ID_JT,a19373621,KPU KABUPATEN KENDAL,normalized
+33.25,Kabupaten Batang,Jawa Tengah,33,ID_JT,a19373651,KPU KABUPATEN BATANG,normalized
+33.26,Kabupaten Pekalongan,Jawa Tengah,33,ID_JT,a19373655,KPU KABUPATEN PEKALONGAN,normalized
+33.27,Kabupaten Pemalang,Jawa Tengah,33,ID_JT,a19373637,KPU KABUPATEN PEMALANG,normalized
+33.28,Kabupaten Tegal,Jawa Tengah,33,ID_JT,a19373635,KPU KABUPATEN TEGAL,normalized
+33.29,Kabupaten Brebes,Jawa Tengah,33,ID_JT,a19373643,KPU KABUPATEN BREBES,normalized
+33.71,Kota Magelang,Jawa Tengah,33,ID_JT,a19373623,KPU KOTA MAGELANG,normalized
+33.72,Kota Surakarta,Jawa Tengah,33,ID_JT,a19374127,KPU KOTA SURAKARTA,normalized
+33.73,Kota Salatiga,Jawa Tengah,33,ID_JT,a19373625,KPU KOTA SALATIGA,normalized
+33.74,Kota Semarang,Jawa Tengah,33,ID_JT,a16818233,KPU KOTA SEMARANG,normalized
+33.75,Kota Pekalongan,Jawa Tengah,33,ID_JT,a19373653,KPU KOTA PEKALONGAN,normalized
+33.76,Kota Tegal,Jawa Tengah,33,ID_JT,a19373657,KPU KOTA TEGAL,normalized
+34.01,Kabupaten Kulon Progo,Daerah Istimewa Yogyakarta,34,ID_YO,a11230505,KPU KABUPATEN KULON PROGO,normalized
+34.02,Kabupaten Bantul,Daerah Istimewa Yogyakarta,34,ID_YO,a11230507,KPU KABUPATEN BANTUL,normalized
+34.03,Kabupaten Gunungkidul,Daerah Istimewa Yogyakarta,34,ID_YO,a11230503,KPU KABUPATEN GUNUNGKIDUL,normalized
+34.04,Kabupaten Sleman,Daerah Istimewa Yogyakarta,34,ID_YO,a11230509,KPU KABUPATEN SLEMAN,normalized
+34.71,Kota Yogyakarta,Daerah Istimewa Yogyakarta,34,ID_YO,a11230501,KPU KOTA YOGYAKARTA,normalized
+35.01,Kabupaten Pacitan,Jawa Timur,35,ID_JI,a19353309,KPU KABUPATEN PACITAN,normalized
+35.02,Kabupaten Ponorogo,Jawa Timur,35,ID_JI,a19353307,KPU KABUPATEN PONOROGO,normalized
+35.03,Kabupaten Trenggalek,Jawa Timur,35,ID_JI,a19352737,KPU KABUPATEN TRENGGALEK,normalized
+35.04,Kabupaten Tulungagung,Jawa Timur,35,ID_JI,a19352739,KPU KABUPATEN TULUNGAGUNG,normalized
+35.05,Kabupaten Blitar,Jawa Timur,35,ID_JI,a19352755,KPU KABUPATEN BLITAR,normalized
+35.06,Kabupaten Kediri,Jawa Timur,35,ID_JI,a19352749,KPU KABUPATEN KEDIRI,normalized
+35.07,Kabupaten Malang,Jawa Timur,35,ID_JI,a19348305,KPU KABUPATEN MALANG,normalized
+35.08,Kabupaten Lumajang,Jawa Timur,35,ID_JI,a19348315,KPU KABUPATEN LUMAJANG,normalized
+35.09,Kabupaten Jember,Jawa Timur,35,ID_JI,a19348317,KPU KABUPATEN JEMBER,normalized
+35.10,Kabupaten Banyuwangi,Jawa Timur,35,ID_JI,a19348313,KPU KABUPATEN BANYUWANGI,normalized
+35.11,Kabupaten Bondowoso,Jawa Timur,35,ID_JI,a19348319,KPU KABUPATEN BONDOWOSO,normalized
+35.12,Kabupaten Situbondo,Jawa Timur,35,ID_JI,a19348321,KPU KABUPATEN SITUBONDO,normalized
+35.13,Kabupaten Probolinggo,Jawa Timur,35,ID_JI,a19348325,KPU KABUPATEN PROBOLINGGO,normalized
+35.14,Kabupaten Pasuruan,Jawa Timur,35,ID_JI,a19348309,KPU KABUPATEN PASURUAN,normalized
+35.15,Kabupaten Sidoarjo,Jawa Timur,35,ID_JI,a19354691,KPU KABUPATEN SIDOARJO,normalized
+35.16,Kabupaten Mojokerto,Jawa Timur,35,ID_JI,a19352735,KPU KABUPATEN MOJOKERTO,normalized
+35.17,Kabupaten Jombang,Jawa Timur,35,ID_JI,a27702275,KPU KABUPATEN JOMBANG,normalized
+35.18,Kabupaten Nganjuk,Jawa Timur,35,ID_JI,a19352745,KPU KABUPATEN NGANJUK,normalized
+35.19,Kabupaten Madiun,Jawa Timur,35,ID_JI,a19352743,KPU KABUPATEN MADIUN,normalized
+35.20,Kabupaten Magetan,Jawa Timur,35,ID_JI,a19353305,KPU KABUPATEN MAGETAN,normalized
+35.21,Kabupaten Ngawi,Jawa Timur,35,ID_JI,a19353303,KPU KABUPATEN NGAWI,normalized
+35.22,Kabupaten Bojonegoro,Jawa Timur,35,ID_JI,a19353301,KPU KABUPATEN BOJONEGORO,normalized
+35.23,Kabupaten Tuban,Jawa Timur,35,ID_JI,a19353299,KPU KABUPATEN TUBAN,normalized
+35.24,Kabupaten Lamongan,Jawa Timur,35,ID_JI,a19352733,KPU KABUPATEN LAMONGAN,normalized
+35.25,Kabupaten Gresik,Jawa Timur,35,ID_JI,a19354689,KPU KABUPATEN GRESIK,normalized
+35.26,Kabupaten Bangkalan,Jawa Timur,35,ID_JI,a19348113,KPU KABUPATEN BANGKALAN,normalized
+35.27,Kabupaten Sampang,Jawa Timur,35,ID_JI,a19348115,KPU KABUPATEN SAMPANG,normalized
+35.28,Kabupaten Pamekasan,Jawa Timur,35,ID_JI,a19348117,KPU KABUPATEN PAMEKASAN,normalized
+35.29,Kabupaten Sumenep,Jawa Timur,35,ID_JI,a19348119,KPU KABUPATEN SUMENEP,normalized
+35.71,Kota Kediri,Jawa Timur,35,ID_JI,a19352751,KPU KOTA KEDIRI,normalized
+35.72,Kota Blitar,Jawa Timur,35,ID_JI,a19352753,KPU KOTA BLITAR,normalized
+35.73,Kota Malang,Jawa Timur,35,ID_JI,a19348303,KPU KOTA MALANG,normalized
+35.74,Kota Probolinggo,Jawa Timur,35,ID_JI,a19348323,KPU KOTA PROBOLINGGO,normalized
+35.75,Kota Pasuruan,Jawa Timur,35,ID_JI,a19348311,KPU KOTA PASURUAN,normalized
+35.76,Kota Mojokerto,Jawa Timur,35,ID_JI,a25107205,KPU KOTA MOJOKERTO,normalized
+35.77,Kota Madiun,Jawa Timur,35,ID_JI,a19352741,KPU KOTA MADIUN,normalized
+35.78,Kota Surabaya,Jawa Timur,35,ID_JI,a16451725,KPU KOTA SURABAYA,normalized
+35.79,Kota Batu,Jawa Timur,35,ID_JI,a19348307,KPU KOTA BATU,normalized
+36.01,Kabupaten Pandeglang,Banten,36,ID_BT,a15283171,KPU KABUPATEN PANDEGLANG,normalized
+36.02,Kabupaten Lebak,Banten,36,ID_BT,a15283173,KPU KABUPATEN LEBAK,normalized
+36.03,Kabupaten Tangerang,Banten,36,ID_BT,a15283169,KPU KABUPATEN TANGERANG,normalized
+36.04,Kabupaten Serang,Banten,36,ID_BT,a15283175,KPU KABUPATEN SERANG,normalized
+36.71,Kota Tangerang,Banten,36,ID_BT,a15283167,KPU KOTA TANGERANG,normalized
+36.72,Kota Cilegon,Banten,36,ID_BT,a15283179,KPU KOTA CILEGON,normalized
+36.73,Kota Serang,Banten,36,ID_BT,a15283177,KPU KOTA SERANG,normalized
+36.74,Kota Tangerang Selatan,Banten,36,ID_BT,a15283165,KPU KOTA TANGERANG SELATAN,normalized
+51.01,Kabupaten Jembrana,Bali,51,ID_BA,a28644013,KPU KABUPATEN JEMBRANA,normalized
+51.02,Kabupaten Tabanan,Bali,51,ID_BA,a28644011,KPU KABUPATEN TABANAN,normalized
+51.03,Kabupaten Badung,Bali,51,ID_BA,a29227907,KPU KABUPATEN BADUNG,normalized
+51.04,Kabupaten Gianyar,Bali,51,ID_BA,a29227905,KPU KABUPATEN GIANYAR,normalized
+51.05,Kabupaten Klungkung,Bali,51,ID_BA,a6501383,KPU KABUPATEN KLUNGKUNG,normalized
+51.06,Kabupaten Bangli,Bali,51,ID_BA,a28644009,KPU KABUPATEN BANGLI,normalized
+51.07,Kabupaten Karangasem,Bali,51,ID_BA,a28528915,KPU KABUPATEN KARANGASEM,normalized
+51.08,Kabupaten Buleleng,Bali,51,ID_BA,a28644015,KPU KABUPATEN BULELENG,normalized
+51.71,Kota Denpasar,Bali,51,ID_BA,a15579657,KPU KOTA DENPASAR,normalized
+52.01,Kabupaten Lombok Barat,Nusa Tenggara Barat,52,ID_NB,a28630965,KPU KABUPATEN LOMBOK BARAT,normalized
+52.02,Kabupaten Lombok Tengah,Nusa Tenggara Barat,52,ID_NB,a28630963,KPU KABUPATEN LOMBOK TENGAH,normalized
+52.03,Kabupaten Lombok Timur,Nusa Tenggara Barat,52,ID_NB,a28630961,KPU KABUPATEN LOMBOK TIMUR,normalized
+52.04,Kabupaten Sumbawa,Nusa Tenggara Barat,52,ID_NB,a26527767,KPU KABUPATEN SUMBAWA,normalized
+52.05,Kabupaten Dompu,Nusa Tenggara Barat,52,ID_NB,a26527771,KPU KABUPATEN DOMPU,normalized
+52.06,Kabupaten Bima,Nusa Tenggara Barat,52,ID_NB,a26527773,KPU KABUPATEN BIMA,normalized
+52.07,Kabupaten Sumbawa Barat,Nusa Tenggara Barat,52,ID_NB,a26527769,KPU KABUPATEN SUMBAWA BARAT,normalized
+52.08,Kabupaten Lombok Utara,Nusa Tenggara Barat,52,ID_NB,a28630967,KPU KABUPATEN LOMBOK UTARA,normalized
+52.71,Kota Mataram,Nusa Tenggara Barat,52,ID_NB,a28630959,KPU KOTA MATARAM,normalized
+52.72,Kota Bima,Nusa Tenggara Barat,52,ID_NB,a26527775,KPU KOTA BIMA,normalized
+53.01,Kabupaten Kupang,Nusa Tenggara Timur,53,ID_NT,a22453855,KPU KABUPATEN KUPANG,normalized
+53.02,Kabupaten Timor Tengah Selatan,Nusa Tenggara Timur,53,ID_NT,a22453865,KPU KABUPATEN TIMOR TENGAH SELATAN,normalized
+53.03,Kabupaten Timor Tengah Utara,Nusa Tenggara Timur,53,ID_NT,a22453857,KPU KABUPATEN TIMOR TENGAH UTARA,normalized
+53.04,Kabupaten Belu,Nusa Tenggara Timur,53,ID_NT,a22453859,KPU KABUPATEN BELU,normalized
+53.05,Kabupaten Alor,Nusa Tenggara Timur,53,ID_NT,a22450639,KPU KABUPATEN ALOR,normalized
+53.06,Kabupaten Flores Timur,Nusa Tenggara Timur,53,ID_NT,a22456773,KPU KABUPATEN FLORES TIMUR,normalized
+53.07,Kabupaten Sikka,Nusa Tenggara Timur,53,ID_NT,a22456761,KPU KABUPATEN SIKKA,normalized
+53.08,Kabupaten Ende,Nusa Tenggara Timur,53,ID_NT,a22456759,KPU KABUPATEN ENDE,normalized
+53.09,Kabupaten Ngada,Nusa Tenggara Timur,53,ID_NT,a22456769,KPU KABUPATEN NGADA,normalized
+53.10,Kabupaten Manggarai,Nusa Tenggara Timur,53,ID_NT,a22456765,KPU KABUPATEN MANGGARAI,normalized
+53.11,Kabupaten Sumba Timur,Nusa Tenggara Timur,53,ID_NT,a14478179,KPU KABUPATEN SUMBA TIMUR,normalized
+53.12,Kabupaten Sumba Barat,Nusa Tenggara Timur,53,ID_NT,a22450669,KPU KABUPATEN SUMBA BARAT,normalized
+53.13,Kabupaten Lembata,Nusa Tenggara Timur,53,ID_NT,a22450637,KPU KABUPATEN LEMBATA,normalized
+53.14,Kabupaten Rote Ndao,Nusa Tenggara Timur,53,ID_NT,a22450649,KPU KABUPATEN ROTE NDAO,normalized
+53.15,Kabupaten Manggarai Barat,Nusa Tenggara Timur,53,ID_NT,a22456763,KPU KABUPATEN MANGGARAI BARAT,normalized
+53.16,Kabupaten Nagekeo,Nusa Tenggara Timur,53,ID_NT,a22456771,KPU KABUPATEN NAGEKEO,normalized
+53.17,Kabupaten Sumba Tengah,Nusa Tenggara Timur,53,ID_NT,a22450665,KPU KABUPATEN SUMBA TENGAH,normalized
+53.18,Kabupaten Sumba Barat Daya,Nusa Tenggara Timur,53,ID_NT,a22450667,KPU KABUPATEN SUMBA BARAT DAYA,normalized
+53.19,Kabupaten Manggarai Timur,Nusa Tenggara Timur,53,ID_NT,a22456767,KPU KABUPATEN MANGGARAI TIMUR,normalized
+53.20,Kabupaten Sabu Raijua,Nusa Tenggara Timur,53,ID_NT,a22450651,KPU KABUPATEN SABU RAIJUA,normalized
+53.21,Kabupaten Malaka,Nusa Tenggara Timur,53,ID_NT,a22453861,KPU KABUPATEN MALAKA,normalized
+53.71,Kota Kupang,Nusa Tenggara Timur,53,ID_NT,a22453863,KPU KOTA KUPANG,normalized
+61.01,Kabupaten Sambas,Kalimantan Barat,61,ID_KB,a21242995,KPU KABUPATEN SAMBAS,normalized
+61.02,Kabupaten Mempawah,Kalimantan Barat,61,ID_KB,a21234671,KPU KABUPATEN MEMPAWAH,normalized
+61.03,Kabupaten Sanggau,Kalimantan Barat,61,ID_KB,a21242999,KPU KABUPATEN SANGGAU,normalized
+61.04,Kabupaten Ketapang,Kalimantan Barat,61,ID_KB,a21234675,KPU KABUPATEN KETAPANG,normalized
+61.05,Kabupaten Sintang,Kalimantan Barat,61,ID_KB,a21243003,KPU KABUPATEN SINTANG,normalized
+61.06,Kabupaten Kapuas Hulu,Kalimantan Barat,61,ID_KB,a21243001,KPU KABUPATEN KAPUAS HULU,normalized
+61.07,Kabupaten Bengkayang,Kalimantan Barat,61,ID_KB,a21242997,KPU KABUPATEN BENGKAYANG,normalized
+61.08,Kabupaten Landak,Kalimantan Barat,61,ID_KB,a21234667,KPU KABUPATEN LANDAK,normalized
+61.09,Kabupaten Sekadau,Kalimantan Barat,61,ID_KB,a21234679,KPU KABUPATEN SEKADAU,normalized
+61.10,Kabupaten Melawi,Kalimantan Barat,61,ID_KB,a21227675,KPU KABUPATEN MELAWI,normalized
+61.11,Kabupaten Kayong Utara,Kalimantan Barat,61,ID_KB,a21234677,KPU KABUPATEN KAYONG UTARA,normalized
+61.12,Kabupaten Kubu Raya,Kalimantan Barat,61,ID_KB,a21234669,KPU KABUPATEN KUBU RAYA,normalized
+61.71,Kota Pontianak,Kalimantan Barat,61,ID_KB,a21234673,KPU KOTA PONTIANAK,normalized
+61.72,Kota Singkawang,Kalimantan Barat,61,ID_KB,a21233791,KPU KOTA SINGKAWANG,normalized
+62.01,Kabupaten Kotawaringin Barat,Kalimantan Tengah,62,ID_KT,a32359423,KPU KABUPATEN KOTAWARINGIN BARAT,normalized
+62.02,Kabupaten Kotawaringin Timur,Kalimantan Tengah,62,ID_KT,a32359425,KPU KABUPATEN KOTAWARINGIN TIMUR,normalized
+62.03,Kabupaten Kapuas,Kalimantan Tengah,62,ID_KT,a32359409,KPU KABUPATEN KAPUAS,normalized
+62.04,Kabupaten Barito Selatan,Kalimantan Tengah,62,ID_KT,a32359405,KPU KABUPATEN BARITO SELATAN,normalized
+62.05,Kabupaten Barito Utara,Kalimantan Tengah,62,ID_KT,a32359403,KPU KABUPATEN BARITO UTARA,normalized
+62.06,Kabupaten Katingan,Kalimantan Tengah,62,ID_KT,a32359419,KPU KABUPATEN KATINGAN,normalized
+62.07,Kabupaten Seruyan,Kalimantan Tengah,62,ID_KT,a32359421,KPU KABUPATEN SERUYAN,normalized
+62.08,Kabupaten Sukamara,Kalimantan Tengah,62,ID_KT,a32359411,KPU KABUPATEN SUKAMARA,normalized
+62.09,Kabupaten Lamandau,Kalimantan Tengah,62,ID_KT,a32359413,KPU KABUPATEN LAMANDAU,normalized
+62.10,Kabupaten Gunung Mas,Kalimantan Tengah,62,ID_KT,a32359417,KPU KABUPATEN GUNUNG MAS,normalized
+62.11,Kabupaten Pulang Pisau,Kalimantan Tengah,62,ID_KT,a32359429,KPU KABUPATEN PULANG PISAU,normalized
+62.12,Kabupaten Murung Raya,Kalimantan Tengah,62,ID_KT,a32359415,KPU KABUPATEN MURUNG RAYA,normalized
+62.13,Kabupaten Barito Timur,Kalimantan Tengah,62,ID_KT,a32359407,KPU KABUPATEN BARITO TIMUR,normalized
+62.71,Kota Palangkaraya,Kalimantan Tengah,62,ID_KT,a32359427,KPU KOTA PALANGKA RAYA,normalized
+63.01,Kabupaten Tanah Laut,Kalimantan Selatan,63,ID_KS,a25979769,KPU KABUPATEN TANAH LAUT,normalized
+63.02,Kabupaten Kotabaru,Kalimantan Selatan,63,ID_KS,a25979765,KPU KABUPATEN KOTABARU,normalized
+63.03,Kabupaten Banjar,Kalimantan Selatan,63,ID_KS,a25979781,KPU KABUPATEN BANJAR,normalized
+63.04,Kabupaten Barito Kuala,Kalimantan Selatan,63,ID_KS,a25979785,KPU KABUPATEN BARITO KUALA,normalized
+63.05,Kabupaten Tapin,Kalimantan Selatan,63,ID_KS,a25979779,KPU KABUPATEN TAPIN,normalized
+63.06,Kabupaten Hulu Sungai Selatan,Kalimantan Selatan,63,ID_KS,a25979771,KPU KABUPATEN HULU SUNGAI SELATAN,normalized
+63.07,Kabupaten Hulu Sungai Tengah,Kalimantan Selatan,63,ID_KS,a25979773,KPU KABUPATEN HULU SUNGAI TENGAH,normalized
+63.08,Kabupaten Hulu Sungai Utara,Kalimantan Selatan,63,ID_KS,a25979775,KPU KABUPATEN HULU SUNGAI UTARA,normalized
+63.09,Kabupaten Tabalong,Kalimantan Selatan,63,ID_KS,a25979783,KPU KABUPATEN TABALONG,normalized
+63.10,Kabupaten Tanah Bumbu,Kalimantan Selatan,63,ID_KS,a25979767,KPU KABUPATEN TANAH BUMBU,normalized
+63.11,Kabupaten Balangan,Kalimantan Selatan,63,ID_KS,a25979777,KPU KABUPATEN BALANGAN,normalized
+63.71,Kota Banjarmasin,Kalimantan Selatan,63,ID_KS,a24708007,KPU KOTA BANJARMASIN,normalized
+63.72,Kota Banjarbaru,Kalimantan Selatan,63,ID_KS,a25979787,KPU KOTA BANJARBARU,normalized
+64.01,Kabupaten Paser,Kalimantan Timur,64,ID_KI,a29842189,KPU KABUPATEN PASER,normalized
+64.02,Kabupaten Kutai Kartanegara,Kalimantan Timur,64,ID_KI,a29842185,KPU KABUPATEN KUTAI KARTANEGARA,normalized
+64.03,Kabupaten Berau,Kalimantan Timur,64,ID_KI,a29842181,KPU KABUPATEN BERAU,normalized
+64.07,Kabupaten Kutai Barat,Kalimantan Timur,64,ID_KI,a29842199,KPU KABUPATEN KUTAI BARAT,normalized
+64.08,Kabupaten Kutai Timur,Kalimantan Timur,64,ID_KI,a29842183,KPU KABUPATEN KUTAI TIMUR,normalized
+64.09,Kabupaten Penajam Paser Utara,Kalimantan Timur,64,ID_KI,a29842191,KPU KABUPATEN PENAJAM PASER UTARA,normalized
+64.11,Kabupaten Mahakam Ulu,Kalimantan Timur,64,ID_KI,a29842197,KPU KABUPATEN MAHAKAM ULU,normalized
+64.71,Kota Balikpapan,Kalimantan Timur,64,ID_KI,a29842193,KPU KOTA BALIKPAPAN,normalized
+64.72,Kota Samarinda,Kalimantan Timur,64,ID_KI,a29842195,KPU KOTA SAMARINDA,normalized
+64.74,Kota Bontang,Kalimantan Timur,64,ID_KI,a29842187,KPU KOTA BONTANG,normalized
+65.01,Kabupaten Bulungan,Kalimantan Utara,65,ID_KU,a19768925,KPU KABUPATEN BULUNGAN,normalized
+65.02,Kabupaten Malinau,Kalimantan Utara,65,ID_KU,a19768927,KPU KABUPATEN MALINAU,normalized
+65.03,Kabupaten Nunukan,Kalimantan Utara,65,ID_KU,a19768929,KPU KABUPATEN NUNUKAN,normalized
+65.04,Kabupaten Tana Tidung,Kalimantan Utara,65,ID_KU,a19768923,KPU KABUPATEN TANA TIDUNG,normalized
+65.71,Kota Tarakan,Kalimantan Utara,65,ID_KU,a19768921,KPU KOTA TARAKAN,normalized
+71.01,Kabupaten Bolaang Mongondow,Sulawesi Utara,71,ID_SA,a29815261,KPU KABUPATEN BOLAANG MONGONDOW,normalized
+71.02,Kabupaten Minahasa,Sulawesi Utara,71,ID_SA,a29815257,KPU KABUPATEN MINAHASA,normalized
+71.03,Kabupaten Kepulauan Sangihe,Sulawesi Utara,71,ID_SA,a19437185,KPU KABUPATEN KEPULAUAN SANGIHE,normalized
+71.04,Kabupaten Kepulauan Talaud,Sulawesi Utara,71,ID_SA,a8566735,KPU KABUPATEN KEPULAUAN TALAUD,normalized
+71.05,Kabupaten Minahasa Selatan,Sulawesi Utara,71,ID_SA,a29815263,KPU KABUPATEN MINAHASA SELATAN,normalized
+71.06,Kabupaten Minahasa Utara,Sulawesi Utara,71,ID_SA,a19445899,KPU KABUPATEN MINAHASA UTARA,normalized
+71.07,Kabupaten Minahasa Tenggara,Sulawesi Utara,71,ID_SA,a29815259,KPU KABUPATEN MINAHASA TENGGARA,normalized
+71.08,Kabupaten Bolaang Mongondow Utara,Sulawesi Utara,71,ID_SA,a29815269,KPU KABUPATEN BOLAANG MONGONDOW UTARA,normalized
+71.09,Kabupaten Kep. Siau Tagulandang Biaro,Sulawesi Utara,71,ID_SA,a29815255,KPU KABUPATEN KEPULAUAN SIAU TAGULANDANG BIARO,alias
+71.10,Kabupaten Bolaang Mongondow Timur,Sulawesi Utara,71,ID_SA,a29815265,KPU KABUPATEN BOLAANG MONGONDOW TIMUR,normalized
+71.11,Kabupaten Bolaang Mongondow Selatan,Sulawesi Utara,71,ID_SA,a29815267,KPU KABUPATEN BOLAANG MONGONDOW SELATAN,normalized
+71.71,Kota Manado,Sulawesi Utara,71,ID_SA,a29815277,KPU KOTA MANADO,normalized
+71.72,Kota Bitung,Sulawesi Utara,71,ID_SA,a29815271,KPU KOTA BITUNG,normalized
+71.73,Kota Tomohon,Sulawesi Utara,71,ID_SA,a29815275,KPU KOTA TOMOHON,normalized
+71.74,Kota Kotamobagu,Sulawesi Utara,71,ID_SA,a29815273,KPU KOTA KOTAMOBAGU,normalized
+72.01,Kabupaten Banggai,Sulawesi Tengah,72,ID_ST,a8539415,KPU KABUPATEN BANGGAI,normalized
+72.02,Kabupaten Poso,Sulawesi Tengah,72,ID_ST,a17521097,KPU KABUPATEN POSO,normalized
+72.03,Kabupaten Donggala,Sulawesi Tengah,72,ID_ST,a17516861,KPU KABUPATEN DONGGALA,normalized
+72.04,Kabupaten Toli-Toli,Sulawesi Tengah,72,ID_ST,a8548289,KPU KABUPATEN TOLITOLI,normalized
+72.05,Kabupaten Buol,Sulawesi Tengah,72,ID_ST,a8547787,KPU KABUPATEN BUOL,normalized
+72.06,Kabupaten Morowali,Sulawesi Tengah,72,ID_ST,a21222531,KPU KABUPATEN MOROWALI,normalized
+72.07,Kabupaten Banggai Kepulauan,Sulawesi Tengah,72,ID_ST,a8539615,KPU KABUPATEN BANGGAI KEPULAUAN,normalized
+72.08,Kabupaten Parigi Moutong,Sulawesi Tengah,72,ID_ST,a17517259,KPU KABUPATEN PARIGI MOUTONG,normalized
+72.09,Kabupaten Tojo Una Una,Sulawesi Tengah,72,ID_ST,a17530809,KPU KABUPATEN TOJO UNA-UNA,normalized
+72.10,Kabupaten Sigi,Sulawesi Tengah,72,ID_ST,a17516379,KPU KABUPATEN SIGI,normalized
+72.11,Kabupaten Banggai Laut,Sulawesi Tengah,72,ID_ST,a8540027,KPU KABUPATEN BANGGAI LAUT,normalized
+72.12,Kabupaten Morowali Utara,Sulawesi Tengah,72,ID_ST,a21235295,KPU KABUPATEN MOROWALI UTARA,normalized
+72.71,Kota Palu,Sulawesi Tengah,72,ID_ST,a8555415,KPU KOTA PALU,normalized
+73.01,Kabupaten Kepulauan Selayar,Sulawesi Selatan,73,ID_SN,a25149133,KPU KABUPATEN SELAYAR,alias
+73.02,Kabupaten Bulukumba,Sulawesi Selatan,73,ID_SN,a26438433,KPU KABUPATEN BULUKUMBA,normalized
+73.03,Kabupaten Bantaeng,Sulawesi Selatan,73,ID_SN,a25146953,KPU KABUPATEN BANTAENG,normalized
+73.04,Kabupaten Jeneponto,Sulawesi Selatan,73,ID_SN,a25074199,KPU KABUPATEN JENEPONTO,normalized
+73.05,Kabupaten Takalar,Sulawesi Selatan,73,ID_SN,a25068817,KPU KABUPATEN TAKALAR,normalized
+73.06,Kabupaten Gowa,Sulawesi Selatan,73,ID_SN,a25068815,KPU KABUPATEN GOWA,normalized
+73.07,Kabupaten Sinjai,Sulawesi Selatan,73,ID_SN,a26438533,KPU KABUPATEN SINJAI,normalized
+73.08,Kabupaten Bone,Sulawesi Selatan,73,ID_SN,a29503567,KPU KABUPATEN BONE,normalized
+73.09,Kabupaten Maros,Sulawesi Selatan,73,ID_SN,a24701491,KPU KABUPATEN MAROS,normalized
+73.10,Kabupaten Pangkajene dan Kepulauan,Sulawesi Selatan,73,ID_SN,a26492223,KPU KABUPATEN PANGKAJENE,alias
+73.11,Kabupaten Barru,Sulawesi Selatan,73,ID_SN,a26492221,KPU KABUPATEN BARRU,normalized
+73.12,Kabupaten Soppeng,Sulawesi Selatan,73,ID_SN,a29503733,KPU KABUPATEN SOPPENG,normalized
+73.13,Kabupaten Wajo,Sulawesi Selatan,73,ID_SN,a29503749,KPU KABUPATEN WAJO,normalized
+73.14,Kabupaten Sidenreng Rappang,Sulawesi Selatan,73,ID_SN,a29504325,KPU KABUPATEN SIDRAP,alias
+73.15,Kabupaten Pinrang,Sulawesi Selatan,73,ID_SN,a29504193,KPU KABUPATEN PINRANG,normalized
+73.16,Kabupaten Enrekang,Sulawesi Selatan,73,ID_SN,a29504133,KPU KABUPATEN ENREKANG,normalized
+73.17,Kabupaten Luwu,Sulawesi Selatan,73,ID_SN,a29504533,KPU KABUPATEN LUWU,normalized
+73.18,Kabupaten Tana Toraja,Sulawesi Selatan,73,ID_SN,a17530683,KPU KABUPATEN TANA TORAJA,normalized
+73.22,Kabupaten Luwu Utara,Sulawesi Selatan,73,ID_SN,a29514281,KPU KABUPATEN LUWU UTARA,normalized
+73.24,Kabupaten Luwu Timur,Sulawesi Selatan,73,ID_SN,a29514299,KPU KABUPATEN LUWU TIMUR,normalized
+73.26,Kabupaten Toraja Utara,Sulawesi Selatan,73,ID_SN,a29514241,KPU KABUPATEN TORAJA UTARA,normalized
+73.71,Kota Makassar,Sulawesi Selatan,73,ID_SN,a22486319,KPU KOTA MAKASSAR,normalized
+73.72,Kota Parepare,Sulawesi Selatan,73,ID_SN,a26492219,KPU KOTA PAREPARE,normalized
+73.73,Kota Palopo,Sulawesi Selatan,73,ID_SN,a29504659,KPU KOTA PALOPO,normalized
+74.01,Kabupaten Kolaka,Sulawesi Tenggara,74,ID_SG,a32394511,KPU KABUPATEN KOLAKA,normalized
+74.02,Kabupaten Konawe,Sulawesi Tenggara,74,ID_SG,a32394503,KPU KABUPATEN KONAWE,normalized
+74.03,Kabupaten Muna,Sulawesi Tenggara,74,ID_SG,a29820331,KPU KABUPATEN MUNA,normalized
+74.04,Kabupaten Buton,Sulawesi Tenggara,74,ID_SG,a29820333,KPU KABUPATEN BUTON,normalized
+74.05,Kabupaten Konawe Selatan,Sulawesi Tenggara,74,ID_SG,a32394509,KPU KABUPATEN KONAWE SELATAN,normalized
+74.06,Kabupaten Bombana,Sulawesi Tenggara,74,ID_SG,a32394513,KPU KABUPATEN BOMBANA,normalized
+74.07,Kabupaten Wakatobi,Sulawesi Tenggara,74,ID_SG,a29820343,KPU KABUPATEN WAKATOBI,normalized
+74.08,Kabupaten Kolaka Utara,Sulawesi Tenggara,74,ID_SG,a32394505,KPU KABUPATEN KOLAKA UTARA,normalized
+74.09,Kabupaten Konawe Utara,Sulawesi Tenggara,74,ID_SG,a32394507,KPU KABUPATEN KONAWE UTARA,normalized
+74.10,Kabupaten Buton Utara,Sulawesi Tenggara,74,ID_SG,a29820327,KPU KABUPATEN BUTON UTARA,normalized
+74.11,Kabupaten Kolaka Timur,Sulawesi Tenggara,74,ID_SG,a32394515,KPU KABUPATEN KOLAKA TIMUR,normalized
+74.12,Kabupaten Konawe Kepulauan,Sulawesi Tenggara,74,ID_SG,a29820325,KPU KABUPATEN KONAWE KEPULAUAN,normalized
+74.13,Kabupaten Muna Barat,Sulawesi Tenggara,74,ID_SG,a29820329,KPU KABUPATEN MUNA BARAT,normalized
+74.14,Kabupaten Buton Tengah,Sulawesi Tenggara,74,ID_SG,a29820345,KPU KABUPATEN BUTON TENGAH,normalized
+74.15,Kabupaten Buton Selatan,Sulawesi Tenggara,74,ID_SG,a29820349,KPU KABUPATEN BUTON SELATAN,normalized
+74.71,Kota Kendari,Sulawesi Tenggara,74,ID_SG,a3590535,KPU KOTA KENDARI,normalized
+74.72,Kota Bau Bau,Sulawesi Tenggara,74,ID_SG,a29820347,KPU KOTA BAUBAU,normalized
+75.01,Kabupaten Gorontalo,Gorontalo,75,ID_GO,a29818259,KPU KABUPATEN GORONTALO,normalized
+75.02,Kabupaten Boalemo,Gorontalo,75,ID_GO,a29818261,KPU KABUPATEN BOALEMO,normalized
+75.03,Kabupaten Bone Bolango,Gorontalo,75,ID_GO,a29818255,KPU KABUPATEN BONE BOLANGO,normalized
+75.04,Kabupaten Pohuwato,Gorontalo,75,ID_GO,a29818253,KPU KABUPATEN POHUWATO,normalized
+75.05,Kabupaten Gorontalo Utara,Gorontalo,75,ID_GO,a29818251,KPU KABUPATEN GORONTALO UTARA,normalized
+75.71,Kota Gorontalo,Gorontalo,75,ID_GO,a29818257,KPU KOTA GORONTALO,normalized
+76.01,Kabupaten Pasangkayu,Sulawesi Barat,76,ID_SR,a29912531,KPU KABUPATEN PASANGKAYU,normalized
+76.02,Kabupaten Mamuju,Sulawesi Barat,76,ID_SR,a29912529,KPU KABUPATEN MAMUJU,normalized
+76.03,Kabupaten Mamasa,Sulawesi Barat,76,ID_SR,a29912523,KPU KABUPATEN MAMASA,normalized
+76.04,Kabupaten Polewali Mandar,Sulawesi Barat,76,ID_SR,a29912525,KPU KABUPATEN POLEWALI MANDAR,normalized
+76.05,Kabupaten Majene,Sulawesi Barat,76,ID_SR,a29912527,KPU KABUPATEN MAJENE,normalized
+76.06,Kabupaten Mamuju Tengah,Sulawesi Barat,76,ID_SR,a29912533,KPU KABUPATEN MAMUJU TENGAH,normalized
+81.01,Kabupaten Maluku Tengah,Maluku,81,ID_MA,a26524701,KPU KABUPATEN MALUKU TENGAH,normalized
+81.02,Kabupaten Maluku Tenggara,Maluku,81,ID_MA,a26524709,KPU KABUPATEN MALUKU TENGGARA,normalized
+81.03,Kabupaten Kepulauan Tanimbar,Maluku,81,ID_MA,a26524713,KPU KABUPATEN KEPULAUAN TANIMBAR,normalized
+81.04,Kabupaten Buru,Maluku,81,ID_MA,a26524695,KPU KABUPATEN BURU,normalized
+81.05,Kabupaten Seram Bagian Timur,Maluku,81,ID_MA,a26524705,KPU KABUPATEN SERAM BAGIAN TIMUR,normalized
+81.06,Kabupaten Seram Bagian Barat,Maluku,81,ID_MA,a26524699,KPU KABUPATEN SERAM BAGIAN BARAT,normalized
+81.07,Kabupaten Kepulauan Aru,Maluku,81,ID_MA,a26524715,KPU KABUPATEN KEPULAUAN ARU,normalized
+81.08,Kabupaten Maluku Barat Daya,Maluku,81,ID_MA,a26524711,KPU KABUPATEN MALUKU BARAT DAYA,normalized
+81.09,Kabupaten Buru Selatan,Maluku,81,ID_MA,a26524697,KPU KABUPATEN BURU SELATAN,normalized
+81.71,Kota Ambon,Maluku,81,ID_MA,a26524703,KPU KOTA AMBON,normalized
+81.72,Kota Tual,Maluku,81,ID_MA,a26524707,KPU KOTA TUAL,normalized
+82.01,Kabupaten Halmahera Barat,Maluku Utara,82,ID_MU,a26527351,KPU KABUPATEN HALMAHERA BARAT,normalized
+82.02,Kabupaten Halmahera Tengah,Maluku Utara,82,ID_MU,a26527347,KPU KABUPATEN HALMAHERA TENGAH,normalized
+82.03,Kabupaten Halmahera Utara,Maluku Utara,82,ID_MU,a26527345,KPU KABUPATEN HALMAHERA UTARA,normalized
+82.04,Kabupaten Halmahera Selatan,Maluku Utara,82,ID_MU,a26527343,KPU KABUPATEN HALMAHERA SELATAN,normalized
+82.05,Kabupaten Kepulauan Sula,Maluku Utara,82,ID_MU,a8572551,KPU KABUPATEN KEPULAUAN SULA,normalized
+82.06,Kabupaten Halmahera Timur,Maluku Utara,82,ID_MU,a26527349,KPU KABUPATEN HALMAHERA TIMUR,normalized
+82.07,Kabupaten Pulau Morotai,Maluku Utara,82,ID_MU,a26527357,KPU KABUPATEN PULAU MOROTAI,normalized
+82.08,Kabupaten Pulau Taliabu,Maluku Utara,82,ID_MU,a26527341,KPU KABUPATEN PULAU TALIABU,normalized
+82.71,Kota Ternate,Maluku Utara,82,ID_MU,a26527353,KPU KOTA TERNATE,normalized
+82.72,Kota Tidore Kepulauan,Maluku Utara,82,ID_MU,a26527355,KPU KOTA TIDORE KEPULAUAN,normalized
+91.03,Kabupaten Jayapura,Papua,91,ID_PA,a15508899,KPU KABUPATEN JAYAPURA,normalized
+91.05,Kabupaten Kepulauan Yapen,Papua,91,ID_PA,a15508917,KPU KABUPATEN KEPULAUAN YAPEN,normalized
+91.06,Kabupaten Biak Numfor,Papua,91,ID_PA,a15508919,KPU KABUPATEN BIAK NUMFOR,normalized
+91.10,Kabupaten Sarmi,Papua,91,ID_PA,a15508907,KPU KABUPATEN SARMI,normalized
+91.11,Kabupaten Keerom,Papua,91,ID_PA,a15508901,KPU KABUPATEN KEEROM,normalized
+91.15,Kabupaten Waropen,Papua,91,ID_PA,a15508897,KPU KABUPATEN WAROPEN,normalized
+91.19,Kabupaten Supiori,Papua,91,ID_PA,a15508921,KPU KABUPATEN SUPIORI,normalized
+91.20,Kabupaten Mamberamo Raya,Papua,91,ID_PA,a15508895,KPU KABUPATEN MAMBERAMO RAYA,normalized
+91.71,Kota Jayapura,Papua,91,ID_PA,a15508903,KPU KOTA JAYAPURA,normalized
+92.02,Kabupaten Manokwari,Papua Barat,92,ID_PB,a29811463,KPU KABUPATEN MANOKWARI,normalized
+92.03,Kabupaten Fak Fak,Papua Barat,92,ID_PB,a29909837,KPU KABUPATEN FAKFAK,normalized
+92.06,Kabupaten Teluk Bintuni,Papua Barat,92,ID_PB,a29909833,KPU KABUPATEN TELUK BINTUNI,normalized
+92.07,Kabupaten Teluk Wondama,Papua Barat,92,ID_PB,a29909831,KPU KABUPATEN TELUK WONDAMA,normalized
+92.08,Kabupaten Kaimana,Papua Barat,92,ID_PB,a29909835,KPU KABUPATEN KAIMANA,normalized
+92.11,Kabupaten Manokwari Selatan,Papua Barat,92,ID_PB,a29811465,KPU KABUPATEN MANOKWARI SELATAN,normalized
+92.12,Kabupaten Pegunungan Arfak,Papua Barat,92,ID_PB,a29811467,KPU KABUPATEN PEGUNUNANGAN ARFAK,alias
+93.01,Kabupaten Merauke,Papua Selatan,93,ID_PS,a15508951,KPU KABUPATEN MERAUKE,normalized
+93.02,Kabupaten Boven Digoel,Papua Selatan,93,ID_PS,a15508949,KPU KABUPATEN BOVEN DIGOEL,normalized
+93.03,Kabupaten Mappi,Papua Selatan,93,ID_PS,a15508945,KPU KABUPATEN MAPPI,normalized
+93.04,Kabupaten Asmat,Papua Selatan,93,ID_PS,a15508947,KPU KABUPATEN ASMAT,normalized
+94.01,Kabupaten Nabire,Papua Tengah,94,ID_PT,a15508915,KPU KABUPATEN NABIRE,normalized
+94.02,Kabupaten Puncak Jaya,Papua Tengah,94,ID_PT,a15508937,KPU KABUPATEN PUNCAK JAYA,normalized
+94.03,Kabupaten Paniai,Papua Tengah,94,ID_PT,a15508929,KPU KABUPATEN PANIAI,normalized
+94.04,Kabupaten Mimika,Papua Tengah,94,ID_PT,a15508923,KPU KABUPATEN MIMIKA,normalized
+94.05,Kabupaten Puncak,Papua Tengah,94,ID_PT,a15508933,KPU KABUPATEN PUNCAK,normalized
+94.06,Kabupaten Dogiyai,Papua Tengah,94,ID_PT,a15508927,KPU KABUPATEN DOGIYAI,normalized
+94.07,Kabupaten Intan Jaya,Papua Tengah,94,ID_PT,a15508931,KPU KABUPATEN INTAN JAYA,normalized
+94.08,Kabupaten Deiyai,Papua Tengah,94,ID_PT,a15508925,KPU KABUPATEN DEIYAI,normalized
+95.01,Kabupaten Jayawijaya,Papua Pegunungan,95,ID_PE,a15508941,KPU KABUPATEN JAYAWIJAYA,normalized
+95.02,Kabupaten Pegunungan Bintang,Papua Pegunungan,95,ID_PE,a15508905,KPU KABUPATEN PEGUNUNGAN BINTANG,normalized
+95.03,Kabupaten Yahukimo,Papua Pegunungan,95,ID_PE,a15508909,KPU KABUPATEN YAHUKIMO,normalized
+95.04,Kabupaten Tolikara,Papua Pegunungan,95,ID_PE,a15508935,KPU KABUPATEN TOLIKARA,normalized
+95.05,Kabupaten Mamberamo Tengah,Papua Pegunungan,95,ID_PE,a15508913,KPU KABUPATEN MAMBERAMO TENGAH,normalized
+95.06,Kabupaten Yalimo,Papua Pegunungan,95,ID_PE,a15508911,KPU KABUPATEN YALIMO,normalized
+95.07,Kabupaten Lanny Jaya,Papua Pegunungan,95,ID_PE,a15508939,KPU KABUPATEN LANNY JAYA,normalized
+95.08,Kabupaten Nduga,Papua Pegunungan,95,ID_PE,a15508943,KPU KABUPATEN NDUGA,normalized
+96.01,Kabupaten Sorong,Papua Barat Daya,96,ID_PD,a29909827,KPU KABUPATEN SORONG,normalized
+96.02,Kabupaten Sorong Selatan,Papua Barat Daya,96,ID_PD,a29909829,KPU KABUPATEN SORONG SELATAN,normalized
+96.03,Kabupaten Raja Ampat,Papua Barat Daya,96,ID_PD,a29909967,KPU KABUPATEN RAJA AMPAT,normalized
+96.04,Kabupaten Tambrauw,Papua Barat Daya,96,ID_PD,a29811461,KPU KABUPATEN TAMBRAUW,normalized
+96.05,Kabupaten Maybrat,Papua Barat Daya,96,ID_PD,a29811249,KPU KABUPATEN MAYBRAT,normalized
+96.71,Kota Sorong,Papua Barat Daya,96,ID_PD,a29811459,KPU KOTA SORONG,normalized

@@ -1,0 +1,694 @@
+{
+  "sources": {
+    "ump": "https://jateng.bps.go.id/id/statistics-table/2/MjgyNCMy/upah-minimum-provinsi--ump--per-bulan-menurut-provinsi-di-indonesia.html",
+    "old": "https://web-api.bps.go.id/download.php?f=taIQljyp8C36myT6bDv5nThYbUhPeGZnQ3dIejIyWkZxRHhDU2dZTU8yK0paajVHdE1heWZPWlU3QXZ3ZWxzeGQreENtdGNCdGY2STlsZ2I2a1c4NE5sNVFzamVyYnNqYTZtcjYvMTdPUDZvd1kwVHlOUld4UitmUEFIdHJOSERKZzlObjd4Mm1EVkt4R1VlVmJKWTlJRGFaUytBNFpKeC9lcUQzUjlBOGlzNTRUS1ZJdEpjQm9jRytGV1FHcVc3RURBdlBhS2NZdHVMTWF2ZTlmYkFabGo2MkVmQVBtUVNyNG1mdnd3eG0wdHUzU0dXVUZ6ZElqaExqZ0Nub2JLRUtzdWw0UXhyVFV5VGQxaXg%3D#page=672",
+    "ipm": "https://www.bps.go.id/id/statistics-table/3/V25GaFNHaExaMnhITm1sWmRrUlJZelJzYUc1SGR6MDkjMw%3D%3D/indeks-pembangunan-manusia-menurut-provinsi--2014.html",
+    "poverty": "https://www.bps.go.id/id/statistics-table/3/UkVkWGJVZFNWakl6VWxKVFQwWjVWeTlSZDNabVFUMDkjMw%3D%3D/jumlah-dan-percentase-penduduk-",
+    "tpt": "https://www.bps.go.id/id/publication/2025/12/30/cd78a8ff95fcf228a712e8ac/labor-market-indicators-indonesia-august-2025.html",
+    "khl": "https://finance.detik.com/berita-ekonomi-bisnis/d-8273379/daftar-biaya-hidup-layak-di-38-provinsi-jakarta-rp-5-8-juta",
+    "umk2024": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2023kg00320804.pdf#page=3",
+    "umk2025": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2024kg00320798.pdf#page=2"
+  },
+  "provinces": {
+    "11": {
+      "name": "Aceh",
+      "ump": [
+        3165031,
+        3166460,
+        3413666,
+        3460672,
+        3685616,
+        3932552
+      ],
+      "khl": 3654466,
+      "tpt": 5.64,
+      "ipm": 76.23,
+      "poverty": 12.33
+    },
+    "12": {
+      "name": "Sumatera Utara",
+      "ump": [
+        2499423,
+        2522610,
+        2710494,
+        2809915,
+        2992559,
+        3228949
+      ],
+      "khl": 3599803,
+      "tpt": 5.32,
+      "ipm": 76.47,
+      "poverty": 7.36
+    },
+    "13": {
+      "name": "Sumatera Barat",
+      "ump": [
+        2484041,
+        2512539,
+        2742476,
+        2811449,
+        2994193,
+        3182955
+      ],
+      "khl": 4076173,
+      "tpt": 5.62,
+      "ipm": 77.27,
+      "poverty": 5.35
+    },
+    "14": {
+      "name": "Riau",
+      "ump": [
+        2888564,
+        2938564,
+        3191663,
+        3294626,
+        3508776,
+        3780495
+      ],
+      "khl": 4158948,
+      "tpt": 4.12,
+      "ipm": 76.31,
+      "poverty": 6.16
+    },
+    "15": {
+      "name": "Jambi",
+      "ump": [
+        2630162,
+        2698941,
+        2943033,
+        3037122,
+        3234535,
+        3471497
+      ],
+      "khl": 3931596,
+      "tpt": 4.48,
+      "ipm": 75.13,
+      "poverty": 7.19
+    },
+    "16": {
+      "name": "Sumatera Selatan",
+      "ump": [
+        3144446,
+        3144446,
+        3404177,
+        3456874,
+        3681571,
+        3942963
+      ],
+      "khl": 3299907,
+      "tpt": 3.89,
+      "ipm": 74.76,
+      "poverty": 10.15
+    },
+    "17": {
+      "name": "Bengkulu",
+      "ump": [
+        2215000,
+        2238094,
+        2418280,
+        2507079,
+        2670039,
+        2827250
+      ],
+      "khl": 3714932,
+      "tpt": 3.41,
+      "ipm": 75.68,
+      "poverty": 12.08
+    },
+    "18": {
+      "name": "Lampung",
+      "ump": [
+        2432002,
+        2440486,
+        2633285,
+        2716497,
+        2893070,
+        3047734
+      ],
+      "khl": 3343494,
+      "tpt": 4.07,
+      "ipm": 73.98,
+      "poverty": 10
+    },
+    "19": {
+      "name": "Kepulauan Bangka Belitung",
+      "ump": [
+        3230024,
+        3264884,
+        3498479,
+        3640000,
+        3876600,
+        4035000
+      ],
+      "khl": 4714805,
+      "tpt": 4.17,
+      "ipm": 75.26,
+      "poverty": 5
+    },
+    "21": {
+      "name": "Kepulauan Riau",
+      "ump": [
+        3005460,
+        3050172,
+        3279194,
+        3402492,
+        3623654,
+        3879520
+      ],
+      "khl": 5717082,
+      "tpt": 6.45,
+      "ipm": 80.53,
+      "poverty": 4.44
+    },
+    "31": {
+      "name": "DKI Jakarta",
+      "ump": [
+        4416187,
+        4641854,
+        4901798,
+        5067381,
+        5396761,
+        5729876
+      ],
+      "khl": 5898511,
+      "tpt": 6.05,
+      "ipm": 85.05,
+      "poverty": 4.28
+    },
+    "32": {
+      "name": "Jawa Barat",
+      "ump": [
+        1810351,
+        1841487,
+        1986670,
+        2057495,
+        2191232,
+        2317601
+      ],
+      "khl": 4122871,
+      "tpt": 6.77,
+      "ipm": 75.9,
+      "poverty": 7.02
+    },
+    "33": {
+      "name": "Jawa Tengah",
+      "ump": [
+        1798979,
+        1812935,
+        1958170,
+        2036947,
+        2169349,
+        2327386
+      ],
+      "khl": 3512997,
+      "tpt": 4.66,
+      "ipm": 74.77,
+      "poverty": 9.48
+    },
+    "34": {
+      "name": "Daerah Istimewa Yogyakarta",
+      "ump": [
+        1765000,
+        1840916,
+        1981782,
+        2125898,
+        2264081,
+        2417495
+      ],
+      "khl": 4604982,
+      "tpt": 3.46,
+      "ipm": 82.48,
+      "poverty": 10.23
+    },
+    "35": {
+      "name": "Jawa Timur",
+      "ump": [
+        1868777,
+        1891567,
+        2040244,
+        2165244,
+        2305985,
+        2446880
+      ],
+      "khl": 3575938,
+      "tpt": 3.61,
+      "ipm": 76.13,
+      "poverty": 9.5
+    },
+    "36": {
+      "name": "Banten",
+      "ump": [
+        2460997,
+        2501203,
+        2661280,
+        2727812,
+        2905120,
+        3100881
+      ],
+      "khl": 4295985,
+      "tpt": 6.69,
+      "ipm": 77.25,
+      "poverty": 5.63
+    },
+    "51": {
+      "name": "Bali",
+      "ump": [
+        2494000,
+        2516971,
+        2713672,
+        2813672,
+        2996561,
+        3207459
+      ],
+      "khl": 5253107,
+      "tpt": 1.49,
+      "ipm": 79.37,
+      "poverty": 3.72
+    },
+    "52": {
+      "name": "Nusa Tenggara Barat",
+      "ump": [
+        2183883,
+        2207212,
+        2371407,
+        2444067,
+        2602931,
+        2673861
+      ],
+      "khl": 3410833,
+      "tpt": 3.06,
+      "ipm": 73.97,
+      "poverty": 11.78
+    },
+    "53": {
+      "name": "Nusa Tenggara Timur",
+      "ump": [
+        1950000,
+        1975000,
+        2123994,
+        2186826,
+        2328970,
+        2455898
+      ],
+      "khl": 3054508,
+      "tpt": 3.31,
+      "ipm": 69.89,
+      "poverty": 18.6
+    },
+    "61": {
+      "name": "Kalimantan Barat",
+      "ump": [
+        2399699,
+        2434328,
+        2608602,
+        2702616,
+        2878286,
+        3054552
+      ],
+      "khl": 4083420,
+      "tpt": 4.23,
+      "ipm": 72.09,
+      "poverty": 6.16
+    },
+    "62": {
+      "name": "Kalimantan Tengah",
+      "ump": [
+        2903145,
+        2922516,
+        3181013,
+        3261616,
+        3473621,
+        3686138
+      ],
+      "khl": 4279888,
+      "tpt": 3.47,
+      "ipm": 74.86,
+      "poverty": 5.19
+    },
+    "63": {
+      "name": "Kalimantan Selatan",
+      "ump": [
+        2877449,
+        2906473,
+        3149978,
+        3282812,
+        3496195,
+        3725000
+      ],
+      "khl": 4112552,
+      "tpt": 3.94,
+      "ipm": 76.1,
+      "poverty": 3.84
+    },
+    "64": {
+      "name": "Kalimantan Timur",
+      "ump": [
+        2981379,
+        3014497,
+        3201396,
+        3360858,
+        3579314,
+        3762431
+      ],
+      "khl": 5735353,
+      "tpt": 5.18,
+      "ipm": 79.39,
+      "poverty": 5.17
+    },
+    "65": {
+      "name": "Kalimantan Utara",
+      "ump": [
+        3000804,
+        3016738,
+        3251703,
+        3361653,
+        3580160,
+        3775243
+      ],
+      "khl": 4968935,
+      "tpt": 3.9,
+      "ipm": 74.04,
+      "poverty": 5.54
+    },
+    "71": {
+      "name": "Sulawesi Utara",
+      "ump": [
+        3310723,
+        3310723,
+        3485000,
+        3545000,
+        3775425,
+        4002630
+      ],
+      "khl": 3864224,
+      "tpt": 5.99,
+      "ipm": 76.32,
+      "poverty": 6.71
+    },
+    "72": {
+      "name": "Sulawesi Tengah",
+      "ump": [
+        2303711,
+        2390739,
+        2599546,
+        2736698,
+        2915000,
+        3179565
+      ],
+      "khl": 3546013,
+      "tpt": 2.92,
+      "ipm": 72.82,
+      "poverty": 10.92
+    },
+    "73": {
+      "name": "Sulawesi Selatan",
+      "ump": [
+        3165876,
+        3165876,
+        3385145,
+        3434298,
+        3657527,
+        3921088
+      ],
+      "khl": 3670085,
+      "tpt": 4.96,
+      "ipm": 75.92,
+      "poverty": 7.6
+    },
+    "74": {
+      "name": "Sulawesi Tenggara",
+      "ump": [
+        2552015,
+        2576017,
+        2758985,
+        2885964,
+        3073552,
+        3306496
+      ],
+      "khl": 3645086,
+      "tpt": 3.27,
+      "ipm": 74.25,
+      "poverty": 10.54
+    },
+    "75": {
+      "name": "Gorontalo",
+      "ump": [
+        2788826,
+        2800580,
+        2989350,
+        3025100,
+        3221731,
+        3405144
+      ],
+      "khl": 3398395,
+      "tpt": 3.42,
+      "ipm": 72.62,
+      "poverty": 13.24
+    },
+    "76": {
+      "name": "Sulawesi Barat",
+      "ump": [
+        2678863,
+        2678863,
+        2871795,
+        2914958,
+        3104430,
+        3315934
+      ],
+      "khl": 3091442,
+      "tpt": 2.86,
+      "ipm": 71.16,
+      "poverty": 10.41
+    },
+    "81": {
+      "name": "Maluku",
+      "ump": [
+        2604961,
+        2619313,
+        2812828,
+        2949953,
+        3141700,
+        3334490
+      ],
+      "khl": 4168498,
+      "tpt": 6.27,
+      "ipm": 74.09,
+      "poverty": 15.38
+    },
+    "82": {
+      "name": "Maluku Utara",
+      "ump": [
+        2721530,
+        2862231,
+        2976720,
+        3200000,
+        3408000,
+        3510240
+      ],
+      "khl": 4431339,
+      "tpt": 4.26,
+      "ipm": 72.52,
+      "poverty": 5.81
+    },
+    "91": {
+      "name": "Papua",
+      "ump": [
+        3516700,
+        3561932,
+        3864696,
+        4024270,
+        4285850,
+        4436283
+      ],
+      "khl": 5314281,
+      "tpt": 6.96,
+      "ipm": 74.69,
+      "poverty": 19.16
+    },
+    "92": {
+      "name": "Papua Barat",
+      "ump": [
+        3134600,
+        3200000,
+        3282000,
+        3393500,
+        3615000,
+        3841000
+      ],
+      "khl": 5246172,
+      "tpt": 4.21,
+      "ipm": 68.48,
+      "poverty": 20.66
+    },
+    "93": {
+      "name": "Papua Selatan",
+      "ump": [
+        null,
+        null,
+        null,
+        4024270,
+        4285850,
+        4508100
+      ],
+      "khl": 5314281,
+      "tpt": 4.9,
+      "ipm": 69.54,
+      "poverty": 19.71
+    },
+    "94": {
+      "name": "Papua Tengah",
+      "ump": [
+        null,
+        null,
+        null,
+        4024270,
+        4285848,
+        4285848
+      ],
+      "khl": 5314281,
+      "tpt": 3.55,
+      "ipm": 60.64,
+      "poverty": 28.9
+    },
+    "95": {
+      "name": "Papua Pegunungan",
+      "ump": [
+        null,
+        null,
+        null,
+        4024270,
+        null,
+        4508714
+      ],
+      "khl": 5314281,
+      "tpt": 1.68,
+      "ipm": 54.91,
+      "poverty": 30.03
+    },
+    "96": {
+      "name": "Papua Barat Daya",
+      "ump": [
+        null,
+        null,
+        null,
+        3393500,
+        3614000,
+        3766000
+      ],
+      "khl": 5246172,
+      "tpt": 6.85,
+      "ipm": 70.55,
+      "poverty": 17.95
+    }
+  },
+  "history": {
+    "KOTA BEKASI": [
+      5343430,
+      5690752.95
+    ],
+    "KABUPATEN KARAWANG": [
+      5257834,
+      5599593.21
+    ],
+    "KABUPATEN BEKASI": [
+      5219263,
+      5558515.1
+    ],
+    "KABUPATEN PURWAKARTA": [
+      4499768,
+      4792252.92
+    ],
+    "KABUPATEN SUBANG": [
+      3294485,
+      3508626.53
+    ],
+    "KOTA DEPOK": [
+      4878612,
+      5195721.78
+    ],
+    "KOTA BOGOR": [
+      4813988,
+      5126897.22
+    ],
+    "KABUPATEN BOGOR": [
+      4579541,
+      4877211.17
+    ],
+    "KABUPATEN SUKABUMI": [
+      3384491,
+      3604482.92
+    ],
+    "KABUPATEN CIANJUR": [
+      2915102,
+      3104583.63
+    ],
+    "KOTA SUKABUMI": [
+      2834399,
+      3018634.94
+    ],
+    "KOTA BANDUNG": [
+      4209309,
+      4482914.09
+    ],
+    "KOTA CIMAHI": [
+      3627880,
+      3863692
+    ],
+    "KABUPATEN BANDUNG BARAT": [
+      3508677,
+      3736741
+    ],
+    "KABUPATEN SUMEDANG": [
+      3504308,
+      3732088.02
+    ],
+    "KABUPATEN BANDUNG": [
+      3527967,
+      3757284.86
+    ],
+    "KABUPATEN INDRAMAYU": [
+      2623697,
+      2794237
+    ],
+    "KOTA CIREBON": [
+      2533038,
+      2697685.47
+    ],
+    "KABUPATEN CIREBON": [
+      2517730,
+      2681382.45
+    ],
+    "KABUPATEN MAJALENGKA": [
+      2257871,
+      2404632.62
+    ],
+    "KABUPATEN KUNINGAN": [
+      2074666,
+      2209519.29
+    ],
+    "KOTA TASIKMALAYA": [
+      2630951,
+      2801962.82
+    ],
+    "KABUPATEN TASIKMALAYA": [
+      2535204,
+      2699992.26
+    ],
+    "KABUPATEN GARUT": [
+      2186437,
+      2328555.41
+    ],
+    "KABUPATEN CIAMIS": [
+      2089464,
+      2225279.16
+    ],
+    "KABUPATEN PANGANDARAN": [
+      2086126,
+      2221724.19
+    ],
+    "KOTA BANJAR": [
+      2070192,
+      2204754.48
+    ]
+  }
+}

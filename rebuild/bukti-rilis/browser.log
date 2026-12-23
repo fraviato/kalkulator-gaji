@@ -1,0 +1,34 @@
+
+> browser
+> node tests/browser.cjs && node tests/map-access.cjs && node tests/features.cjs && node tests/audit.cjs && node tests/controls.cjs && node tests/areas.cjs && node tests/wrapping.cjs && node tests/cards.cjs
+
+Edge 159.0.4402.78
+F1-02 PASS
+F1-03 PASS
+F1-04 PASS
+F1-05 PASS
+F1-06 PASS
+768 {"width":768,"height":1024,"salaryBottom":387.140625,"initial":{"gapCredit":16.03125,"gapZoom":4,"links":[true,true],"overflow":0,"samples":3198,"blocked":0,"blockedBy":[],"probes":[]},"text200":{"gapCredit":8.046875,"gapZoom":4,"links":[true,true],"overflow":0,"samples":3152,"blocked":0,"blockedBy":[],"probes":[[426.1681271355983,633.0969450887976,"32.05"],[491.6819471432218,624.5052508749588,"32.06"],[552.2005427302764,628.31929293653,"32.18"]]}}
+1280 {"width":1280,"height":720,"salaryBottom":401.96875,"initial":{"gapCredit":16.03125,"gapZoom":4,"links":[true,true],"overflow":0,"samples":3198,"blocked":0,"blockedBy":[],"probes":[]},"text200":{"gapCredit":8.046875,"gapZoom":4,"links":[true,true],"overflow":0,"samples":3152,"blocked":0,"blockedBy":[],"probes":[[713.0497817468988,569.1168883481353,"32.05"],[810.8615662090651,588.2805194362735,"32.06"],[902.9055496487636,571.3320211256015,"32.18"]]}}
+390 {"width":390,"height":844,"salaryBottom":502.34375,"initial":{"gapCredit":8.5,"gapZoom":2,"links":[true,true],"overflow":0,"samples":3198,"blocked":0,"blockedBy":[],"probes":[]},"text200":{"gapCredit":2,"gapZoom":24.5,"links":[true,true],"overflow":0,"samples":3152,"blocked":0,"blockedBy":[],"probes":[]}}
+320 {"width":320,"height":568,"salaryBottom":483.90625,"initial":{"gapCredit":8.5,"gapZoom":2,"links":[true,true],"overflow":0,"samples":3199,"blocked":0,"blockedBy":[],"probes":[]},"text200":{"gapCredit":2,"gapZoom":53.5,"links":[true,true],"overflow":0,"samples":3151,"blocked":0,"blockedBy":[],"probes":[]}}
+PASS 514 kode 514 data lokal 48 uji tampilan
+PASS alur audit, lokasi, UMK, anggaran, gaji setara, bonus, JKN, statistik dan reset
+390 PASS
+1280 PASS
+320 PASS
+768 PASS
+320 PASS
+390 PASS
+1280 PASS
+320 PASS 514 names
+390 PASS 514 names
+768 PASS 514 names
+1024 PASS 514 names
+1280 PASS 514 names
+1280 PASS
+390 PASS
+320 PASS
+768 PASS
+1152 PASS
+1024 PASS

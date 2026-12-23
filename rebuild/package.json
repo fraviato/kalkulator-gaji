@@ -1,0 +1,12 @@
+{
+  "name": "kalkulator-gaji-umr",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "python -B build.py",
+    "test": "python -B build.py && python -B -m unittest discover -s tests && node --test tests/money.test.js tests/finance.test.js",
+    "refresh": "python -B sync_regions.py && python -B sync_maps.py && python -B build.py",
+    "start": "python -B serve.py",
+    "browser": "node tests/browser.cjs && node tests/map-access.cjs && node tests/features.cjs && node tests/audit.cjs && node tests/controls.cjs && node tests/areas.cjs && node tests/wrapping.cjs && node tests/cards.cjs && node tests/credits.cjs"
+  }
+}

@@ -1,0 +1,515 @@
+﻿code,region,province,geo,cost_level,cost_source_code,cost_period,local_spend,province_spend,verified_umk_2026,wage_evidence,bsu_page
+11.01,Kabupaten Aceh Selatan,Aceh,a17844613,referensi_provinsi,11,2025-03,,1299756,,bsu_only_UMP,6
+11.02,Kabupaten Aceh Tenggara,Aceh,a17844617,referensi_provinsi,11,2025-03,,1299756,,bsu_only_UMP,6
+11.03,Kabupaten Aceh Timur,Aceh,a17863977,referensi_provinsi,11,2025-03,,1299756,,bsu_only_UMP,6
+11.04,Kabupaten Aceh Tengah,Aceh,a17862309,referensi_provinsi,11,2025-03,,1299756,,bsu_only_UMP,6
+11.05,Kabupaten Aceh Barat,Aceh,a17824701,referensi_provinsi,11,2025-03,,1299756,,bsu_only_UMP,6
+11.06,Kabupaten Aceh Besar,Aceh,a17860789,referensi_provinsi,11,2025-03,,1299756,,bsu_only_UMP,6
+11.07,Kabupaten Pidie,Aceh,a17862375,referensi_provinsi,11,2025-03,,1299756,,bsu_only_UMP,6
+11.08,Kabupaten Aceh Utara,Aceh,a9119805,referensi_provinsi,11,2025-03,,1299756,,bsu_only_UMP,7
+11.09,Kabupaten Simeulue,Aceh,a17864615,referensi_provinsi,11,2025-03,,1299756,,bsu_only_UMP,6
+11.10,Kabupaten Aceh Singkil,Aceh,a17844611,referensi_provinsi,11,2025-03,,1299756,,bsu_only_UMP,6
+11.11,Kabupaten Bireuen,Aceh,a10948995,referensi_provinsi,11,2025-03,,1299756,,bsu_only_UMP,7
+11.12,Kabupaten Aceh Barat Daya,Aceh,a17824705,referensi_provinsi,11,2025-03,,1299756,,bsu_only_UMP,7
+11.13,Kabupaten Gayo Lues,Aceh,a17844619,referensi_provinsi,11,2025-03,,1299756,,bsu_only_UMP,7
+11.14,Kabupaten Aceh Jaya,Aceh,a17824703,referensi_provinsi,11,2025-03,,1299756,,bsu_only_UMP,7
+11.15,Kabupaten Nagan Raya,Aceh,a17824707,referensi_provinsi,11,2025-03,,1299756,,bsu_only_UMP,7
+11.16,Kabupaten Aceh Tamiang,Aceh,a17844621,referensi_provinsi,11,2025-03,,1299756,,bsu_only_UMK,7
+11.17,Kabupaten Bener Meriah,Aceh,a17862279,referensi_provinsi,11,2025-03,,1299756,,bsu_only_UMP,7
+11.18,Kabupaten Pidie Jaya,Aceh,a17862373,referensi_provinsi,11,2025-03,,1299756,,bsu_only_UMP,7
+11.71,Kota Banda Aceh,Aceh,a11956663,referensi_provinsi,11,2025-03,,1299756,,bsu_only_UMK,7
+11.72,Kota Sabang,Aceh,a18041583,referensi_provinsi,11,2025-03,,1299756,,bsu_only_UMP,7
+11.73,Kota Lhokseumawe,Aceh,a8252441,referensi_provinsi,11,2025-03,,1299756,,bsu_only_UMP,7
+11.74,Kota Langsa,Aceh,a17844623,referensi_provinsi,11,2025-03,,1299756,,bsu_only_UMP,7
+11.75,Kota Subulussalam,Aceh,a17844615,referensi_provinsi,11,2025-03,,1299756,,bsu_only_UMP,7
+12.01,Kabupaten Tapanuli Tengah,Sumatera Utara,a16966691,kab_kota,12.01,2025-03,1107582,1397887,,bsu_only_UMK,7
+12.02,Kabupaten Tapanuli Utara,Sumatera Utara,a16966689,kab_kota,12.02,2025-03,1234333,1397887,,unverified,
+12.03,Kabupaten Tapanuli Selatan,Sumatera Utara,a16968861,kab_kota,12.03,2025-03,1040384,1397887,,bsu_only_UMK,7
+12.04,Kabupaten Nias,Sumatera Utara,a16969435,kab_kota,12.04,2025-03,804697,1397887,,unverified,
+12.05,Kabupaten Langkat,Sumatera Utara,a16966705,kab_kota,12.05,2025-03,1145658,1397887,,unverified,
+12.06,Kabupaten Karo,Sumatera Utara,a16966701,kab_kota,12.06,2025-03,1777773,1397887,,bsu_only_UMK,7
+12.07,Kabupaten Deli Serdang,Sumatera Utara,a16966707,kab_kota,12.07,2025-03,1398532,1397887,,bsu_only_UMK,7
+12.08,Kabupaten Simalungun,Sumatera Utara,a16966703,kab_kota,12.08,2025-03,1265231,1397887,,unverified,
+12.09,Kabupaten Asahan,Sumatera Utara,a16966713,kab_kota,12.09,2025-03,1323707,1397887,,bsu_only_UMK,7
+12.10,Kabupaten Labuhanbatu,Sumatera Utara,a16966717,kab_kota,12.10,2025-03,1233198,1397887,,bsu_only_UMK,7
+12.11,Kabupaten Dairi,Sumatera Utara,a16966699,kab_kota,12.11,2025-03,1427822,1397887,,unverified,
+12.12,Kabupaten Toba,Sumatera Utara,a16966687,kab_kota,12.12,2025-03,1546837,1397887,,unverified,
+12.13,Kabupaten Mandailing Natal,Sumatera Utara,a16968859,kab_kota,12.13,2025-03,1150149,1397887,,unverified,
+12.14,Kabupaten Nias Selatan,Sumatera Utara,a16969441,kab_kota,12.14,2025-03,880230,1397887,,unverified,
+12.15,Kabupaten Pakpak Bharat,Sumatera Utara,a16966697,kab_kota,12.15,2025-03,1242372,1397887,,unverified,
+12.16,Kabupaten Humbang Hasundutan,Sumatera Utara,a16966693,kab_kota,12.16,2025-03,1189561,1397887,,unverified,
+12.17,Kabupaten Samosir,Sumatera Utara,a16966695,kab_kota,12.17,2025-03,1660411,1397887,,unverified,
+12.18,Kabupaten Serdang Bedagai,Sumatera Utara,a16966709,kab_kota,12.18,2025-03,1149642,1397887,,bsu_only_UMK,7
+12.19,Kabupaten Batu Bara,Sumatera Utara,a16966711,kab_kota,12.19,2025-03,1324569,1397887,,bsu_only_UMK,7
+12.20,Kabupaten Padang Lawas Utara,Sumatera Utara,a16968855,kab_kota,12.20,2025-03,1217839,1397887,,unverified,
+12.21,Kabupaten Padang Lawas,Sumatera Utara,a16968857,kab_kota,12.21,2025-03,1204828,1397887,,unverified,
+12.22,Kabupaten Labuhanbatu Selatan,Sumatera Utara,a16968853,kab_kota,12.22,2025-03,1380896,1397887,,bsu_only_UMK,7
+12.23,Kabupaten Labuhanbatu Utara,Sumatera Utara,a16966715,kab_kota,12.23,2025-03,1300807,1397887,,bsu_only_UMK,7
+12.24,Kabupaten Nias Utara,Sumatera Utara,a16969437,kab_kota,12.24,2025-03,840946,1397887,,unverified,
+12.25,Kabupaten Nias Barat,Sumatera Utara,a16969439,kab_kota,12.25,2025-03,751863,1397887,,unverified,
+12.71,Kota Medan,Sumatera Utara,a16969233,kab_kota,12.71,2025-03,1949176,1397887,,bsu_only_UMK,8
+12.72,Kota Pematangsiantar,Sumatera Utara,a16969237,kab_kota,12.72,2025-03,1615508,1397887,,unverified,
+12.73,Kota Sibolga,Sumatera Utara,a16969243,kab_kota,12.73,2025-03,1506285,1397887,,bsu_only_UMK,8
+12.74,Kota Tanjungbalai,Sumatera Utara,a16969241,kab_kota,12.74,2025-03,1385616,1397887,,unverified,
+12.75,Kota Binjai,Sumatera Utara,a16969235,kab_kota,12.75,2025-03,1604597,1397887,,unverified,
+12.76,Kota Tebing Tinggi,Sumatera Utara,a16969239,kab_kota,12.76,2025-03,1670047,1397887,,unverified,
+12.77,Kota Padangsidimpuan,Sumatera Utara,a16969245,kab_kota,12.77,2025-03,1486240,1397887,,unverified,
+12.78,Kota Gunungsitoli,Sumatera Utara,a16969433,kab_kota,12.78,2025-03,1221858,1397887,,unverified,
+13.01,Kabupaten Pesisir Selatan,Sumatera Barat,a29909369,referensi_provinsi,13,2025-03,,1542109,,unverified,
+13.02,Kabupaten Solok,Sumatera Barat,a29909365,referensi_provinsi,13,2025-03,,1542109,,unverified,
+13.03,Kabupaten Sijunjung,Sumatera Barat,a29909347,referensi_provinsi,13,2025-03,,1542109,,unverified,
+13.04,Kabupaten Tanah Datar,Sumatera Barat,a29909345,referensi_provinsi,13,2025-03,,1542109,,unverified,
+13.05,Kabupaten Padang Pariaman,Sumatera Barat,a29909343,referensi_provinsi,13,2025-03,,1542109,,unverified,
+13.06,Kabupaten Agam,Sumatera Barat,a5296197,referensi_provinsi,13,2025-03,,1542109,,unverified,
+13.07,Kabupaten Lima Puluh Kota,Sumatera Barat,a5296095,referensi_provinsi,13,2025-03,,1542109,,unverified,
+13.08,Kabupaten Pasaman,Sumatera Barat,a5296199,referensi_provinsi,13,2025-03,,1542109,,unverified,
+13.09,Kabupaten Kepulauan Mentawai,Sumatera Barat,a29851071,referensi_provinsi,13,2025-03,,1542109,,unverified,
+13.10,Kabupaten Dharmasraya,Sumatera Barat,a29909349,referensi_provinsi,13,2025-03,,1542109,,unverified,
+13.11,Kabupaten Solok Selatan,Sumatera Barat,a29909351,referensi_provinsi,13,2025-03,,1542109,,unverified,
+13.12,Kabupaten Pasaman Barat,Sumatera Barat,a5296201,referensi_provinsi,13,2025-03,,1542109,,unverified,
+13.71,Kota Padang,Sumatera Barat,a29909361,referensi_provinsi,13,2025-03,,1542109,,unverified,
+13.72,Kota Solok,Sumatera Barat,a29909367,referensi_provinsi,13,2025-03,,1542109,,unverified,
+13.73,Kota Sawahlunto,Sumatera Barat,a29909363,referensi_provinsi,13,2025-03,,1542109,,unverified,
+13.74,Kota Padang Panjang,Sumatera Barat,a29909357,referensi_provinsi,13,2025-03,,1542109,,unverified,
+13.75,Kota Bukittinggi,Sumatera Barat,a29909355,referensi_provinsi,13,2025-03,,1542109,,unverified,
+13.76,Kota Payakumbuh,Sumatera Barat,a29909353,referensi_provinsi,13,2025-03,,1542109,,unverified,
+13.77,Kota Pariaman,Sumatera Barat,a29909359,referensi_provinsi,13,2025-03,,1542109,,unverified,
+14.01,Kabupaten Kampar,Riau,a15661185,referensi_provinsi,14,2025-03,,1610427,,bsu_only_UMK,8
+14.02,Kabupaten Indragiri Hulu,Riau,a15661179,referensi_provinsi,14,2025-03,,1610427,,bsu_only_UMK,8
+14.03,Kabupaten Bengkalis,Riau,a15668749,referensi_provinsi,14,2025-03,,1610427,,bsu_only_UMK,8
+14.04,Kabupaten Indragiri Hilir,Riau,a15661409,referensi_provinsi,14,2025-03,,1610427,,bsu_only_UMP,8
+14.05,Kabupaten Pelalawan,Riau,a15666931,referensi_provinsi,14,2025-03,,1610427,,bsu_only_UMK,8
+14.06,Kabupaten Rokan Hulu,Riau,a15661189,referensi_provinsi,14,2025-03,,1610427,,bsu_only_UMK,8
+14.07,Kabupaten Rokan Hilir,Riau,a15661183,referensi_provinsi,14,2025-03,,1610427,,bsu_only_UMK,8
+14.08,Kabupaten Siak,Riau,a15666719,referensi_provinsi,14,2025-03,,1610427,,bsu_only_UMK,8
+14.09,Kabupaten Kuantan Singingi,Riau,a15661187,referensi_provinsi,14,2025-03,,1610427,,bsu_only_UMK,8
+14.10,Kabupaten Kepulauan Meranti,Riau,a15666797,referensi_provinsi,14,2025-03,,1610427,,bsu_only_UMP,8
+14.71,Kota Pekanbaru,Riau,a33127593,referensi_provinsi,14,2025-03,,1610427,,bsu_only_UMK,8
+14.72,Kota Dumai,Riau,a15661181,referensi_provinsi,14,2025-03,,1610427,,bsu_only_UMK,8
+15.01,Kabupaten Kerinci,Jambi,a27515753,kab_kota,15.01,2025-03,1395671,1477104,,unverified,
+15.02,Kabupaten Merangin,Jambi,a27516121,kab_kota,15.02,2025-03,1335635,1477104,,unverified,
+15.03,Kabupaten Sarolangun,Jambi,a27515941,kab_kota,15.03,2025-03,1329361,1477104,,bsu_only_UMK,8
+15.04,Kabupaten Batanghari,Jambi,a29881907,kab_kota,15.04,2025-03,1377510,1477104,,unverified,
+15.05,Kabupaten Muaro Jambi,Jambi,a29881913,kab_kota,15.05,2025-03,1475180,1477104,,bsu_only_UMK,8
+15.06,Kabupaten Tanjung Jabung Barat,Jambi,a29881905,kab_kota,15.06,2025-03,1297515,1477104,,bsu_only_UMK,8
+15.07,Kabupaten Tanjung Jabung Timur,Jambi,a29881909,kab_kota,15.07,2025-03,1290497,1477104,,unverified,
+15.08,Kabupaten Bungo,Jambi,a29881903,kab_kota,15.08,2025-03,1533139,1477104,,unverified,
+15.09,Kabupaten Tebo,Jambi,a29881901,kab_kota,15.09,2025-03,1201008,1477104,,unverified,
+15.71,Kota Jambi,Jambi,a29881911,kab_kota,15.71,2025-03,1995087,1477104,,bsu_only_UMK,8
+15.72,Kota Sungai Penuh,Jambi,a27509453,kab_kota,15.72,2025-03,1677468,1477104,,unverified,
+16.01,Kabupaten Ogan Komering Ulu,Sumatera Selatan,a5315869,referensi_provinsi,16,2025-03,,1283538,,bsu_only_UMP,8
+16.02,Kabupaten Ogan Komering Ilir,Sumatera Selatan,a19994577,referensi_provinsi,16,2025-03,,1283538,,bsu_only_UMP,8
+16.03,Kabupaten Muara Enim,Sumatera Selatan,a21426085,referensi_provinsi,16,2025-03,,1283538,,bsu_only_UMK,9
+16.04,Kabupaten Lahat,Sumatera Selatan,a20010037,referensi_provinsi,16,2025-03,,1283538,,bsu_only_UMK,9
+16.05,Kabupaten Musi Rawas,Sumatera Selatan,a20009565,referensi_provinsi,16,2025-03,,1283538,,bsu_only_UMK,9
+16.06,Kabupaten Musi Banyuasin,Sumatera Selatan,a20006167,referensi_provinsi,16,2025-03,,1283538,,bsu_only_UMK,9
+16.07,Kabupaten Banyuasin,Sumatera Selatan,a20006169,referensi_provinsi,16,2025-03,,1283538,,bsu_only_UMK,9
+16.08,Kabupaten Ogan Komering Ulu Timur,Sumatera Selatan,a5315867,referensi_provinsi,16,2025-03,,1283538,,bsu_only_UMK,9
+16.09,Kabupaten Ogan Komering Ulu Selatan,Sumatera Selatan,a5315871,referensi_provinsi,16,2025-03,,1283538,,bsu_only_UMP,8
+16.10,Kabupaten Ogan Ilir,Sumatera Selatan,a21426083,referensi_provinsi,16,2025-03,,1283538,,bsu_only_UMP,9
+16.11,Kabupaten Empat Lawang,Sumatera Selatan,a20010039,referensi_provinsi,16,2025-03,,1283538,,bsu_only_UMP,9
+16.12,Kabupaten Penukal Abab Lematang Ilir,Sumatera Selatan,a20009561,referensi_provinsi,16,2025-03,,1283538,,bsu_only_UMP,9
+16.13,Kabupaten Musi Rawas Utara,Sumatera Selatan,a20009567,referensi_provinsi,16,2025-03,,1283538,,bsu_only_UMK,9
+16.71,Kota Palembang,Sumatera Selatan,a21426291,referensi_provinsi,16,2025-03,,1283538,,bsu_only_UMK,9
+16.72,Kota Pagar Alam,Sumatera Selatan,a20010041,referensi_provinsi,16,2025-03,,1283538,,bsu_only_UMP,9
+16.73,Kota Lubuk Linggau,Sumatera Selatan,a20009563,referensi_provinsi,16,2025-03,,1283538,,bsu_only_UMP,9
+16.74,Kota Prabumulih,Sumatera Selatan,a21426087,referensi_provinsi,16,2025-03,,1283538,,bsu_only_UMP,9
+17.01,Kabupaten Bengkulu Selatan,Bengkulu,a32392051,referensi_provinsi,17,2025-03,,1498744,,unverified,
+17.02,Kabupaten Rejang Lebong,Bengkulu,a32392057,referensi_provinsi,17,2025-03,,1498744,,unverified,
+17.03,Kabupaten Bengkulu Utara,Bengkulu,a32392061,referensi_provinsi,17,2025-03,,1498744,,unverified,
+17.04,Kabupaten Kaur,Bengkulu,a32392049,referensi_provinsi,17,2025-03,,1498744,,unverified,
+17.05,Kabupaten Seluma,Bengkulu,a32392053,referensi_provinsi,17,2025-03,,1498744,,unverified,
+17.06,Kabupaten Mukomuko,Bengkulu,a32392063,referensi_provinsi,17,2025-03,,1498744,,unverified,
+17.07,Kabupaten Lebong,Bengkulu,a32392059,referensi_provinsi,17,2025-03,,1498744,,unverified,
+17.08,Kabupaten Kepahiang,Bengkulu,a32392055,referensi_provinsi,17,2025-03,,1498744,,unverified,
+17.09,Kabupaten Bengkulu Tengah,Bengkulu,a32392041,referensi_provinsi,17,2025-03,,1498744,,unverified,
+17.71,Kota Bengkulu,Bengkulu,a32392039,referensi_provinsi,17,2025-03,,1498744,,unverified,
+18.01,Kabupaten Lampung Selatan,Lampung,a22014831,kab_kota,18.01,2025-03,1189939,1239613,,unverified,
+18.02,Kabupaten Lampung Tengah,Lampung,a22014849,kab_kota,18.02,2025-03,1139496,1239613,,unverified,
+18.03,Kabupaten Lampung Utara,Lampung,a22014843,kab_kota,18.03,2025-03,1047227,1239613,,unverified,
+18.04,Kabupaten Lampung Barat,Lampung,a22014841,kab_kota,18.04,2025-03,1371927,1239613,,unverified,
+18.05,Kabupaten Tulang Bawang,Lampung,a22014821,kab_kota,18.05,2025-03,1167702,1239613,,unverified,
+18.06,Kabupaten Tanggamus,Lampung,a22014825,kab_kota,18.06,2025-03,1022360,1239613,,unverified,
+18.07,Kabupaten Lampung Timur,Lampung,a22014819,kab_kota,18.07,2025-03,1051400,1239613,,unverified,
+18.08,Kabupaten Way Kanan,Lampung,a22014835,kab_kota,18.08,2025-03,1207802,1239613,,unverified,
+18.09,Kabupaten Pesawaran,Lampung,a22014827,kab_kota,18.09,2025-03,1180053,1239613,,unverified,
+18.10,Kabupaten Pringsewu,Lampung,a22014845,kab_kota,18.10,2025-03,1152179,1239613,,unverified,
+18.11,Kabupaten Mesuji,Lampung,a22014823,kab_kota,18.11,2025-03,1057670,1239613,,unverified,
+18.12,Kabupaten Tulang Bawang Barat,Lampung,a22014837,kab_kota,18.12,2025-03,1059547,1239613,,unverified,
+18.13,Kabupaten Pesisir Barat,Lampung,a22014833,kab_kota,18.13,2025-03,1264394,1239613,,unverified,
+18.71,Kota Bandar Lampung,Lampung,a22014829,kab_kota,18.71,2025-03,1859722,1239613,,unverified,
+18.72,Kota Metro,Lampung,a22014847,kab_kota,18.72,2025-03,1733945,1239613,,unverified,
+19.01,Kabupaten Bangka,Kepulauan Bangka Belitung,a22037173,kab_kota,19.01,2025-03,1742339,1765551,,bsu_only_UMP,9
+19.02,Kabupaten Belitung,Kepulauan Bangka Belitung,a22037165,kab_kota,19.02,2025-03,1807497,1765551,,bsu_only_UMP,9
+19.03,Kabupaten Bangka Selatan,Kepulauan Bangka Belitung,a22037167,kab_kota,19.03,2025-03,1633695,1765551,,bsu_only_UMP,9
+19.04,Kabupaten Bangka Tengah,Kepulauan Bangka Belitung,a22037169,kab_kota,19.04,2025-03,1608787,1765551,,bsu_only_UMP,9
+19.05,Kabupaten Bangka Barat,Kepulauan Bangka Belitung,a22037175,kab_kota,19.05,2025-03,1671156,1765551,,bsu_only_UMP,9
+19.06,Kabupaten Belitung Timur,Kepulauan Bangka Belitung,a22037163,kab_kota,19.06,2025-03,1952720,1765551,,bsu_only_UMP,9
+19.71,Kota Pangkal Pinang,Kepulauan Bangka Belitung,a22037171,kab_kota,19.71,2025-03,2020368,1765551,,bsu_only_UMP,9
+21.01,Kabupaten Bintan,Kepulauan Riau,a21320713,kab_kota,21.01,2025-03,1757186,2468319,,bsu_only_UMK,10
+21.02,Kabupaten Karimun,Kepulauan Riau,a21320709,kab_kota,21.02,2025-03,1900033,2468319,,bsu_only_UMK,10
+21.03,Kabupaten Natuna,Kepulauan Riau,a21320715,kab_kota,21.03,2025-03,1390611,2468319,,bsu_only_UMP,10
+21.04,Kabupaten Lingga,Kepulauan Riau,a21320711,kab_kota,21.04,2025-03,1424077,2468319,,bsu_only_UMP,9
+21.05,Kabupaten Kepulauan Anambas,Kepulauan Riau,a21320717,kab_kota,21.05,2025-03,1841688,2468319,,bsu_only_UMK,10
+21.71,Kota Batam,Kepulauan Riau,a21320707,kab_kota,21.71,2025-03,2782430,2468319,,bsu_only_UMK,10
+21.72,Kota Tanjung Pinang,Kepulauan Riau,a21320705,kab_kota,21.72,2025-03,2073055,2468319,,bsu_only_UMP,10
+31.01,Kabupaten Administrasi Kepulauan Seribu,DKI Jakarta,a11604885,referensi_provinsi,31,2025-03,,2962412,,bsu_only_UMP,10
+31.71,Kota Administrasi Jakarta Pusat,DKI Jakarta,a15251955,referensi_provinsi,31,2025-03,,2962412,,bsu_only_UMP,10
+31.72,Kota Administrasi Jakarta Utara,DKI Jakarta,a15252005,referensi_provinsi,31,2025-03,,2962412,,bsu_only_UMP,10
+31.73,Kota Administrasi Jakarta Barat,DKI Jakarta,a15252003,referensi_provinsi,31,2025-03,,2962412,,bsu_only_UMP,10
+31.74,Kota Administrasi Jakarta Selatan,DKI Jakarta,a11604877,referensi_provinsi,31,2025-03,,2962412,,bsu_only_UMP,10
+31.75,Kota Administrasi Jakarta Timur,DKI Jakarta,a11604883,referensi_provinsi,31,2025-03,,2962412,,bsu_only_UMP,10
+32.01,Kabupaten Bogor,Jawa Barat,a29524225,kab_kota,32.01,2025-03,1530897,1724367,5161769,kepgub,10
+32.02,Kabupaten Sukabumi,Jawa Barat,a29836237,kab_kota,32.02,2025-03,1403306,1724367,3831926,kepgub,10
+32.03,Kabupaten Cianjur,Jawa Barat,a29836235,kab_kota,32.03,2025-03,1149662,1724367,3316191,kepgub,
+32.04,Kabupaten Bandung,Jawa Barat,a29871919,kab_kota,32.04,2025-03,1564818,1724367,3972202,kepgub,10
+32.05,Kabupaten Garut,Jawa Barat,a29850859,kab_kota,32.05,2025-03,1143024,1724367,2472227,kepgub,
+32.06,Kabupaten Tasikmalaya,Jawa Barat,a29850857,kab_kota,32.06,2025-03,1094042,1724367,2871874,kepgub,
+32.07,Kabupaten Ciamis,Jawa Barat,a29850853,kab_kota,32.07,2025-03,1346627,1724367,2373644,kepgub,
+32.08,Kabupaten Kuningan,Jawa Barat,a33999767,kab_kota,32.08,2025-03,1138841,1724367,2369380,kepgub,
+32.09,Kabupaten Cirebon,Jawa Barat,a33999883,kab_kota,32.09,2025-03,1361600,1724367,2880798,kepgub,
+32.10,Kabupaten Majalengka,Jawa Barat,a16936655,kab_kota,32.10,2025-03,1286211,1724367,2595368,kepgub,
+32.11,Kabupaten Sumedang,Jawa Barat,a29871917,kab_kota,32.11,2025-03,1516767,1724367,3949856,kepgub,10
+32.12,Kabupaten Indramayu,Jawa Barat,a21503117,kab_kota,32.12,2025-03,1559316,1724367,2910254,kepgub,
+32.13,Kabupaten Subang,Jawa Barat,a33999611,kab_kota,32.13,2025-03,1239859,1724367,3737482,kepgub,10
+32.14,Kabupaten Purwakarta,Jawa Barat,a33999593,kab_kota,32.14,2025-03,1528566,1724367,5052856,kepgub,10
+32.15,Kabupaten Karawang,Jawa Barat,a32736769,kab_kota,32.15,2025-03,1482403,1724367,5886853,kepgub,10
+32.16,Kabupaten Bekasi,Jawa Barat,a29531151,kab_kota,32.16,2025-03,2158668,1724367,5938885,kepgub,10
+32.17,Kabupaten Bandung Barat,Jawa Barat,a29871921,kab_kota,32.17,2025-03,1205208,1724367,3984711,kepgub,10
+32.18,Kabupaten Pangandaran,Jawa Barat,a29850855,kab_kota,32.18,2025-03,1380589,1724367,2351250,kepgub,
+32.71,Kota Bogor,Jawa Barat,a29491855,kab_kota,32.71,2025-03,2405598,1724367,5437203,kepgub,11
+32.72,Kota Sukabumi,Jawa Barat,a29836239,kab_kota,32.72,2025-03,1586349,1724367,3192807,kepgub,
+32.73,Kota Bandung,Jawa Barat,a26580125,kab_kota,32.73,2025-03,2367225,1724367,4737678,kepgub,11
+32.74,Kota Cirebon,Jawa Barat,a33982399,kab_kota,32.74,2025-03,1642020,1724367,2878646,kepgub,
+32.75,Kota Bekasi,Jawa Barat,a29019467,kab_kota,32.75,2025-03,2827217,1724367,5999443,kepgub,11
+32.76,Kota Depok,Jawa Barat,a29050729,kab_kota,32.76,2025-03,3374256,1724367,5522662,kepgub,11
+32.77,Kota Cimahi,Jawa Barat,a29871923,kab_kota,32.77,2025-03,2054023,1724367,4090568,kepgub,11
+32.78,Kota Tasikmalaya,Jawa Barat,a29850863,kab_kota,32.78,2025-03,1487102,1724367,2980336,kepgub,
+32.79,Kota Banjar,Jawa Barat,a29850861,kab_kota,32.79,2025-03,1340118,1724367,2361241,kepgub,
+33.01,Kabupaten Cilacap,Jawa Tengah,a19373645,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.02,Kabupaten Banyumas,Jawa Tengah,a19373641,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.03,Kabupaten Purbalingga,Jawa Tengah,a19373639,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.04,Kabupaten Banjarnegara,Jawa Tengah,a19373633,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.05,Kabupaten Kebumen,Jawa Tengah,a19373631,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.06,Kabupaten Purworejo,Jawa Tengah,a19373619,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.07,Kabupaten Wonosobo,Jawa Tengah,a19373649,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.08,Kabupaten Magelang,Jawa Tengah,a19373629,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.09,Kabupaten Boyolali,Jawa Tengah,a19374105,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.10,Kabupaten Klaten,Jawa Tengah,a19374121,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.11,Kabupaten Sukoharjo,Jawa Tengah,a19374123,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.12,Kabupaten Wonogiri,Jawa Tengah,a19374119,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.13,Kabupaten Karanganyar,Jawa Tengah,a19374107,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.14,Kabupaten Sragen,Jawa Tengah,a12888429,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.15,Kabupaten Grobogan,Jawa Tengah,a19374103,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.16,Kabupaten Blora,Jawa Tengah,a19374101,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.17,Kabupaten Rembang,Jawa Tengah,a19374111,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.18,Kabupaten Pati,Jawa Tengah,a19374117,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.19,Kabupaten Kudus,Jawa Tengah,a19374115,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.20,Kabupaten Jepara,Jawa Tengah,a19374113,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.21,Kabupaten Demak,Jawa Tengah,a34482347,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.22,Kabupaten Semarang,Jawa Tengah,a19373627,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.23,Kabupaten Temanggung,Jawa Tengah,a19373647,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.24,Kabupaten Kendal,Jawa Tengah,a19373621,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.25,Kabupaten Batang,Jawa Tengah,a19373651,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.26,Kabupaten Pekalongan,Jawa Tengah,a19373655,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.27,Kabupaten Pemalang,Jawa Tengah,a19373637,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.28,Kabupaten Tegal,Jawa Tengah,a19373635,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.29,Kabupaten Brebes,Jawa Tengah,a19373643,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.71,Kota Magelang,Jawa Tengah,a19373623,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.72,Kota Surakarta,Jawa Tengah,a19374127,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.73,Kota Salatiga,Jawa Tengah,a19373625,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.74,Kota Semarang,Jawa Tengah,a16818233,referensi_provinsi,33,2025-03,,1337028,,bsu_only_UMK,11
+33.75,Kota Pekalongan,Jawa Tengah,a19373653,referensi_provinsi,33,2025-03,,1337028,,unverified,
+33.76,Kota Tegal,Jawa Tengah,a19373657,referensi_provinsi,33,2025-03,,1337028,,unverified,
+34.01,Kabupaten Kulon Progo,Daerah Istimewa Yogyakarta,a11230505,referensi_provinsi,34,2025-03,,1843212,,unverified,
+34.02,Kabupaten Bantul,Daerah Istimewa Yogyakarta,a11230507,referensi_provinsi,34,2025-03,,1843212,,unverified,
+34.03,Kabupaten Gunungkidul,Daerah Istimewa Yogyakarta,a11230503,referensi_provinsi,34,2025-03,,1843212,,unverified,
+34.04,Kabupaten Sleman,Daerah Istimewa Yogyakarta,a11230509,referensi_provinsi,34,2025-03,,1843212,,unverified,
+34.71,Kota Yogyakarta,Daerah Istimewa Yogyakarta,a11230501,referensi_provinsi,34,2025-03,,1843212,,unverified,
+35.01,Kabupaten Pacitan,Jawa Timur,a19353309,referensi_provinsi,35,2025-03,,1419140,,unverified,
+35.02,Kabupaten Ponorogo,Jawa Timur,a19353307,referensi_provinsi,35,2025-03,,1419140,,unverified,
+35.03,Kabupaten Trenggalek,Jawa Timur,a19352737,referensi_provinsi,35,2025-03,,1419140,,unverified,
+35.04,Kabupaten Tulungagung,Jawa Timur,a19352739,referensi_provinsi,35,2025-03,,1419140,,unverified,
+35.05,Kabupaten Blitar,Jawa Timur,a19352755,referensi_provinsi,35,2025-03,,1419140,,unverified,
+35.06,Kabupaten Kediri,Jawa Timur,a19352749,referensi_provinsi,35,2025-03,,1419140,,unverified,
+35.07,Kabupaten Malang,Jawa Timur,a19348305,referensi_provinsi,35,2025-03,,1419140,,bsu_only_UMK,11
+35.08,Kabupaten Lumajang,Jawa Timur,a19348315,referensi_provinsi,35,2025-03,,1419140,,unverified,
+35.09,Kabupaten Jember,Jawa Timur,a19348317,referensi_provinsi,35,2025-03,,1419140,,unverified,
+35.10,Kabupaten Banyuwangi,Jawa Timur,a19348313,referensi_provinsi,35,2025-03,,1419140,,unverified,
+35.11,Kabupaten Bondowoso,Jawa Timur,a19348319,referensi_provinsi,35,2025-03,,1419140,,unverified,
+35.12,Kabupaten Situbondo,Jawa Timur,a19348321,referensi_provinsi,35,2025-03,,1419140,,unverified,
+35.13,Kabupaten Probolinggo,Jawa Timur,a19348325,referensi_provinsi,35,2025-03,,1419140,,unverified,
+35.14,Kabupaten Pasuruan,Jawa Timur,a19348309,referensi_provinsi,35,2025-03,,1419140,,bsu_only_UMK,11
+35.15,Kabupaten Sidoarjo,Jawa Timur,a19354691,referensi_provinsi,35,2025-03,,1419140,,bsu_only_UMK,11
+35.16,Kabupaten Mojokerto,Jawa Timur,a19352735,referensi_provinsi,35,2025-03,,1419140,,bsu_only_UMK,11
+35.17,Kabupaten Jombang,Jawa Timur,a27702275,referensi_provinsi,35,2025-03,,1419140,,unverified,
+35.18,Kabupaten Nganjuk,Jawa Timur,a19352745,referensi_provinsi,35,2025-03,,1419140,,unverified,
+35.19,Kabupaten Madiun,Jawa Timur,a19352743,referensi_provinsi,35,2025-03,,1419140,,unverified,
+35.20,Kabupaten Magetan,Jawa Timur,a19353305,referensi_provinsi,35,2025-03,,1419140,,unverified,
+35.21,Kabupaten Ngawi,Jawa Timur,a19353303,referensi_provinsi,35,2025-03,,1419140,,unverified,
+35.22,Kabupaten Bojonegoro,Jawa Timur,a19353301,referensi_provinsi,35,2025-03,,1419140,,unverified,
+35.23,Kabupaten Tuban,Jawa Timur,a19353299,referensi_provinsi,35,2025-03,,1419140,,unverified,
+35.24,Kabupaten Lamongan,Jawa Timur,a19352733,referensi_provinsi,35,2025-03,,1419140,,unverified,
+35.25,Kabupaten Gresik,Jawa Timur,a19354689,referensi_provinsi,35,2025-03,,1419140,,bsu_only_UMK,11
+35.26,Kabupaten Bangkalan,Jawa Timur,a19348113,referensi_provinsi,35,2025-03,,1419140,,unverified,
+35.27,Kabupaten Sampang,Jawa Timur,a19348115,referensi_provinsi,35,2025-03,,1419140,,unverified,
+35.28,Kabupaten Pamekasan,Jawa Timur,a19348117,referensi_provinsi,35,2025-03,,1419140,,unverified,
+35.29,Kabupaten Sumenep,Jawa Timur,a19348119,referensi_provinsi,35,2025-03,,1419140,,unverified,
+35.71,Kota Kediri,Jawa Timur,a19352751,referensi_provinsi,35,2025-03,,1419140,,unverified,
+35.72,Kota Blitar,Jawa Timur,a19352753,referensi_provinsi,35,2025-03,,1419140,,unverified,
+35.73,Kota Malang,Jawa Timur,a19348303,referensi_provinsi,35,2025-03,,1419140,,bsu_only_UMK,11
+35.74,Kota Probolinggo,Jawa Timur,a19348323,referensi_provinsi,35,2025-03,,1419140,,unverified,
+35.75,Kota Pasuruan,Jawa Timur,a19348311,referensi_provinsi,35,2025-03,,1419140,,bsu_only_UMK,11
+35.76,Kota Mojokerto,Jawa Timur,a25107205,referensi_provinsi,35,2025-03,,1419140,,unverified,
+35.77,Kota Madiun,Jawa Timur,a19352741,referensi_provinsi,35,2025-03,,1419140,,unverified,
+35.78,Kota Surabaya,Jawa Timur,a16451725,referensi_provinsi,35,2025-03,,1419140,,bsu_only_UMK,11
+35.79,Kota Batu,Jawa Timur,a19348307,referensi_provinsi,35,2025-03,,1419140,,bsu_only_UMK,11
+36.01,Kabupaten Pandeglang,Banten,a15283171,kab_kota,36.01,2025-03,1029724,1750546,,unverified,
+36.02,Kabupaten Lebak,Banten,a15283173,kab_kota,36.02,2025-03,1253414,1750546,,unverified,
+36.03,Kabupaten Tangerang,Banten,a15283169,kab_kota,36.03,2025-03,1538873,1750546,,bsu_only_UMK,11
+36.04,Kabupaten Serang,Banten,a15283175,kab_kota,36.04,2025-03,1280306,1750546,,bsu_only_UMK,11
+36.71,Kota Tangerang,Banten,a15283167,kab_kota,36.71,2025-03,2322982,1750546,,bsu_only_UMK,11
+36.72,Kota Cilegon,Banten,a15283179,kab_kota,36.72,2025-03,2097881,1750546,,bsu_only_UMK,11
+36.73,Kota Serang,Banten,a15283177,kab_kota,36.73,2025-03,1632878,1750546,,bsu_only_UMK,11
+36.74,Kota Tangerang Selatan,Banten,a15283165,kab_kota,36.74,2025-03,2660127,1750546,,bsu_only_UMK,11
+51.01,Kabupaten Jembrana,Bali,a28644013,kab_kota,51.01,2025-03,1315247,1964618,,unverified,
+51.02,Kabupaten Tabanan,Bali,a28644011,kab_kota,51.02,2025-03,1719905,1964618,,unverified,
+51.03,Kabupaten Badung,Bali,a29227907,kab_kota,51.03,2025-03,2709730,1964618,,bsu_only_UMK,11
+51.04,Kabupaten Gianyar,Bali,a29227905,kab_kota,51.04,2025-03,2281435,1964618,,unverified,
+51.05,Kabupaten Klungkung,Bali,a6501383,kab_kota,51.05,2025-03,1517096,1964618,,unverified,
+51.06,Kabupaten Bangli,Bali,a28644009,kab_kota,51.06,2025-03,1384669,1964618,,unverified,
+51.07,Kabupaten Karangasem,Bali,a28528915,kab_kota,51.07,2025-03,1080257,1964618,,unverified,
+51.08,Kabupaten Buleleng,Bali,a28644015,kab_kota,51.08,2025-03,1104774,1964618,,unverified,
+51.71,Kota Denpasar,Bali,a15579657,kab_kota,51.71,2025-03,2647971,1964618,,unverified,
+52.01,Kabupaten Lombok Barat,Nusa Tenggara Barat,a28630965,referensi_provinsi,52,2025-03,,1402118,,unverified,
+52.02,Kabupaten Lombok Tengah,Nusa Tenggara Barat,a28630963,referensi_provinsi,52,2025-03,,1402118,,unverified,
+52.03,Kabupaten Lombok Timur,Nusa Tenggara Barat,a28630961,referensi_provinsi,52,2025-03,,1402118,,unverified,
+52.04,Kabupaten Sumbawa,Nusa Tenggara Barat,a26527767,referensi_provinsi,52,2025-03,,1402118,,unverified,
+52.05,Kabupaten Dompu,Nusa Tenggara Barat,a26527771,referensi_provinsi,52,2025-03,,1402118,,unverified,
+52.06,Kabupaten Bima,Nusa Tenggara Barat,a26527773,referensi_provinsi,52,2025-03,,1402118,,unverified,
+52.07,Kabupaten Sumbawa Barat,Nusa Tenggara Barat,a26527769,referensi_provinsi,52,2025-03,,1402118,,unverified,
+52.08,Kabupaten Lombok Utara,Nusa Tenggara Barat,a28630967,referensi_provinsi,52,2025-03,,1402118,,unverified,
+52.71,Kota Mataram,Nusa Tenggara Barat,a28630959,referensi_provinsi,52,2025-03,,1402118,,unverified,
+52.72,Kota Bima,Nusa Tenggara Barat,a26527775,referensi_provinsi,52,2025-03,,1402118,,unverified,
+53.01,Kabupaten Kupang,Nusa Tenggara Timur,a22453855,kab_kota,53.01,2025-03,916599,1028875,,unverified,
+53.02,Kabupaten Timor Tengah Selatan,Nusa Tenggara Timur,a22453865,kab_kota,53.02,2025-03,1055041,1028875,,unverified,
+53.03,Kabupaten Timor Tengah Utara,Nusa Tenggara Timur,a22453857,kab_kota,53.03,2025-03,974190,1028875,,unverified,
+53.04,Kabupaten Belu,Nusa Tenggara Timur,a22453859,kab_kota,53.04,2025-03,909599,1028875,,unverified,
+53.05,Kabupaten Alor,Nusa Tenggara Timur,a22450639,kab_kota,53.05,2025-03,816590,1028875,,unverified,
+53.06,Kabupaten Flores Timur,Nusa Tenggara Timur,a22456773,kab_kota,53.06,2025-03,950038,1028875,,unverified,
+53.07,Kabupaten Sikka,Nusa Tenggara Timur,a22456761,kab_kota,53.07,2025-03,956113,1028875,,unverified,
+53.08,Kabupaten Ende,Nusa Tenggara Timur,a22456759,kab_kota,53.08,2025-03,1006275,1028875,,unverified,
+53.09,Kabupaten Ngada,Nusa Tenggara Timur,a22456769,kab_kota,53.09,2025-03,1147327,1028875,,unverified,
+53.10,Kabupaten Manggarai,Nusa Tenggara Timur,a22456765,kab_kota,53.10,2025-03,1005032,1028875,,unverified,
+53.11,Kabupaten Sumba Timur,Nusa Tenggara Timur,a14478179,kab_kota,53.11,2025-03,1425803,1028875,,unverified,
+53.12,Kabupaten Sumba Barat,Nusa Tenggara Timur,a22450669,kab_kota,53.12,2025-03,976049,1028875,,unverified,
+53.13,Kabupaten Lembata,Nusa Tenggara Timur,a22450637,kab_kota,53.13,2025-03,928218,1028875,,unverified,
+53.14,Kabupaten Rote Ndao,Nusa Tenggara Timur,a22450649,kab_kota,53.14,2025-03,857641,1028875,,unverified,
+53.15,Kabupaten Manggarai Barat,Nusa Tenggara Timur,a22456763,kab_kota,53.15,2025-03,1061015,1028875,,unverified,
+53.16,Kabupaten Nagekeo,Nusa Tenggara Timur,a22456771,kab_kota,53.16,2025-03,938396,1028875,,unverified,
+53.17,Kabupaten Sumba Tengah,Nusa Tenggara Timur,a22450665,kab_kota,53.17,2025-03,993436,1028875,,unverified,
+53.18,Kabupaten Sumba Barat Daya,Nusa Tenggara Timur,a22450667,kab_kota,53.18,2025-03,855462,1028875,,unverified,
+53.19,Kabupaten Manggarai Timur,Nusa Tenggara Timur,a22456767,kab_kota,53.19,2025-03,852612,1028875,,unverified,
+53.20,Kabupaten Sabu Raijua,Nusa Tenggara Timur,a22450651,kab_kota,53.20,2025-03,1173004,1028875,,unverified,
+53.21,Kabupaten Malaka,Nusa Tenggara Timur,a22453861,kab_kota,53.21,2025-03,975162,1028875,,unverified,
+53.71,Kota Kupang,Nusa Tenggara Timur,a22453863,kab_kota,53.71,2025-03,1496625,1028875,,unverified,
+61.01,Kabupaten Sambas,Kalimantan Barat,a21242995,referensi_provinsi,61,2025-03,,1469934,,unverified,
+61.02,Kabupaten Mempawah,Kalimantan Barat,a21234671,referensi_provinsi,61,2025-03,,1469934,,unverified,
+61.03,Kabupaten Sanggau,Kalimantan Barat,a21242999,referensi_provinsi,61,2025-03,,1469934,,unverified,
+61.04,Kabupaten Ketapang,Kalimantan Barat,a21234675,referensi_provinsi,61,2025-03,,1469934,,bsu_only_UMK,11
+61.05,Kabupaten Sintang,Kalimantan Barat,a21243003,referensi_provinsi,61,2025-03,,1469934,,unverified,
+61.06,Kabupaten Kapuas Hulu,Kalimantan Barat,a21243001,referensi_provinsi,61,2025-03,,1469934,,unverified,
+61.07,Kabupaten Bengkayang,Kalimantan Barat,a21242997,referensi_provinsi,61,2025-03,,1469934,,unverified,
+61.08,Kabupaten Landak,Kalimantan Barat,a21234667,referensi_provinsi,61,2025-03,,1469934,,unverified,
+61.09,Kabupaten Sekadau,Kalimantan Barat,a21234679,referensi_provinsi,61,2025-03,,1469934,,unverified,
+61.10,Kabupaten Melawi,Kalimantan Barat,a21227675,referensi_provinsi,61,2025-03,,1469934,,unverified,
+61.11,Kabupaten Kayong Utara,Kalimantan Barat,a21234677,referensi_provinsi,61,2025-03,,1469934,,unverified,
+61.12,Kabupaten Kubu Raya,Kalimantan Barat,a21234669,referensi_provinsi,61,2025-03,,1469934,,unverified,
+61.71,Kota Pontianak,Kalimantan Barat,a21234673,referensi_provinsi,61,2025-03,,1469934,,unverified,
+61.72,Kota Singkawang,Kalimantan Barat,a21233791,referensi_provinsi,61,2025-03,,1469934,,unverified,
+62.01,Kabupaten Kotawaringin Barat,Kalimantan Tengah,a32359423,referensi_provinsi,62,2025-03,,1596165,,bsu_only_UMK,11
+62.02,Kabupaten Kotawaringin Timur,Kalimantan Tengah,a32359425,referensi_provinsi,62,2025-03,,1596165,,bsu_only_UMK,12
+62.03,Kabupaten Kapuas,Kalimantan Tengah,a32359409,referensi_provinsi,62,2025-03,,1596165,,bsu_only_UMK,12
+62.04,Kabupaten Barito Selatan,Kalimantan Tengah,a32359405,referensi_provinsi,62,2025-03,,1596165,,bsu_only_UMK,12
+62.05,Kabupaten Barito Utara,Kalimantan Tengah,a32359403,referensi_provinsi,62,2025-03,,1596165,,bsu_only_UMK,12
+62.06,Kabupaten Katingan,Kalimantan Tengah,a32359419,referensi_provinsi,62,2025-03,,1596165,,bsu_only_UMK,12
+62.07,Kabupaten Seruyan,Kalimantan Tengah,a32359421,referensi_provinsi,62,2025-03,,1596165,,bsu_only_UMK,12
+62.08,Kabupaten Sukamara,Kalimantan Tengah,a32359411,referensi_provinsi,62,2025-03,,1596165,,bsu_only_UMK,12
+62.09,Kabupaten Lamandau,Kalimantan Tengah,a32359413,referensi_provinsi,62,2025-03,,1596165,,bsu_only_UMK,12
+62.10,Kabupaten Gunung Mas,Kalimantan Tengah,a32359417,referensi_provinsi,62,2025-03,,1596165,,bsu_only_UMK,12
+62.11,Kabupaten Pulang Pisau,Kalimantan Tengah,a32359429,referensi_provinsi,62,2025-03,,1596165,,bsu_only_UMK,12
+62.12,Kabupaten Murung Raya,Kalimantan Tengah,a32359415,referensi_provinsi,62,2025-03,,1596165,,bsu_only_UMK,12
+62.13,Kabupaten Barito Timur,Kalimantan Tengah,a32359407,referensi_provinsi,62,2025-03,,1596165,,bsu_only_UMK,12
+62.71,Kota Palangkaraya,Kalimantan Tengah,a32359427,referensi_provinsi,62,2025-03,,1596165,,bsu_only_UMK,12
+63.01,Kabupaten Tanah Laut,Kalimantan Selatan,a25979769,kab_kota,63.01,2025-03,1404437,1603501,,bsu_only_UMP,12
+63.02,Kabupaten Kotabaru,Kalimantan Selatan,a25979765,kab_kota,63.02,2025-03,1452123,1603501,,bsu_only_UMK,12
+63.03,Kabupaten Banjar,Kalimantan Selatan,a25979781,kab_kota,63.03,2025-03,1505943,1603501,,bsu_only_UMP,12
+63.04,Kabupaten Barito Kuala,Kalimantan Selatan,a25979785,kab_kota,63.04,2025-03,1326935,1603501,,bsu_only_UMP,12
+63.05,Kabupaten Tapin,Kalimantan Selatan,a25979779,kab_kota,63.05,2025-03,1602370,1603501,,bsu_only_UMP,12
+63.06,Kabupaten Hulu Sungai Selatan,Kalimantan Selatan,a25979771,kab_kota,63.06,2025-03,1307079,1603501,,bsu_only_UMP,12
+63.07,Kabupaten Hulu Sungai Tengah,Kalimantan Selatan,a25979773,kab_kota,63.07,2025-03,1492858,1603501,,bsu_only_UMP,12
+63.08,Kabupaten Hulu Sungai Utara,Kalimantan Selatan,a25979775,kab_kota,63.08,2025-03,1223897,1603501,,unverified,
+63.09,Kabupaten Tabalong,Kalimantan Selatan,a25979783,kab_kota,63.09,2025-03,2110399,1603501,,bsu_only_UMK,12
+63.10,Kabupaten Tanah Bumbu,Kalimantan Selatan,a25979767,kab_kota,63.10,2025-03,1863785,1603501,,bsu_only_UMK,12
+63.11,Kabupaten Balangan,Kalimantan Selatan,a25979777,kab_kota,63.11,2025-03,1575883,1603501,,bsu_only_UMP,12
+63.71,Kota Banjarmasin,Kalimantan Selatan,a24708007,kab_kota,63.71,2025-03,1730528,1603501,,bsu_only_UMK,13
+63.72,Kota Banjarbaru,Kalimantan Selatan,a25979787,kab_kota,63.72,2025-03,2044532,1603501,,bsu_only_UMK,13
+64.01,Kabupaten Paser,Kalimantan Timur,a29842189,referensi_provinsi,64,2025-03,,2117354,,bsu_only_UMK,13
+64.02,Kabupaten Kutai Kartanegara,Kalimantan Timur,a29842185,referensi_provinsi,64,2025-03,,2117354,,bsu_only_UMK,13
+64.03,Kabupaten Berau,Kalimantan Timur,a29842181,referensi_provinsi,64,2025-03,,2117354,,bsu_only_UMK,13
+64.07,Kabupaten Kutai Barat,Kalimantan Timur,a29842199,referensi_provinsi,64,2025-03,,2117354,,bsu_only_UMK,13
+64.08,Kabupaten Kutai Timur,Kalimantan Timur,a29842183,referensi_provinsi,64,2025-03,,2117354,,bsu_only_UMK,13
+64.09,Kabupaten Penajam Paser Utara,Kalimantan Timur,a29842191,referensi_provinsi,64,2025-03,,2117354,,bsu_only_UMK,13
+64.11,Kabupaten Mahakam Ulu,Kalimantan Timur,a29842197,referensi_provinsi,64,2025-03,,2117354,,bsu_only_UMP,13
+64.71,Kota Balikpapan,Kalimantan Timur,a29842193,referensi_provinsi,64,2025-03,,2117354,,bsu_only_UMK,13
+64.72,Kota Samarinda,Kalimantan Timur,a29842195,referensi_provinsi,64,2025-03,,2117354,,bsu_only_UMK,13
+64.74,Kota Bontang,Kalimantan Timur,a29842187,referensi_provinsi,64,2025-03,,2117354,,bsu_only_UMK,13
+65.01,Kabupaten Bulungan,Kalimantan Utara,a19768925,referensi_provinsi,65,2025-03,,1726451,,bsu_only_UMK,13
+65.02,Kabupaten Malinau,Kalimantan Utara,a19768927,referensi_provinsi,65,2025-03,,1726451,,bsu_only_UMK,13
+65.03,Kabupaten Nunukan,Kalimantan Utara,a19768929,referensi_provinsi,65,2025-03,,1726451,,bsu_only_UMK,13
+65.04,Kabupaten Tana Tidung,Kalimantan Utara,a19768923,referensi_provinsi,65,2025-03,,1726451,,bsu_only_UMK,13
+65.71,Kota Tarakan,Kalimantan Utara,a19768921,referensi_provinsi,65,2025-03,,1726451,,bsu_only_UMK,13
+71.01,Kabupaten Bolaang Mongondow,Sulawesi Utara,a29815261,kab_kota,71.01,2025-03,1242625,1410504,,bsu_only_UMP,13
+71.02,Kabupaten Minahasa,Sulawesi Utara,a29815257,kab_kota,71.02,2025-03,1651712,1410504,,bsu_only_UMP,13
+71.03,Kabupaten Kepulauan Sangihe,Sulawesi Utara,a19437185,kab_kota,71.03,2025-03,1039951,1410504,,bsu_only_UMP,14
+71.04,Kabupaten Kepulauan Talaud,Sulawesi Utara,a8566735,kab_kota,71.04,2025-03,1105487,1410504,,bsu_only_UMP,14
+71.05,Kabupaten Minahasa Selatan,Sulawesi Utara,a29815263,kab_kota,71.05,2025-03,1302339,1410504,,bsu_only_UMP,14
+71.06,Kabupaten Minahasa Utara,Sulawesi Utara,a19445899,kab_kota,71.06,2025-03,1378886,1410504,,bsu_only_UMP,14
+71.07,Kabupaten Minahasa Tenggara,Sulawesi Utara,a29815259,kab_kota,71.07,2025-03,1426292,1410504,,bsu_only_UMP,14
+71.08,Kabupaten Bolaang Mongondow Utara,Sulawesi Utara,a29815269,kab_kota,71.08,2025-03,1048340,1410504,,bsu_only_UMP,14
+71.09,Kabupaten Kep. Siau Tagulandang Biaro,Sulawesi Utara,a29815255,kab_kota,71.09,2025-03,1195464,1410504,,bsu_only_UMP,14
+71.10,Kabupaten Bolaang Mongondow Timur,Sulawesi Utara,a29815265,kab_kota,71.10,2025-03,1255627,1410504,,bsu_only_UMP,14
+71.11,Kabupaten Bolaang Mongondow Selatan,Sulawesi Utara,a29815267,kab_kota,71.11,2025-03,974591,1410504,,bsu_only_UMP,14
+71.71,Kota Manado,Sulawesi Utara,a29815277,kab_kota,71.71,2025-03,1611008,1410504,,bsu_only_UMK,14
+71.72,Kota Bitung,Sulawesi Utara,a29815271,kab_kota,71.72,2025-03,1488221,1410504,,bsu_only_UMP,14
+71.73,Kota Tomohon,Sulawesi Utara,a29815275,kab_kota,71.73,2025-03,1685439,1410504,,bsu_only_UMP,14
+71.74,Kota Kotamobagu,Sulawesi Utara,a29815273,kab_kota,71.74,2025-03,1530010,1410504,,bsu_only_UMP,14
+72.01,Kabupaten Banggai,Sulawesi Tengah,a8539415,referensi_provinsi,72,2025-03,,1256394,,unverified,
+72.02,Kabupaten Poso,Sulawesi Tengah,a17521097,referensi_provinsi,72,2025-03,,1256394,,unverified,
+72.03,Kabupaten Donggala,Sulawesi Tengah,a17516861,referensi_provinsi,72,2025-03,,1256394,,unverified,
+72.04,Kabupaten Toli-Toli,Sulawesi Tengah,a8548289,referensi_provinsi,72,2025-03,,1256394,,unverified,
+72.05,Kabupaten Buol,Sulawesi Tengah,a8547787,referensi_provinsi,72,2025-03,,1256394,,unverified,
+72.06,Kabupaten Morowali,Sulawesi Tengah,a21222531,referensi_provinsi,72,2025-03,,1256394,,bsu_only_UMK,14
+72.07,Kabupaten Banggai Kepulauan,Sulawesi Tengah,a8539615,referensi_provinsi,72,2025-03,,1256394,,unverified,
+72.08,Kabupaten Parigi Moutong,Sulawesi Tengah,a17517259,referensi_provinsi,72,2025-03,,1256394,,unverified,
+72.09,Kabupaten Tojo Una Una,Sulawesi Tengah,a17530809,referensi_provinsi,72,2025-03,,1256394,,unverified,
+72.10,Kabupaten Sigi,Sulawesi Tengah,a17516379,referensi_provinsi,72,2025-03,,1256394,,unverified,
+72.11,Kabupaten Banggai Laut,Sulawesi Tengah,a8540027,referensi_provinsi,72,2025-03,,1256394,,unverified,
+72.12,Kabupaten Morowali Utara,Sulawesi Tengah,a21235295,referensi_provinsi,72,2025-03,,1256394,,bsu_only_UMK,14
+72.71,Kota Palu,Sulawesi Tengah,a8555415,referensi_provinsi,72,2025-03,,1256394,,bsu_only_UMK,14
+73.01,Kabupaten Kepulauan Selayar,Sulawesi Selatan,a25149133,kab_kota,73.01,2025-03,1063244,1358821,,bsu_only_UMP,14
+73.02,Kabupaten Bulukumba,Sulawesi Selatan,a26438433,kab_kota,73.02,2025-03,1582212,1358821,,bsu_only_UMP,14
+73.03,Kabupaten Bantaeng,Sulawesi Selatan,a25146953,kab_kota,73.03,2025-03,1417988,1358821,,bsu_only_UMP,14
+73.04,Kabupaten Jeneponto,Sulawesi Selatan,a25074199,kab_kota,73.04,2025-03,835421,1358821,,bsu_only_UMP,14
+73.05,Kabupaten Takalar,Sulawesi Selatan,a25068817,kab_kota,73.05,2025-03,908785,1358821,,bsu_only_UMP,15
+73.06,Kabupaten Gowa,Sulawesi Selatan,a25068815,kab_kota,73.06,2025-03,1306795,1358821,,bsu_only_UMP,15
+73.07,Kabupaten Sinjai,Sulawesi Selatan,a26438533,kab_kota,73.07,2025-03,1186293,1358821,,bsu_only_UMP,15
+73.08,Kabupaten Bone,Sulawesi Selatan,a29503567,kab_kota,73.08,2025-03,949278,1358821,,bsu_only_UMP,15
+73.09,Kabupaten Maros,Sulawesi Selatan,a24701491,kab_kota,73.09,2025-03,1325446,1358821,,bsu_only_UMP,15
+73.10,Kabupaten Pangkajene dan Kepulauan,Sulawesi Selatan,a26492223,kab_kota,73.10,2025-03,1490973,1358821,,bsu_only_UMK,15
+73.11,Kabupaten Barru,Sulawesi Selatan,a26492221,kab_kota,73.11,2025-03,1160674,1358821,,bsu_only_UMP,15
+73.12,Kabupaten Soppeng,Sulawesi Selatan,a29503733,kab_kota,73.12,2025-03,1166082,1358821,,bsu_only_UMP,15
+73.13,Kabupaten Wajo,Sulawesi Selatan,a29503749,kab_kota,73.13,2025-03,1296176,1358821,,bsu_only_UMP,15
+73.14,Kabupaten Sidenreng Rappang,Sulawesi Selatan,a29504325,kab_kota,73.14,2025-03,1393234,1358821,,bsu_only_UMP,15
+73.15,Kabupaten Pinrang,Sulawesi Selatan,a29504193,kab_kota,73.15,2025-03,1197389,1358821,,bsu_only_UMP,15
+73.16,Kabupaten Enrekang,Sulawesi Selatan,a29504133,kab_kota,73.16,2025-03,1480843,1358821,,bsu_only_UMP,15
+73.17,Kabupaten Luwu,Sulawesi Selatan,a29504533,kab_kota,73.17,2025-03,1141650,1358821,,bsu_only_UMP,15
+73.18,Kabupaten Tana Toraja,Sulawesi Selatan,a17530683,kab_kota,73.18,2025-03,1085608,1358821,,bsu_only_UMP,15
+73.22,Kabupaten Luwu Utara,Sulawesi Selatan,a29514281,kab_kota,73.22,2025-03,1385265,1358821,,bsu_only_UMP,15
+73.24,Kabupaten Luwu Timur,Sulawesi Selatan,a29514299,kab_kota,73.24,2025-03,1626415,1358821,,bsu_only_UMK,15
+73.26,Kabupaten Toraja Utara,Sulawesi Selatan,a29514241,kab_kota,73.26,2025-03,1247325,1358821,,bsu_only_UMP,15
+73.71,Kota Makassar,Sulawesi Selatan,a22486319,kab_kota,73.71,2025-03,1842111,1358821,,bsu_only_UMK,15
+73.72,Kota Parepare,Sulawesi Selatan,a26492219,kab_kota,73.72,2025-03,1642059,1358821,,bsu_only_UMP,15
+73.73,Kota Palopo,Sulawesi Selatan,a29504659,kab_kota,73.73,2025-03,1461117,1358821,,bsu_only_UMP,15
+74.01,Kabupaten Kolaka,Sulawesi Tenggara,a32394511,referensi_provinsi,74,2025-03,,1325085,,bsu_only_UMK,15
+74.02,Kabupaten Konawe,Sulawesi Tenggara,a32394503,referensi_provinsi,74,2025-03,,1325085,,unverified,
+74.03,Kabupaten Muna,Sulawesi Tenggara,a29820331,referensi_provinsi,74,2025-03,,1325085,,unverified,
+74.04,Kabupaten Buton,Sulawesi Tenggara,a29820333,referensi_provinsi,74,2025-03,,1325085,,unverified,
+74.05,Kabupaten Konawe Selatan,Sulawesi Tenggara,a32394509,referensi_provinsi,74,2025-03,,1325085,,unverified,
+74.06,Kabupaten Bombana,Sulawesi Tenggara,a32394513,referensi_provinsi,74,2025-03,,1325085,,unverified,
+74.07,Kabupaten Wakatobi,Sulawesi Tenggara,a29820343,referensi_provinsi,74,2025-03,,1325085,,unverified,
+74.08,Kabupaten Kolaka Utara,Sulawesi Tenggara,a32394505,referensi_provinsi,74,2025-03,,1325085,,unverified,
+74.09,Kabupaten Konawe Utara,Sulawesi Tenggara,a32394507,referensi_provinsi,74,2025-03,,1325085,,bsu_only_UMK,15
+74.10,Kabupaten Buton Utara,Sulawesi Tenggara,a29820327,referensi_provinsi,74,2025-03,,1325085,,unverified,
+74.11,Kabupaten Kolaka Timur,Sulawesi Tenggara,a32394515,referensi_provinsi,74,2025-03,,1325085,,unverified,
+74.12,Kabupaten Konawe Kepulauan,Sulawesi Tenggara,a29820325,referensi_provinsi,74,2025-03,,1325085,,unverified,
+74.13,Kabupaten Muna Barat,Sulawesi Tenggara,a29820329,referensi_provinsi,74,2025-03,,1325085,,unverified,
+74.14,Kabupaten Buton Tengah,Sulawesi Tenggara,a29820345,referensi_provinsi,74,2025-03,,1325085,,unverified,
+74.15,Kabupaten Buton Selatan,Sulawesi Tenggara,a29820349,referensi_provinsi,74,2025-03,,1325085,,unverified,
+74.71,Kota Kendari,Sulawesi Tenggara,a3590535,referensi_provinsi,74,2025-03,,1325085,,bsu_only_UMK,15
+74.72,Kota Bau Bau,Sulawesi Tenggara,a29820347,referensi_provinsi,74,2025-03,,1325085,,unverified,
+75.01,Kabupaten Gorontalo,Gorontalo,a29818259,kab_kota,75.01,2025-03,1199476,1315738,,unverified,
+75.02,Kabupaten Boalemo,Gorontalo,a29818261,kab_kota,75.02,2025-03,1223694,1315738,,unverified,
+75.03,Kabupaten Bone Bolango,Gorontalo,a29818255,kab_kota,75.03,2025-03,1295266,1315738,,unverified,
+75.04,Kabupaten Pohuwato,Gorontalo,a29818253,kab_kota,75.04,2025-03,1055069,1315738,,unverified,
+75.05,Kabupaten Gorontalo Utara,Gorontalo,a29818251,kab_kota,75.05,2025-03,1140231,1315738,,unverified,
+75.71,Kota Gorontalo,Gorontalo,a29818257,kab_kota,75.71,2025-03,1876475,1315738,,unverified,
+76.01,Kabupaten Pasangkayu,Sulawesi Barat,a29912531,kab_kota,76.01,2025-03,1380164,1069314,,bsu_only_UMK,16
+76.02,Kabupaten Mamuju,Sulawesi Barat,a29912529,kab_kota,76.02,2025-03,1139916,1069314,,unverified,
+76.03,Kabupaten Mamasa,Sulawesi Barat,a29912523,kab_kota,76.03,2025-03,759314,1069314,,unverified,
+76.04,Kabupaten Polewali Mandar,Sulawesi Barat,a29912525,kab_kota,76.04,2025-03,1022511,1069314,,unverified,
+76.05,Kabupaten Majene,Sulawesi Barat,a29912527,kab_kota,76.05,2025-03,997912,1069314,,unverified,
+76.06,Kabupaten Mamuju Tengah,Sulawesi Barat,a29912533,kab_kota,76.06,2025-03,1087894,1069314,,unverified,
+81.01,Kabupaten Maluku Tengah,Maluku,a26524701,kab_kota,81.01,2025-03,1374146,1398498,,unverified,
+81.02,Kabupaten Maluku Tenggara,Maluku,a26524709,kab_kota,81.02,2025-03,1104922,1398498,,unverified,
+81.03,Kabupaten Kepulauan Tanimbar,Maluku,a26524713,kab_kota,81.03,2025-03,993854,1398498,,unverified,
+81.04,Kabupaten Buru,Maluku,a26524695,kab_kota,81.04,2025-03,1431814,1398498,,unverified,
+81.05,Kabupaten Seram Bagian Timur,Maluku,a26524705,kab_kota,81.05,2025-03,1019827,1398498,,unverified,
+81.06,Kabupaten Seram Bagian Barat,Maluku,a26524699,kab_kota,81.06,2025-03,1019800,1398498,,unverified,
+81.07,Kabupaten Kepulauan Aru,Maluku,a26524715,kab_kota,81.07,2025-03,1040581,1398498,,unverified,
+81.08,Kabupaten Maluku Barat Daya,Maluku,a26524711,kab_kota,81.08,2025-03,1151803,1398498,,unverified,
+81.09,Kabupaten Buru Selatan,Maluku,a26524697,kab_kota,81.09,2025-03,887444,1398498,,unverified,
+81.71,Kota Ambon,Maluku,a26524703,kab_kota,81.71,2025-03,1959157,1398498,,unverified,
+81.72,Kota Tual,Maluku,a26524707,kab_kota,81.72,2025-03,1246269,1398498,,unverified,
+82.01,Kabupaten Halmahera Barat,Maluku Utara,a26527351,kab_kota,82.01,2025-03,1106910,1492532,,bsu_only_UMP,16
+82.02,Kabupaten Halmahera Tengah,Maluku Utara,a26527347,kab_kota,82.02,2025-03,2001160,1492532,,bsu_only_UMP,16
+82.03,Kabupaten Halmahera Utara,Maluku Utara,a26527345,kab_kota,82.03,2025-03,1443885,1492532,,bsu_only_UMP,16
+82.04,Kabupaten Halmahera Selatan,Maluku Utara,a26527343,kab_kota,82.04,2025-03,1248028,1492532,,bsu_only_UMP,16
+82.05,Kabupaten Kepulauan Sula,Maluku Utara,a8572551,kab_kota,82.05,2025-03,945777,1492532,,bsu_only_UMP,16
+82.06,Kabupaten Halmahera Timur,Maluku Utara,a26527349,kab_kota,82.06,2025-03,1575927,1492532,,bsu_only_UMP,16
+82.07,Kabupaten Pulau Morotai,Maluku Utara,a26527357,kab_kota,82.07,2025-03,1154888,1492532,,bsu_only_UMP,16
+82.08,Kabupaten Pulau Taliabu,Maluku Utara,a26527341,kab_kota,82.08,2025-03,1099688,1492532,,bsu_only_UMP,16
+82.71,Kota Ternate,Maluku Utara,a26527353,kab_kota,82.71,2025-03,2157068,1492532,,bsu_only_UMK,16
+82.72,Kota Tidore Kepulauan,Maluku Utara,a26527355,kab_kota,82.72,2025-03,1612623,1492532,,bsu_only_UMP,16
+91.03,Kabupaten Jayapura,Papua,a15508899,kab_kota,91.03,2025-03,2061998,1810767,,bsu_only_UMP,16
+91.05,Kabupaten Kepulauan Yapen,Papua,a15508917,kab_kota,91.05,2025-03,1620050,1810767,,bsu_only_UMP,16
+91.06,Kabupaten Biak Numfor,Papua,a15508919,kab_kota,91.06,2025-03,1307246,1810767,,bsu_only_UMP,16
+91.10,Kabupaten Sarmi,Papua,a15508907,kab_kota,91.10,2025-03,1573193,1810767,,bsu_only_UMP,16
+91.11,Kabupaten Keerom,Papua,a15508901,kab_kota,91.11,2025-03,1907155,1810767,,bsu_only_UMP,16
+91.15,Kabupaten Waropen,Papua,a15508897,kab_kota,91.15,2025-03,1360526,1810767,,bsu_only_UMP,16
+91.19,Kabupaten Supiori,Papua,a15508921,kab_kota,91.19,2025-03,1313285,1810767,,bsu_only_UMP,17
+91.20,Kabupaten Mamberamo Raya,Papua,a15508895,kab_kota,91.20,2025-03,1178976,1810767,,bsu_only_UMP,17
+91.71,Kota Jayapura,Papua,a15508903,kab_kota,91.71,2025-03,2162406,1810767,,bsu_only_UMP,17
+92.02,Kabupaten Manokwari,Papua Barat,a29811463,referensi_provinsi,92,2025-03,,1705338,,bsu_only_UMP,16
+92.03,Kabupaten Fak Fak,Papua Barat,a29909837,referensi_provinsi,92,2025-03,,1705338,,bsu_only_UMP,16
+92.06,Kabupaten Teluk Bintuni,Papua Barat,a29909833,referensi_provinsi,92,2025-03,,1705338,,bsu_only_UMP,16
+92.07,Kabupaten Teluk Wondama,Papua Barat,a29909831,referensi_provinsi,92,2025-03,,1705338,,bsu_only_UMP,16
+92.08,Kabupaten Kaimana,Papua Barat,a29909835,referensi_provinsi,92,2025-03,,1705338,,bsu_only_UMP,16
+92.11,Kabupaten Manokwari Selatan,Papua Barat,a29811465,referensi_provinsi,92,2025-03,,1705338,,bsu_only_UMP,16
+92.12,Kabupaten Pegunungan Arfak,Papua Barat,a29811467,referensi_provinsi,92,2025-03,,1705338,,bsu_only_UMP,16
+93.01,Kabupaten Merauke,Papua Selatan,a15508951,referensi_provinsi,93,2025-03,,1517419,,bsu_only_UMP,17
+93.02,Kabupaten Boven Digoel,Papua Selatan,a15508949,referensi_provinsi,93,2025-03,,1517419,,bsu_only_UMP,17
+93.03,Kabupaten Mappi,Papua Selatan,a15508945,referensi_provinsi,93,2025-03,,1517419,,bsu_only_UMP,17
+93.04,Kabupaten Asmat,Papua Selatan,a15508947,referensi_provinsi,93,2025-03,,1517419,,bsu_only_UMP,17
+94.01,Kabupaten Nabire,Papua Tengah,a15508915,referensi_provinsi,94,2025-03,,1459088,,bsu_only_UMP,17
+94.02,Kabupaten Puncak Jaya,Papua Tengah,a15508937,referensi_provinsi,94,2025-03,,1459088,,bsu_only_UMP,17
+94.03,Kabupaten Paniai,Papua Tengah,a15508929,referensi_provinsi,94,2025-03,,1459088,,bsu_only_UMP,17
+94.04,Kabupaten Mimika,Papua Tengah,a15508923,referensi_provinsi,94,2025-03,,1459088,,bsu_only_UMK,17
+94.05,Kabupaten Puncak,Papua Tengah,a15508933,referensi_provinsi,94,2025-03,,1459088,,bsu_only_UMP,17
+94.06,Kabupaten Dogiyai,Papua Tengah,a15508927,referensi_provinsi,94,2025-03,,1459088,,bsu_only_UMP,17
+94.07,Kabupaten Intan Jaya,Papua Tengah,a15508931,referensi_provinsi,94,2025-03,,1459088,,bsu_only_UMP,17
+94.08,Kabupaten Deiyai,Papua Tengah,a15508925,referensi_provinsi,94,2025-03,,1459088,,bsu_only_UMP,17
+95.01,Kabupaten Jayawijaya,Papua Pegunungan,a15508941,kab_kota,95.01,2025-03,2453914,1941997,,bsu_only_UMP,17
+95.02,Kabupaten Pegunungan Bintang,Papua Pegunungan,a15508905,kab_kota,95.02,2025-03,2082245,1941997,,bsu_only_UMP,17
+95.03,Kabupaten Yahukimo,Papua Pegunungan,a15508909,kab_kota,95.03,2025-03,1396044,1941997,,bsu_only_UMP,17
+95.04,Kabupaten Tolikara,Papua Pegunungan,a15508935,kab_kota,95.04,2025-03,1247864,1941997,,bsu_only_UMP,17
+95.05,Kabupaten Mamberamo Tengah,Papua Pegunungan,a15508913,kab_kota,95.05,2025-03,1476670,1941997,,bsu_only_UMP,17
+95.06,Kabupaten Yalimo,Papua Pegunungan,a15508911,kab_kota,95.06,2025-03,1923497,1941997,,bsu_only_UMP,17
+95.07,Kabupaten Lanny Jaya,Papua Pegunungan,a15508939,kab_kota,95.07,2025-03,2651378,1941997,,bsu_only_UMP,17
+95.08,Kabupaten Nduga,Papua Pegunungan,a15508943,kab_kota,95.08,2025-03,1758829,1941997,,bsu_only_UMP,17
+96.01,Kabupaten Sorong,Papua Barat Daya,a29909827,referensi_provinsi,96,2025-03,,1816875,,bsu_only_UMP,18
+96.02,Kabupaten Sorong Selatan,Papua Barat Daya,a29909829,referensi_provinsi,96,2025-03,,1816875,,bsu_only_UMP,18
+96.03,Kabupaten Raja Ampat,Papua Barat Daya,a29909967,referensi_provinsi,96,2025-03,,1816875,,bsu_only_UMP,18
+96.04,Kabupaten Tambrauw,Papua Barat Daya,a29811461,referensi_provinsi,96,2025-03,,1816875,,bsu_only_UMP,18
+96.05,Kabupaten Maybrat,Papua Barat Daya,a29811249,referensi_provinsi,96,2025-03,,1816875,,bsu_only_UMP,18
+96.71,Kota Sorong,Papua Barat Daya,a29811459,referensi_provinsi,96,2025-03,,1816875,,bsu_only_UMP,18
