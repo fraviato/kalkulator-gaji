@@ -8,7 +8,6 @@ const {assert,url}=require("./helpers.cjs");
    await page.goto(url);
    await page.waitForFunction(()=>document.querySelectorAll('#mapFiles a').length===39);
    await page.click('#footerSources');
-   await page.locator('#sources summary').filter({hasText:'Data BPS apa'}).click();
    await page.locator('.bpsCredits li').last().scrollIntoViewIfNeeded();
    assert.equal(await page.locator('.bpsCredits li').count(),54);
    assert.equal(await page.locator('.bpsCredits small').filter({hasText:'Diakses'}).count(),54);

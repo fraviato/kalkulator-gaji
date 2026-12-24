@@ -26,22 +26,10 @@ for (const svg of document.querySelectorAll("button svg,.field svg,.select svg,.
   svg.classList.add("uiIcon");
   svg.setAttribute("aria-hidden","true");
 }
-for (const id of ["method","sources"]) {
-  const dialog=$(id);
-  let section;
-  for (const node of [...dialog.children]) {
-    if (node.tagName==="H3") {
-      section=el("details");
-      section.innerHTML=disclosure(node.textContent);
-      node.replaceWith(section);
-    } else if (section) section.append(node);
-  }
-}
 $("footerSources").onclick=()=>document.querySelector('[data-dialog="sources"]').click();
 for (const b of document.querySelectorAll("[data-dialog]")) {
   b.onclick = () => {
     const dialog=$(b.dataset.dialog);
-    dialog.querySelectorAll("details").forEach(d=>d.open=false);
     dialog.showModal();
     dialog.scrollTop=0;
   };

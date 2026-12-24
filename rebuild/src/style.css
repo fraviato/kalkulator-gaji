@@ -150,8 +150,11 @@ footer {color:var(--muted)}
 main:has(#errors:not([hidden])) .calculator {grid-row:2 / span 2}
 dialog {max-width:min(92vw,570px); border:none; padding:26px; border-radius:12px; color:inherit}
 dialog::backdrop {background:#031d3499}
-#method, #sources {width:min(92vw,570px); height:21rem}
-#sources {height:23.25rem}
+#method, #sources {width:min(92vw,570px); padding-top:0}
+#method header, #sources header {position:sticky; top:0; z-index:2; display:flex; align-items:center; justify-content:space-between; gap:12px; background:inherit; padding:26px 0 10px}
+@media(max-width:620px){#method header, #sources header {padding-top:18px}}
+#method header h2, #sources header h2 {margin-bottom:0}
+#method .close, #sources .close {position:static; float:none}
 dialog p {margin-top:14px}
 dialog h3 {margin-top:20px}
 dialog h3+p {margin-top:4px}
