@@ -57,7 +57,6 @@
         <small class="error" id="placeError"></small>
       </div></div>
       <p class="reviewNotice" id="reviewNotice" role="status" hidden></p>
-      <button type="button" id="useWage" class="outline" hidden>Coba hitung dari UMK</button>
       <div>
         <label for="salary">Gaji bersih per bulan</label>
         <div class="field"><span>Rp</span><input id="salary" inputmode="numeric" type="text" placeholder="0" aria-describedby="salaryError" autocomplete="off"></div>
@@ -105,11 +104,6 @@
         <span class="toolArt"><img src="tool-home.svg" alt="" width="120" height="120"></span>
         <span class="toolName">Sisa gaji<svg viewBox="0 0 24 24"><use href="#arrow"/></svg></span>
         <span class="toolDescription">Cek sisa uang setelah biaya hidup.</span>
-      </button>
-      <button type="button" data-mode="advanced" class="toolCard">
-        <span class="toolArt"><img src="tool-advanced.svg" alt="" width="120" height="120"></span>
-        <span class="toolName">Gaji bersih<svg viewBox="0 0 24 24"><use href="#arrow"/></svg></span>
-        <span class="toolDescription">Cek gaji setelah pajak dan BPJS.</span>
       </button>
       <button type="button" data-mode="budget" class="toolCard">
         <span class="toolArt"><img src="tool-budget.svg" alt="" width="120" height="120"></span>
@@ -185,7 +179,7 @@
     <p class="note">Tabel memakai rata-rata pengeluaran per orang dari survei BPS Maret 2025. Kalkulator memakai KHL provinsi sampai kamu memilih biaya lain. Pilih wilayah untuk melihat sumber upah. Penanda “Perlu verifikasi” hanya berlaku untuk acuan upah.</p>
   </section>
   </details>
-  <p class="note locationNote">Di halaman ini, kami menganggap kamu tinggal dan bekerja di daerah yang sama. Kalau tempat kerjamu berbeda, pilih Gaji bersih untuk mengaturnya.</p>
+  <p class="note locationNote">Di halaman ini, kami menganggap kamu tinggal dan bekerja di daerah yang sama.</p>
 </main>
 <div class="wrap" id="workspace" role="main" hidden>
   <section id="screen"></section>
@@ -218,8 +212,6 @@
     <h2 id="howTitle">Cara Hitung</h2>
     <button class="close" aria-label="Tutup"><svg><use href="#cross"/></svg></button>
   </header>
-  <h3>Gimana cara menghitung gaji bersih?</h3>
-  <p>Buka Gaji bersih dan pilih Kotor untuk memperkirakan pajak dan iuran BPJS. Kamu juga bisa mengisi bonus dan lokasi kerja. Kalau sudah tahu jumlah yang masuk ke rekening, pilih Bersih.</p>
   <h3>Berapa sisa gajimu?</h3>
   <p class="equation">Sisa = gaji bersih bulanan − pengeluaran bulanan</p>
   <p>Pilih provinsi di peta untuk menyaring daftar atau cari langsung nama kabupaten/kota di kolom simulasi. Isi gajimu setelah potongan.</p>
@@ -251,7 +243,7 @@
   <h3>Peta · 10 Oktober 2026</h3>
   <p><a href="https://github.com/ahsa29/kpu-osm-boundaries-2026">KPU OSM Boundaries 2026</a>, versi 2026-10-10b, dari Geofabrik Indonesia 9 Oktober. Batas disederhanakan dan diproyeksikan untuk layar. Detail batas kabupaten/kota tersedia di 38 provinsi. Tidak semua daerah punya data yang sama lengkapnya.</p>
   <h3>Unduh batas peta (JSON)</h3><p>Data geometri turunan © OpenStreetMap contributors, <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>. Tiap berkas memuat ukuran dan jalur SVG berdasarkan kode wilayah. Pilih Indonesia untuk batas provinsi atau nama provinsi untuk batas kabupaten/kota.</p><ul id="mapFiles"><li><a href="./indonesia.json" download>Indonesia</a></li></ul>
-  <p>Buka Data daerah dan pilih wilayah untuk melihat sumber angkanya. Untuk sumber pajak dan iuran BPJS, buka Gaji bersih lalu pilih “Gimana pajak dan BPJS dihitung dari gaji kotor?”</p>
+  <p>Buka Data daerah dan pilih wilayah untuk melihat sumber angkanya. Untuk sumber pajak dan iuran BPJS, pilih Kotor pada jenis gaji di Bandingkan tawaran atau Gaji setara, lalu buka bagian “Gimana pajak dan BPJS dihitung dari gaji kotor?” di hasilnya.</p>
   <p><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a></p>
 </dialog>
 </body>

@@ -3,7 +3,6 @@ import {statistics} from "./statistics.js";
 
 const $ = id => document.getElementById(id);
 const questions = {
-  advanced:"Berapa gaji yang masuk ke rekening?",
   budget:"Berapa biaya hidupmu sebulan?",
   compare:"Tawaran mana yang menyisakan lebih banyak uang?",
   equal:"Kalau pindah daerah, berapa gaji yang setara?",
@@ -11,7 +10,6 @@ const questions = {
   stats:"Berapa upah dan biaya hidup di daerahmu?"
 };
 const subtitles = {
-  advanced:"Pilih Kotor kalau gajimu belum dipotong pajak dan BPJS. Kalau sudah tahu jumlah yang masuk ke rekening, pilih Bersih.",
   budget:"Kami mulai dari Kebutuhan Hidup Layak (KHL) provinsimu. Angkanya sama untuk semua kabupaten dan kota di provinsi itu.",
   compare:"Bandingkan uang yang tersisa setelah biaya hidup di dua tempat.",
   equal:"Bandingkan dua pilihan untuk menjaga daya beli atau sisa uangmu setelah pindah.",
@@ -110,17 +108,11 @@ export function setupWorkspace(context) {
       return;
     }
     root.removeAttribute("aria-live");
-    if (mode==="stats") statistics(root,{...context,homeRegion,initial:()=>({region:draft.aplace})},code=>{
-      open("advanced",{aprov:code.slice(0,2),aplace:code,abasisCost:["own","items"].includes(draft.abasisCost)?draft.abasisCost:undefined});
-    });
+    if (mode==="stats") statistics(root,{...context,homeRegion,initial:()=>({region:draft.aplace})});
     else planner(root,context.data,mode,{...draft,...extras[mode]});
   }
   for (const button of document.querySelectorAll("[data-mode]")) button.onclick=()=>open(button.dataset.mode);
   for (const card of cards) card.hidden=false;
   mark("home");
-  return {clear,detachHome:()=>{homeState=context.initial()},simulateWage:(wage,basis)=>{
-    const base=context.initial();
-    open("advanced",{aprov:base.region.slice(0,2),aplace:base.region,apay:wage,atype:"gross",
-      aworkProv:"",awork:"",ajkn:basis==="UMP"?wage:"",abonus:"",abasisCost:base.own?"own":base.history?"history"+base.history:base.province?"province":base.local?"local":"khl",atotal:base.own||""});
-  }};
+  return {clear,detachHome:()=>{homeState=context.initial()}};
 }

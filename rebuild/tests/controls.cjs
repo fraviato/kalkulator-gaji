@@ -64,10 +64,10 @@ async function run(browser,width,height){
     assert.equal(await $("salary").inputValue(),"8.500.000");
     await p.evaluate(()=>scrollTo(0,0));
     await shot("home");
-    await feature("advanced");
+    await feature("equal");
     assert.equal(await $("apay").inputValue(),"8.500.000");
     assert.ok(await $("anotice").isVisible());
-    await shot("advanced");
+    await shot("equal");
     await $("clearAll").click();
     await p.keyboard.press("Escape");
     assert.equal(await $("apay").inputValue(),"8.500.000");
@@ -117,7 +117,7 @@ async function run(browser,width,height){
     await checkControls(p);
     await $("indicator").selectOption("wage");
     await $("clearAll").click();await $("confirmReset").click();
-    await feature("advanced");
+    await feature("compare");
     assert.equal(await $("apay").inputValue(),"");
     assert.deepEqual(errors,[]);
     console.log(width,"PASS");

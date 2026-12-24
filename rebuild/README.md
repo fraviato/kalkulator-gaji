@@ -8,7 +8,7 @@ Acuan upah mencakup 253 UMK dan 261 UMP. Pengeluaran Susenas Maret 2025 mencakup
 
 [Pratinjau lokal](http://127.0.0.1:5197/) · [Bukti pengujian](PENGUJIAN.md) · [Asal dan hak penggunaan data](DATA.md)
 
-Pilih kabupaten/kota melalui peta, daftar, atau pencarian. Masukkan gaji bersih satu orang per bulan. Sisa dihitung dari gaji bersih dikurangi satu acuan pengeluaran. Saat hasil negatif, angka menunjukkan jumlah kekurangan. Pilih **Simulasikan dari UMK** atau **Simulasikan dari UMP** untuk memakai acuan setempat sebagai gaji bruto di perencanaan.
+Pilih kabupaten/kota melalui peta, daftar, atau pencarian. Masukkan gaji bersih satu orang per bulan. Sisa dihitung dari gaji bersih dikurangi satu acuan pengeluaran. Saat hasil negatif, angka menunjukkan jumlah kekurangan.
 
 Legenda nasional membedakan provinsi yang seluruh daerahnya memakai UMK dari provinsi yang sebagian atau seluruh daerahnya memakai UMP. Setelah provinsi dipilih, legenda menghitung kabupaten/kota untuk tiap jenis upah. Daftar nasional mengikuti kode wilayah.
 

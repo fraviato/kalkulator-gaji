@@ -54,7 +54,7 @@ async function measure(p,selector,values){
       assert.equal(await p.innerText("#chosenName"),"Kota Administrasi Jakarta Timur");
       await p.click("#exploreMap>summary");
       if(await p.isVisible("#province"))await measure(p,".select:has(#province) .choiceText",provinceNames);
-      await feature("advanced");
+      await feature("compare");
       await choose("aplace","31.01");
       await check("aplace");
       await measure(p,".ctrl:has(#aplace) .choiceText",names);

@@ -50,30 +50,6 @@ async function run(p) {
   assert.equal(await $("costValue").textContent(),"Rp"+data("stats").provinces["32"].khl.toLocaleString("id-ID"));
   await reveal(p,"useLocal"); await $("useLocal").check();
   assert.match(await $("surveyNote").innerText(),/BPS/);
-  await p.click(".toolCard[data-mode=advanced]");
-  assert.equal(await $("abasisCost").inputValue(),"local");
-  await calc("Rp1.172.783");
-  assert.match(await $("outcome").textContent(),/tidak dipotong lagi/);
-  {await reveal(p,"atype");await $("atype").selectOption("gross");}
-  assert.ok(await $("outcome").isVisible());
-  assert.notEqual(await $("figure").textContent(),"Rp1.172.783");
-  {await reveal(p,"apay");await $("apay").fill("10000000");}
-  await calc("Rp6.511.433");
-  await shot("gross");
-  await $("month").selectOption("11");
-  await calc("Rp6.370.433");
-  {await reveal(p,"aworkProv");await $("aworkProv").selectOption("11");}
-  await $("awork").selectOption("11.01");
-  await calc(null);
-  await $("ajkn").fill("10000000");
-  await calc("Rp6.370.433");
-  {await reveal(p,"apay");await $("apay").fill("0");}
-  await calc(null);
-  await $("clearAll").click();
-  await $("confirmReset").click();
-  assert.equal(await $("apay").inputValue(),"");
-  assert.equal(await $("salary").inputValue(),"");
-  report.advanced="PASS";
   await tab("budget");
   await region("11.01");
   assert.equal(await $("abasisCost").inputValue(),"khl");
@@ -171,9 +147,6 @@ async function run(p) {
   assert.equal(await count(),27);
   assert.match(await $("profiles").textContent(),/5.690.753/);
   await shot("districts");
-  await $("useArea").click();
-  assert.equal(await $("aplace").inputValue(),"32.75");
-  await tab("stats");
   let paths=0,local=0;
   for (const province of provinces) {
     await $("scope").selectOption(province.code);
@@ -204,31 +177,30 @@ async function run(p) {
   await $("scope").selectOption("11");
   await p.click("#geoView button");
   await p.waitForSelector('#geoView [data-area="11.01"]');
-  await tab("advanced");
+  await tab("ideal");
   await region("32.75");
-  await $("atype").selectOption("net");
-  {await reveal(p,"apay");await $("apay").fill("13672859");}
   await setCost(7654321);
-  await calc("Rp6.018.538");
+  await $("savings").fill("13");
+  await calc("Rp8.798.071");
   await $("clearAll").click();
   await $("confirmReset").click();
   assert.ok(await p.evaluate(()=>[...document.querySelectorAll("input")].every(el=>!el.value || el.type==="radio")));
   const state=await p.evaluate(async()=>[location.href,JSON.stringify(localStorage),JSON.stringify(sessionStorage),document.cookie,await indexedDB.databases(),await caches.keys()]);
   assert.deepEqual(state,[url,"{}","{}","",[],[]]);
   assert.ok(requests.every(([method,path,body])=>method==="GET" && path.startsWith(url) && !path.includes("?") && !body));
-  assert.doesNotMatch(JSON.stringify({requests,logs}),/13672859|7654321|13\.672\.859|7\.654\.321/);
+  assert.doesNotMatch(JSON.stringify({requests,logs}),/7654321|7\.654\.321/);
   assert.deepEqual(errors,[]);
   report.privacy="PASS";
   report.layout=[];
   for (const [width,height] of [[320,568],[390,844],[768,1024],[1280,720]]) {
     await p.setViewportSize({width,height});
-    for (const mode of ["advanced","budget","compare","equal","ideal","stats"]) {
+    for (const mode of ["budget","compare","equal","ideal","stats"]) {
       await tab(mode);
       if(mode==="stats") {await reveal(p,"secondaryArea");await $("secondaryArea").selectOption("11");}
       else {
         await region("32.75");
         if (["compare","equal"].includes(mode)) await region("32.16","b");
-        if (["compare","advanced","equal"].includes(mode)) {
+        if (["compare","equal"].includes(mode)) {
           {await reveal(p,"atype");await $("atype").selectOption("gross");}
           {await reveal(p,"apay");await $("apay").fill("10000000");}
           if(mode==="compare") {await reveal(p,"bpay");await $("bpay").fill("6000000");}

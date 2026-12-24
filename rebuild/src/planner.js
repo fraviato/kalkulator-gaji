@@ -6,7 +6,7 @@ import {payForm, initPay, payResult, taxNotes} from "./payroll-view.js";
 
 const $ = id => document.getElementById(id);
 const items=["Makanan","Tempat tinggal","Listrik, air & internet","Transportasi","Kesehatan","Pendidikan","Cicilan","Biaya untuk tanggungan","Lainnya"];
-const actions={advanced:"Hitung gaji bersih",budget:"Hitung biaya",ideal:"Hitung target gaji",compare:"Bandingkan",equal:"Hitung gaji setara"};
+const actions={budget:"Hitung biaya",ideal:"Hitung target gaji",compare:"Bandingkan",equal:"Hitung gaji setara"};
 
 function fail(key,message) {
   const input=$(key);
@@ -246,7 +246,7 @@ function previewGross() {
 }
 
 function summary(mode,a,b) {
-  const hero=(label,value,explain)=>`<div class="answer"><h3>${label}</h3><strong id="${mode==="advanced"?"takeHome":"figure"}">${value}</strong><p>${explain}</p></div>`;
+  const hero=(label,value,explain)=>`<div class="answer"><h3>${label}</h3><strong id="figure">${value}</strong><p>${explain}</p></div>`;
   if (mode==="ideal") {
     const rate=$("savings").value.trim();
     if (!/^\d{1,2}$/.test(rate)) fail("savings","Isi angka 0 sampai 99 tanpa koma. Kalau mau menabung 20%, cukup ketik 20.");
@@ -291,13 +291,11 @@ function summary(mode,a,b) {
           `<div class="pairRow"><span>${title}</span><b>${signed(get(a))}</b><b>${signed(get(b))}</b></div>`).join("")}
       </section>`+periods(a,b,month,assumptions);
   }
-  const result=calculate(net,a.total);
-  return hero("Gaji bersih "+months[+$("month").value]+" 2026",rupiah(net),"Biaya hidup "+rupiah(a.total)+" per bulan.") + `<div class="balance">${result.label==="Defisit"?"Kekurangan":result.label} setelah biaya hidup <strong id="figure">${rupiah(result.amount)}</strong></div>`;
 }
 
 export function planner(root,data,mode,initial) {
-  const two=["compare","equal"].includes(mode), pay=two || mode==="advanced";
-  const first=two ? mode==="compare"?"Tawaran A":"Asal" : mode==="advanced"?"Tempat tinggal dan gaji":"Anggaran bulanan";
+  const two=["compare","equal"].includes(mode), pay=two;
+  const first=two ? mode==="compare"?"Tawaran A":"Asal" : "Anggaran bulanan";
   const second=mode==="compare"?"Tawaran B":"Tujuan";
   root.className="planner "+mode;
   root.innerHTML=`<form id="plan" class="card" autocomplete="off" novalidate>
@@ -322,7 +320,6 @@ export function planner(root,data,mode,initial) {
 
       ${pay?taxNotes:""}
     </div>`;
-  if(mode==="advanced" && initial.atype==null)initial={...initial,atype:"gross"};
   const left=initScenario("a",data,pay,initial);
   const right=two && initScenario("b",data,mode==="compare",initial);
   if (pay) options($("month"),months.map((m,i)=>[i,m]),initial.month??2);
@@ -429,7 +426,7 @@ export function planner(root,data,mode,initial) {
       const extra=cost.closest("details");
       extra.querySelector("summary").firstChild.textContent=["khl","items"].includes(cost.value)?"Mau pakai rata-rata BPS atau totalmu sendiri?":cost.selectedOptions[0]?.textContent||"Pilih acuan";
     }
-    if(pay)$("month").closest("label").hidden=mode!=="advanced" && $("atype").value==="net" && (mode!=="compare"||$("btype").value==="net");
+    if(pay)$("month").closest("label").hidden=$("atype").value==="net" && (mode!=="compare"||$("btype").value==="net");
   }
   function review() {
     syncFields();

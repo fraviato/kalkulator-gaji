@@ -10,8 +10,8 @@ Versi ini berjalan di komputer lokal. Gunakan [halaman awal](http://127.0.0.1:51
 
 | Tujuan | Langkah dan arti hasil |
 |---|---|
-| Peta interaktif | Gunakan peta awal untuk melihat cakupan. Di Statistik, klik provinsi, pilih **Lihat kabupaten/kota**, pilih daerah di peta atau daftar, lalu **Hitung gaji di sini**. |
-| Cek gaji | Untuk cek sederhana, masukkan gaji bersih. Untuk simulasi lanjutan, tentukan lokasi kerja dan tinggal, jenis gaji serta bulan. Gaji bersih tidak dipotong lagi. Sisa = gaji bersih − pengeluaran. Defisit ditampilkan sebagai besarnya kekurangan. |
+| Peta interaktif | Gunakan peta awal untuk melihat cakupan. Di Statistik, klik provinsi, pilih **Lihat kabupaten/kota**, lalu pilih daerah di peta atau daftar. |
+| Cek gaji | Pilih kabupaten/kota, masukkan gaji bersih bulanan, lalu pilih satu acuan pengeluaran. Sisa = gaji bersih − pengeluaran. Defisit ditampilkan sebagai besarnya kekurangan. |
 | Biaya hidup | Pilih satu acuan. Perincian pribadi menjumlahkan sembilan kelompok biaya termasuk cicilan dan tanggungan. Isian kosong pada perincian berarti nol. Total harus positif. |
 | Bandingkan tawaran | Isi kedua tawaran, masing-masing dengan gaji dan pengeluarannya. Hasil menampilkan saldo bulan biasa (Maret tanpa bonus), bulan yang dipilih dan total setahun. Biaya dan input bersih dianggap tetap. Jika kedua gaji bruto dan dasar JKN belum lengkap, hasil sementara hanya membandingkan bruto. Rasio gaji bersih terhadap pengeluaran juga ditampilkan. |
 | Gaji setara | Untuk rasio daya beli yang sama, kalikan gaji bersih asal dengan biaya tujuan lalu bagi dengan biaya asal. Untuk sisa rupiah yang sama, tambahkan biaya tujuan ke saldo asal. Gaji asal mengacu pada bulan biasa tanpa THR. Salin anggaran pribadi atau tinjau perbedaan acuan sebelum melanjutkan. |

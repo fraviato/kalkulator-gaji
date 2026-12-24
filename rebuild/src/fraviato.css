@@ -37,7 +37,7 @@ main.wrap .calculator,main.wrap:has(#errors:not([hidden])) .calculator{padding:0
 #form #alternatives label{min-height:40px}
 #submit,.primary{border-radius:12px;min-height:48px;font-size:16px;font-weight:600}
 #submit:hover,.primary:hover{background:var(--ink)}
-#useWage,.outline{background:var(--wash);color:var(--teal);border-color:var(--teal)}
+.outline{background:var(--wash);color:var(--teal);border-color:var(--teal)}
 .receipt{position:sticky;top:16px;padding-top:0}
 #result,.answer{background:var(--ink);color:white;padding:24px 26px;border-radius:16px}
 #result{margin:0 -26px 8px;border-radius:16px 16px 0 0}
@@ -85,7 +85,7 @@ progress::-moz-progress-bar{background:var(--ink)}
 
 .why summary,.editPlan{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}
 
-#useWage,.outline{border-radius:12px}
+.outline{border-radius:12px}
 #outcome,#plan,#result{scroll-margin-top:16px}
 #outcome{margin-bottom:24px}
 #workspace .editPlan{justify-self:start;background:white;color:var(--ink);padding:8px 16px;border-radius:12px;margin-top:10px}

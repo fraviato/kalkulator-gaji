@@ -43,7 +43,6 @@
 #plan [id$=extra]{margin-top:8px}
 #exploreMap{padding:8px 20px}
 #exploreMap[open]>.card{margin-block:15px}
-#form #useWage{background:none;justify-self:start;border:0;padding:0;text-align:left;margin:-10px 0;font-size:14px}
 #form{gap:16px}
 #adjustHome{margin:-6px 0}
 #rankList{max-height:374px;overflow:auto}
@@ -203,7 +202,7 @@
 /* Shortcuts after the main calculation. */
 .moreTools{margin-top:12px}
 #moreTitle{font-size:clamp(1.5rem,2.3vw,2rem);letter-spacing:-.025em;line-height:1.2;margin:0 0 18px}
-.toolGrid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.toolGrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
 .toolCard{
   display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;
   min-width:0;gap:0;text-align:left;overflow-wrap:anywhere;

@@ -20,6 +20,6 @@ Acuan desain mengikuti [kontrak proyek](../CONTRACT-feature-1.md). Peta menjadi 
 
 ## Implementasi di aplikasi lokal
 
-Tujuh fitur memakai kontrol di `src/controls.css` dan ikon dari SVG yang sama. Formulir tetap memakai pemilih bawaan sistem. Peta dan pencarian bisa dipakai bersama. Di layar HP, pemilih provinsi nasional tersedia satu kali di formulir dan peta menciut setelah kabupaten/kota dipilih.
+Enam fitur memakai kontrol di `src/controls.css` dan ikon dari SVG yang sama. Formulir tetap memakai pemilih bawaan sistem. Peta dan pencarian bisa dipakai bersama. Di layar HP, pemilih provinsi nasional tersedia satu kali di formulir dan peta menciut setelah kabupaten/kota dipilih.
 
 Pemeriksaan tambahan di `tests/controls.cjs` mencakup posisi dan ukuran panah, layar sempit, pemilihan kembali opsi, subtotal valid dan salah, dua hasil gaji setara, perbandingan bersih dan bruto, visibilitas tahun statistik, serta reset yang dibatalkan atau disetujui. Pengujian dilakukan pada browser desktop dengan simulasi ukuran layar dan sentuhan.

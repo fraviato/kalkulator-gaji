@@ -68,7 +68,7 @@ function profile(data,area,year) {
     </article>`;
 }
 
-export function statistics(root,{data,load,initial,homeRegion},simulate) {
+export function statistics(root,{data,load,initial,homeRegion}) {
   const {regions,provinces}=data.wilayah;
   const focus=initial().region;
   root.innerHTML=`<div class="dataGrid"><section class="card panel dataControls"><div class="filters">
@@ -80,7 +80,7 @@ export function statistics(root,{data,load,initial,homeRegion},simulate) {
     <div class="geoHead"><h3 id="indicatorTitle"></h3><button id="drill" class="outline"></button></div>
     <div id="geoView"></div>
     <div id="scale"></div>
-    <div class="geoHead"><p id="geoHint"></p><button class="outline" id="useArea" hidden>Hitung gaji di sini</button></div>
+    <div class="geoHead"><p id="geoHint"></p></div>
     <p class="hint">${link("https://www.openstreetmap.org/copyright","© OpenStreetMap contributors")} · ${link("https://opendatacommons.org/licenses/odbl/1-0/","ODbL 1.0")} · ${link("https://github.com/ahsa29/kpu-osm-boundaries-2026","KPU OSM 2026")}, batas disederhanakan.</p>
     </details></section>
     <section class="dataResult"><div class="answer" aria-live="polite"><h3 id="regionTitle"></h3><strong id="regionValue"></strong><p id="regionMetric"></p><p id="provincialWage" hidden></p></div>
@@ -124,7 +124,6 @@ export function statistics(root,{data,load,initial,homeRegion},simulate) {
       title(indicator.value,local,year.value);
     $("profiles").innerHTML=profile(data,a,+year.value)+(b?profile(data,b,+year.value):"");
     $("geoHint").textContent=a.name+" · "+show(indicator.value,value(a.code));
-    $("useArea").hidden=!local;
     $("drill").textContent=local?"Kembali ke Indonesia":"Lihat kabupaten/kota";
     for (const target of root.querySelectorAll("[data-area]")) target.classList.toggle("picked",target.dataset.area===a.code);
   }
@@ -221,7 +220,6 @@ export function statistics(root,{data,load,initial,homeRegion},simulate) {
     for (const option of second.options) option.disabled=option.value===primary.value;
     render();
   }
-  $("useArea").onclick=()=>simulate(primary.value);
   scope.onchange=()=>changeScope();
   $("drill").onclick=()=>{
     const code=local?scope.value:primary.value;

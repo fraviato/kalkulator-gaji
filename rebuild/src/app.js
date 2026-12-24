@@ -142,7 +142,6 @@ function showLegend() {
         pick.onclick=()=>{
           dialog.close();
           choose(r);
-          $("useWage").focus();
           $("reviewNotice").scrollIntoView({block:"center"});
         };
         group.append(pick);
@@ -389,8 +388,6 @@ function update(validate=false) {
   $("useProvince").parentElement.hidden = !region;
   $("reviewNotice").hidden = !region?.needsReview;
   $("reviewNotice").textContent = region?.needsReview ? ""+reviewReason(region) : "";
-  $("useWage").hidden = !wage;
-  if (wage) $("useWage").textContent="Coba hitung dari "+ref.basis+" · "+rupiah(wage);
   $("ownBox").hidden = !own;
   $("useProvince").disabled = !data.provinsi;
   $("provName").textContent = region ? "Rata-rata BPS Provinsi "+province.name+ (data.provinsi ? " · "+rupiah(data.provinsi.rows[province.code][0]) : " (tidak tersedia)") : "";
@@ -483,10 +480,6 @@ function reset(all=true) {
   if (!all) tools.detachHome();
   $("fitMap").click();
 }
-$("useWage").onclick = () => {
-  const wage=data.umk?.info[region?.code];
-  if (wage) tools.simulateWage(Math.ceil(wage.amount),wage.basis);
-};
 const tools = setupWorkspace({data,load,reset,initial:()=>({
   prov:province?.code, region:region?.code, salary:parseRupiah($("salary").value),
   own:$("useOwn").checked ? parseRupiah($("own").value) : null,
@@ -499,6 +492,6 @@ $("form").reset();
 for (const key of [...Object.keys(labels),"indonesia"]) load(key);
 
 const entryFeature = location.hash.slice(1);
-if (["advanced","budget","compare","equal","ideal","stats"].includes(entryFeature)) {
+if (["budget","compare","equal","ideal","stats"].includes(entryFeature)) {
   document.querySelector('.toolCard[data-mode="'+entryFeature+'"]').click();
 }

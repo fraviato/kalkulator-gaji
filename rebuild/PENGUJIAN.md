@@ -1,4 +1,4 @@
-Lihat [hasil pengujian terbaru untuk tujuh fitur](UJI-RILIS.md). Catatan berikut merekam tahap awal.
+Lihat [hasil pengujian terbaru untuk enam fitur](UJI-RILIS.md). Catatan berikut merekam tahap awal.
 
 # Hasil uji lokal fitur 1
 

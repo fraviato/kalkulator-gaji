@@ -23,11 +23,11 @@ const {regions}=require('../dist/wilayah.json');
       await p.locator('#choices').screenshot({path:'work/audit/banten-'+width+'.png'});
       await p.click('#options [data-code="36.02"]');
       assert.equal(await p.inputValue('#query'),'Kabupaten Lebak');
-      for(const mode of ['advanced','budget','compare','equal','ideal','stats']){
+      for(const mode of ['budget','compare','equal','ideal','stats']){
         await p.click('.toolCard[data-mode="'+mode+'"]');
         await p.waitForSelector(mode==='stats'?'#scope':'#aprov',{state:'attached'});
         const pairs=mode==='stats'?[['scope','primaryArea'],['scope','secondaryArea']]:[['aprov','aplace']];
-        if(['advanced','compare','equal'].includes(mode))pairs.push(['aworkProv','awork']);
+        if(['compare','equal'].includes(mode))pairs.push(['aworkProv','awork']);
         if(['compare','equal'].includes(mode))pairs.push(['bprov','bplace']);
         if(mode==='compare')pairs.push(['bworkProv','bwork']);
         for(const [prov,city] of pairs){

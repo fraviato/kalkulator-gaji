@@ -1,6 +1,6 @@
 const {chromium}=require('playwright');
 const {loaded,select,assert,fs}=require('./helpers.cjs');
-const modes=['advanced','budget','compare','equal','ideal','stats'];
+const modes=['budget','compare','equal','ideal','stats'];
 (async()=>{
   const browser=await chromium.launch({channel:'msedge'});
   try {
@@ -14,7 +14,7 @@ const modes=['advanced','budget','compare','equal','ideal','stats'];
       await loaded(page);
       await page.evaluate(async()=>{await document.fonts.ready;await Promise.all([...document.querySelectorAll('.toolArt img')].map(img=>img.decode()))});
       const tools=page.locator('.moreTools');
-      assert.equal(await tools.locator('button').count(),6);
+      assert.equal(await tools.locator('button').count(),5);
       await tools.screenshot({path:'work/audit/cards-'+width+'.png'});
       for(const zoom of [100,200]){
         await page.evaluate(z=>document.documentElement.style.fontSize=z+'%',zoom);
@@ -31,7 +31,7 @@ const modes=['advanced','budget','compare','equal','ideal','stats'];
         assert(info.ordered);
         assert.equal(info.overflow,0,width+' '+zoom);
         assert.deepEqual(info.clipped,[],width+' '+zoom+' '+JSON.stringify(info.clipped));
-        if(zoom===100)assert.equal(info.cols,width<=620?2:width<=1150?3:6);
+        if(zoom===100)assert.equal(info.cols,width<=620?2:width<=1150?3:5);
       }
       await page.evaluate(()=>document.documentElement.style.fontSize="");
       if(width===390||width===1280){
@@ -57,7 +57,7 @@ const modes=['advanced','budget','compare','equal','ideal','stats'];
           if(width===390)await card.tap();else await card.press("Enter");
           await page.waitForSelector(mode==="stats"?"#primaryArea":"#aplace",{state:"attached"});
           assert.equal(await page.inputValue(mode==="stats"?"#primaryArea":"#aplace"),'36.02');
-          if(['advanced','compare','equal'].includes(mode))assert.equal((await page.inputValue('#apay')).replaceAll('.',''),'6000000');
+          if(['compare','equal'].includes(mode))assert.equal((await page.inputValue('#apay')).replaceAll('.',''),'6000000');
           await checkCards(mode);
           await page.click('.toolCard[data-mode=home]');
           await checkCards("home");
@@ -68,7 +68,7 @@ const modes=['advanced','budget','compare','equal','ideal','stats'];
         await page.click('.toolCard[data-mode="'+mode+'"]');
         await page.waitForSelector(mode==="stats"?"#primaryArea":"#aplace",{state:"attached"});
         assert(!await tools.locator('[data-mode="'+mode+'"]').count());
-        assert.equal(await tools.locator(".toolCard").count(),6);
+        assert.equal(await tools.locator(".toolCard").count(),5);
         assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
       }
       await page.click(".toolCard[data-mode=home]");
