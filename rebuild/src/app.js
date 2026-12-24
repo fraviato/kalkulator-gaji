@@ -41,10 +41,7 @@ $("footerSources").onclick=()=>document.querySelector('[data-dialog="sources"]')
 for (const b of document.querySelectorAll("[data-dialog]")) {
   b.onclick = () => {
     const dialog=$(b.dataset.dialog);
-    const mode=$("workspace").dataset.feature;
-    const active=dialog.id==="method" ? (mode==="stats"?2:mode==="budget"||mode==="ideal"?3:mode&&mode!=="home"?0:1) :
-      mode==="advanced"||mode==="compare"?1:0;
-    dialog.querySelectorAll("details").forEach((d,i)=>d.open=i===active);
+    dialog.querySelectorAll("details").forEach(d=>d.open=false);
     dialog.showModal();
     dialog.scrollTop=0;
   };
