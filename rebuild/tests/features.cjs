@@ -169,7 +169,7 @@ async function run(p) {
   await $("primaryArea").selectOption("32.75");
   {await reveal(p,"secondaryArea");await $("secondaryArea").selectOption("32.16");}
   assert.equal(await count(),27);
-  assert.match(await $("profiles").textContent(),/5.690.752,95/);
+  assert.match(await $("profiles").textContent(),/5.690.753/);
   await shot("districts");
   await $("useArea").click();
   assert.equal(await $("aplace").inputValue(),"32.75");

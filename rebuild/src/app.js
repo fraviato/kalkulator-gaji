@@ -434,7 +434,7 @@ function update(validate=false) {
   if (!region) info.textContent = "Upah minimum hanya untuk pembanding. Sisa gajimu dihitung dari gaji yang kamu isi.";
   else if (ref) {
     info.replaceChildren(ref.basis==="UMP" ? "Upah minimum provinsi · " : "Per bulan · ",
-      link(ref.source+" ↗",ref.url), Number.isInteger(wage)?"":" · Simulasi dibulatkan ke atas ke rupiah penuh.");
+      link(ref.source+" ↗",ref.url));
     if (ref.amountUrl && ref.amountUrl!==ref.url) info.append(" · ",link("Nominal UMP ↗",ref.amountUrl));
     if (ref.scopeUrl && ref.scopeUrl!==ref.url && ref.scopeUrl!==ref.checkUrl)
       info.append(" · ",link("Cakupan daerah ↗",ref.scopeUrl));

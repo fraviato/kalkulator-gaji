@@ -1,6 +1,6 @@
 """Build the local snapshot. Read-only inputs, reproducible outputs, Python 3.10+."""
 import csv
-from decimal import Decimal
+from decimal import Decimal, ROUND_HALF_UP
 import gzip
 import hashlib
 import json
@@ -165,7 +165,7 @@ def collect():
     levels = {"eksplisit":"regional", "salinan":"copy", "lampiran":"inferred",
               "umum":"general", "pernyataan":"statement", "pembanding":"inferred",
               "sekunder":"secondary"}
-    official, info = {}, {}
+    official, info, precise = {}, {}, {}
     for c, r in pay.items():
         check(areas[c]["name"] == r["name"] and r["basis"] in {"UMK","UMP"}, f"Dasar upah {c}")
         audit = review.get(c)
@@ -179,13 +179,15 @@ def collect():
               re.fullmatch(r'https://[^<>"\s]+', r["url"]), f"Sumber upah {c}")
         check(re.fullmatch(r"[1-9][0-9]{6}\.[0-9]{2}",r["idr"]), f"Nilai upah {c}")
         v = Decimal(r["idr"])
+        precise[c] = v
         if c in bsu:
             check(v == Decimal(bsu[c]["idr"]) and r["basis"] == bsu[c]["basis"], f"BSU {c}")
         if c in wages:
             check(v == wages[c]["umk2026"] and r["basis"]=="UMK", f"Pilot {c}")
+        whole = int(v.quantize(Decimal("1"), rounding=ROUND_HALF_UP))
         if r["basis"] == "UMK":
-            official[c] = float(v)
-        info[c] = dict(basis=r["basis"], amount=float(v), source=r["source"], url=r["url"], level=r["level"])
+            official[c] = whole
+        info[c] = dict(basis=r["basis"], amount=whole, source=r["source"], url=r["url"], level=r["level"])
         if audit:
             info[c].update(amountUrl=audit["amount_url"], scopeUrl=audit["scope_url"], note=audit["note"])
         if c in comparison:
@@ -217,7 +219,7 @@ def collect():
     layers = extras(areas, reference, costs, wages, pilot, check)
     for c, r in info.items():
         ump = layers["stats"]["provinces"][c[:2]]["ump"][-1]
-        check(abs(r["amount"]-ump)<1 if r["basis"]=="UMP" else r["amount"]>=ump, f"Banding UMP {c}")
+        check(abs(float(precise[c])-ump)<1 if r["basis"]=="UMP" else float(precise[c])>=ump, f"Banding UMP {c}")
 
     # BPS Indonesia, indicator 2824, period 126. Keep scope evidence separate.
     bps_ump = {"12":3228949, "15":3471497, "81":3334490}
@@ -236,7 +238,7 @@ def collect():
         if len(c)==2:
             layers["stats"]["provinces"][c]["name"] = name
 
-    # Keep the BPS series intact on disk. Use the decrees' full precision for 2026 in the UI.
+    # Keep the BPS series intact on disk. Show the decree's rounded 2026 UMP for these provinces.
     for p in ("74","76"):
         values = {(v["amount"], v["amountUrl"]) for c,v in info.items() if c[:2]==p and v["basis"]=="UMP"}
         check(len(values)==1, f"Konsistensi UMP {p}")

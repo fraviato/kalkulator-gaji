@@ -111,8 +111,8 @@ const tasks = {
     assert.match(await content(p,"wageSource"),/lebih tinggi Rp30/);
     assert.ok((await p.locator("#wageSource a").filter({hasText:"no. 292"}).getAttribute("href")).endsWith("2026kmnaker252.pdf#page=10"));
     await select(p,"majene","76.05");
-    assert.equal(await content(p,"wageValue"),"Rp3.315.934,82");
-    assert.match(await content(p,"wageSource"),/dibulatkan ke atas/);
+    assert.equal(await content(p,"wageValue"),"Rp3.315.935");
+    assert.match(await content(p,"wageSource"),/Upah minimum provinsi/);
     await select(p,"aceh utara","11.08");
     await localSurvey(p);
     await results(p,2890758,null);

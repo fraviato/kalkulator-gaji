@@ -24,7 +24,7 @@ class NationalSources(unittest.TestCase):
         self.assertTrue(all(v["url"]==self.data["stats"]["sources"]["ump"] and v["scopeUrl"] for v in sample))
         self.assertEqual(sum(bool(v.get("needsReview")) for v in info.values()),46)
         self.assertEqual(info["81.71"]["amount"],3381225)
-        self.assertEqual(info["76.05"]["amount"],3315934.82)
+        self.assertEqual(info["76.05"]["amount"],3315935)
 
     def test_coverage(self):
         codes={r["code"] for r in self.data["wilayah"]["regions"]}

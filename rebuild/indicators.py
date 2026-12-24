@@ -1,6 +1,7 @@
 """Extra indicators and map layers, independent from the simple calculator."""
 import json
 import re
+from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 from statistics import median
 
@@ -42,6 +43,7 @@ def extras(areas, reference, costs, wages, pilot, check):
     for c, w in wages.items():
         old = history[areas[c]["name"].upper()]
         check(len(old)==2 and all(v>0 for v in old), f"Seri upah {c}")
+        old = [int(Decimal(str(v)).quantize(Decimal("1"), rounding=ROUND_HALF_UP)) for v in old]
         districts[c] = dict(umk=old+[w["umk2026"]], **{k:w[k] for k in fields})
     for c, row in (prov | districts).items():
         check(all(0 < row[k] <= 100 for k in fields), f"Indikator {c}")

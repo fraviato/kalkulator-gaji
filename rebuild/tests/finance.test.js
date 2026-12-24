@@ -63,7 +63,7 @@ test("statistik kode nasional, pemekaran, lokal dan tanpa data",()=>{
   assert.equal(statistic(data,"91","tpt"),6.96);
   assert.equal(statistic(data,"96","tpt"),6.85);
   assert.equal(statistic(data,"95","wage",2025),null);
-  assert.equal(statistic(data,"32.75","wage",2025),5690752.95);
+  assert.equal(statistic(data,"32.75","wage",2025),5690753);
   assert.equal(statistic(data,"32.75","cost"),2827217);
   assert.equal(statistic(data,"11.01","cost"),1094695);
   assert.equal(statistic(data,"12.04","wage"),undefined);
@@ -81,7 +81,7 @@ test("statistik kode nasional, pemekaran, lokal dan tanpa data",()=>{
   assert.equal(data.lokal.rows["52.01"][0],1229755);
   assert.equal(data.lokal.rows["11.18"][0],1084439);
   assert.equal(data.lokal.rows["11.71"][0],2366856);
-  assert.equal(data.umk.info["72.05"].amount,3198109.05);
+  assert.equal(data.umk.info["72.05"].amount,3198109);
   assert.equal(data.umk.info["51.08"].level,"regional");
   assert.equal(data.umk.info["15.07"].level,"secondary");
   assert.equal(statistic(data,"11.08","cost"),1109242);
@@ -103,13 +103,13 @@ test("upah 2026 dipisahkan dari pembanding pemagangan",()=>{
   assert.equal(count("UMP","inferred"),45);
   assert.equal(count("UMK","copy"),3);
   assert.equal(count("UMK","secondary"),1);
-  assert.equal(checked.filter(r=>r.amount===r.allowance).length,46);
+  assert.equal(checked.filter(r=>r.amount===r.allowance).length,63);
   assert.equal(info["15.07"].allowance,3486521);
   assert.equal(info["81.71"].allowance,3381255);
   assert.equal(statistic(data,"81.71","wage"),3381225);
   assert.equal(statistic(data,"76.02","wage"),3363847);
   assert.equal(statistic(data,"76.04","wage"),3327886);
-  for(const [province,value,n] of [["74",3306496.18,14],["76",3315934.82,3]]){
+  for(const [province,value,n] of [["74",3306496,14],["76",3315935,3]]){
     assert.equal(statistic(data,province,"wage"),value);
     const group=Object.entries(info).filter(([c,r])=>c.startsWith(province+".") && r.basis==="UMP");
     assert.equal(group.length,n);
